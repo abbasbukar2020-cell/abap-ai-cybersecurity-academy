@@ -102,7 +102,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson3Button" onclick="openLevel2Lesson3()" disabled>Lesson 3 — Command Line (CMD and PowerShell) / Amfani da umarnin kwamfuta (Locked)</button>
 <button type="button" id="startLevel2Lesson4Button" onclick="openLevel2Lesson4()" disabled>Lesson 4 — Linux Terminal / Yin aiki da umarni a Linux (Locked)</button>
 <button type="button" id="startLevel2Lesson5Button" onclick="openLevel2Lesson5()" disabled>Lesson 5 — Network Security / Kare hanyoyin sadarwa (Locked)</button>
-<button type="button" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
+<button type="button" id="startLevel2Lesson6Button" onclick="openLevel2Lesson6()" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
 <button type="button" disabled>Lesson 7 — Antivirus and Endpoint Protection / Kare kwamfuta da na’urorin ƙarshe (Locked)</button>
 <button type="button" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
 <button type="button" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
@@ -386,6 +386,86 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <p aria-live="polite" class="result" id="resultL2_5"></p>
 <p class="notice" id="level2Lesson5Complete" hidden><strong>Level 2 — Lesson 5 Passed!</strong><br/>Network Security is complete. Lesson 6 — Firewalls — is next. / An kammala Network Security. Darasi na 6 — Firewalls — shi ne na gaba.</p>
 <button class="next-button" id="nextLevel2Lesson6Button" type="button" onclick="returnToDashboard()" hidden>Next: Return to Level 2 Roadmap / Na gaba: Komawa jerin darussan Level 2</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+<section class="panel lesson" id="level2lesson6" style="display:none">
+<h2>LEVEL 2 — LESSON 6 / MATSAYI NA 2 — DARASI NA 6</h2>
+<h3>Firewalls / Tacewa da sarrafa zirga-zirgar network</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define a firewall, explain how rules filter traffic, compare common firewall types, understand basic rule components, and describe safe firewall administration.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana firewall, yadda dokokinsa ke tace zirga-zirgar bayanai, bambance nau'ikan firewall, fahimtar abubuwan da ke cikin dokarsa, da bayyana yadda ake sarrafa firewall cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is a Firewall?</h3>
+<p>A firewall is a hardware device, software program or cloud service that monitors and controls network traffic according to defined security rules. It helps separate trusted networks from untrusted networks and reduces unauthorized connections. A firewall is one layer of defence; it does not replace updates, strong authentication, backups or user awareness.</p>
+<h3>2. How Firewall Rules Work</h3>
+<p>A firewall rule tells the firewall what traffic to allow, block or log. Rules may consider:</p>
+<ul><li><strong>Source:</strong> where the traffic comes from, such as an IP address or network.</li><li><strong>Destination:</strong> the device or service the traffic is trying to reach.</li><li><strong>Protocol:</strong> the communication method, such as TCP, UDP or ICMP.</li><li><strong>Port:</strong> the service endpoint, such as TCP 443 commonly used for HTTPS.</li><li><strong>Action:</strong> allow, deny/drop, or log, depending on the firewall.</li><li><strong>Direction:</strong> inbound traffic entering a network/device or outbound traffic leaving it.</li></ul>
+<p>Rule order matters on many firewalls. A broad rule placed too early may override a more specific rule. Administrators should document rules, test changes safely and remove rules that are no longer required.</p>
+<h3>3. Common Types of Firewalls</h3>
+<ul><li><strong>Packet-filtering firewall:</strong> makes decisions using packet information such as addresses, protocol and ports.</li><li><strong>Stateful inspection firewall:</strong> tracks active connections and considers whether packets belong to an expected session.</li><li><strong>Proxy/application firewall:</strong> acts between clients and services and can inspect application-level requests.</li><li><strong>Next-Generation Firewall (NGFW):</strong> may combine traditional filtering with application awareness, intrusion prevention and other security features.</li><li><strong>Host-based firewall:</strong> runs on an individual computer or server and controls that device's traffic.</li><li><strong>Network firewall:</strong> protects a network boundary or segment.</li></ul>
+<h3>4. Inbound and Outbound Traffic</h3>
+<p>Inbound rules control connections coming into a device or network. Outbound rules control connections leaving it. For example, an organization may allow staff devices to reach approved web services while blocking unsolicited inbound connections from the public internet. The correct policy depends on business needs and risk.</p>
+<h3>5. Default-Deny and Least Privilege</h3>
+<p>A default-deny approach blocks traffic unless a rule explicitly permits it. This can reduce exposure, but rules must be designed carefully so legitimate services continue to work. Apply least privilege: allow only the source, destination, protocol and ports that are genuinely needed. Avoid opening all ports or allowing traffic from everywhere just to make a problem disappear.</p>
+<h3>6. Firewall Management and Monitoring</h3>
+<ul><li>Change default administrator credentials and use MFA where available.</li><li>Keep firewall firmware and software updated.</li><li>Use named, documented rules with a clear business reason and owner.</li><li>Review logs for repeated blocked connections, unexpected access and unusual traffic.</li><li>Back up the configuration before approved changes.</li><li>Test changes in a safe way and maintain a rollback plan.</li><li>Review rules periodically and remove obsolete or overly broad permissions.</li></ul>
+<h3>7. Limitations of Firewalls</h3>
+<p>A firewall may not stop phishing, malicious actions by an authorized user, malware already running on a device, or threats hidden inside permitted encrypted traffic. Attackers may also exploit weak passwords or unpatched systems. Use defence in depth: combine firewalls with endpoint protection, patching, MFA, encryption, monitoring and user training.</p>
+<h3>8. Authorized Practical Exercise</h3>
+<p>On your own computer or an approved lab, identify whether a host firewall is enabled, review its existing inbound and outbound rules, and note which applications are allowed. Do not disable protections or change production firewall rules without the system owner's approval. Record the original configuration before any authorized change.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Firewall?</h3>
+<p>Firewall na'ura ce ta hardware, manhaja ko service na cloud da ke sa ido kan zirga-zirgar bayanai a network, sannan ta bari ko ta hana su bisa dokokin tsaro da aka tsara. Yana taimakawa wajen raba network da aka amince da shi da wanda ba a amince da shi ba, tare da rage haɗin da ba shi da izini. Firewall mataki ɗaya ne na kariya; ba ya maye gurbin sabunta software, password mai ƙarfi, backups ko wayar da kan masu amfani.</p>
+<h3>2. Yadda Dokokin Firewall Ke Aiki</h3>
+<p>Dokar firewall tana gaya masa irin zirga-zirgar da zai bari, ya hana ko ya rubuta a log. Dokar na iya la'akari da:</p>
+<ul><li><strong>Source:</strong> inda traffic ya fito, kamar IP address ko network.</li><li><strong>Destination:</strong> na'ura ko service da traffic yake son isa gare ta.</li><li><strong>Protocol:</strong> hanyar sadarwa kamar TCP, UDP ko ICMP.</li><li><strong>Port:</strong> ƙofar service, misali TCP 443 da ake yawan amfani da ita wajen HTTPS.</li><li><strong>Action:</strong> bari (allow), hana (deny/drop), ko rubuta a log.</li><li><strong>Direction:</strong> inbound traffic da ke shigowa, ko outbound traffic da ke fita.</li></ul>
+<p>Jerin dokoki yana da muhimmanci a firewall da yawa. Idan an saka doka mai faɗi a sama, za ta iya rinjayar wata doka ta musamman. Masu gudanarwa su rubuta dalilin kowace doka, su gwada canji cikin aminci, sannan su cire dokokin da ba a buƙata.</p>
+<h3>3. Nau'ikan Firewalls</h3>
+<ul><li><strong>Packet-filtering firewall:</strong> yana yanke hukunci bisa bayanan packet kamar address, protocol da ports.</li><li><strong>Stateful inspection firewall:</strong> yana bibiyar haɗin da ake yi, yana duba ko packet yana cikin session da aka zata.</li><li><strong>Proxy/Application firewall:</strong> yana zama a tsakanin client da service, kuma yana iya binciken buƙatun application.</li><li><strong>Next-Generation Firewall (NGFW):</strong> yana iya haɗa tacewar gargajiya da fahimtar application, intrusion prevention da wasu kayan tsaro.</li><li><strong>Host-based firewall:</strong> yana aiki a kan kwamfuta ko server guda ɗaya domin sarrafa traffic ɗinta.</li><li><strong>Network firewall:</strong> yana kare iyakar network ko wani ɓangare nata.</li></ul>
+<h3>4. Inbound da Outbound Traffic</h3>
+<p>Inbound rules suna sarrafa haɗin da ke shigowa na'ura ko network. Outbound rules kuma suna sarrafa haɗin da ke fita. Misali, ƙungiya na iya barin kwamfutocin ma'aikata su shiga websites da aka amince da su, amma ta hana haɗin da ba a nema ba daga internet zuwa cikin network. Manufar da ta dace tana dogara da buƙatar aiki da haɗarin da ake fuskanta.</p>
+<h3>5. Default-Deny da Least Privilege</h3>
+<p>Default-deny yana hana duk traffic sai wanda wata doka ta amince da shi. Wannan na iya rage haɗari, amma dole ne a tsara dokokin yadda services na halal za su ci gaba da aiki. Least privilege na nufin a bari kawai source, destination, protocol da ports da ake buƙata. Kada a buɗe duk ports ko a bar kowa daga ko'ina saboda kawai ana son a magance matsala cikin gaggawa.</p>
+<h3>6. Gudanarwa da Sa Ido kan Firewall</h3>
+<ul><li>Canza tsohon password na administrator kuma kunna MFA idan akwai.</li><li>Sabunta firmware da software na firewall.</li><li>Yi amfani da dokoki masu suna, rubutaccen bayani da dalilin kasuwanci.</li><li>Duba logs domin gano yawan haɗin da aka hana, shiga da ba a zata ba da traffic na ban mamaki.</li><li>Yi backup na configuration kafin canjin da aka amince da shi.</li><li>Gwada canji cikin aminci kuma shirya hanyar komawa tsohon tsari idan matsala ta taso.</li><li>Riƙa duba dokoki, cire waɗanda suka tsufa ko suka yi faɗi fiye da buƙata.</li></ul>
+<h3>7. Abubuwan da Firewall Ba Zai Iya Yi Shi kaɗai ba</h3>
+<p>Firewall ba lallai ya hana phishing ba, ko mugun aikin user da aka ba izini, ko malware da ya riga ya shiga na'ura, ko barazanar da ta ɓuya cikin encrypted traffic da aka bari. Mahari na iya cin gajiyar password mai rauni ko tsarin da ba a sabunta ba. Saboda haka a haɗa firewall da endpoint protection, updates, MFA, encryption, monitoring da koyar da masu amfani.</p>
+<h3>8. Aikin Gwaji Mai Izini</h3>
+<p>A kwamfutarka ko lab da aka amince da shi, gano ko host firewall yana kunne, duba inbound da outbound rules da suke akwai, sannan ka rubuta applications da aka ba izinin sadarwa. Kada ka kashe kariya ko canza dokokin firewall na tsarin aiki ba tare da izinin mai shi ba. Ka rubuta yadda configuration yake kafin duk wani canjin da aka amince da shi.</p>
+<h3>Assessment — Quiz / Jarabawa</h3>
+<p>Answer all five questions. You need at least 4/5 to pass. Every question and answer is in English and Hausa. / Amsa duk tambayoyi biyar. Kana buƙatar aƙalla 4/5 domin cin darasin. An rubuta tambayoyi da amsoshi da Turanci da Hausa.</p>
+<form id="quizL2_6">
+<div class="question"><p><strong>1. What is the main purpose of a firewall? / Menene babban aikin firewall?</strong></p>
+<label class="option"><input type="radio" name="l2_6q1" value="a"/> To monitor and control network traffic using rules / Sa ido da sarrafa zirga-zirgar network ta amfani da dokoki</label>
+<label class="option"><input type="radio" name="l2_6q1" value="b"/> To increase screen brightness / Ƙara hasken screen</label>
+<label class="option"><input type="radio" name="l2_6q1" value="c"/> To create user photographs / Ƙirƙirar hotunan masu amfani</label>
+<label class="option"><input type="radio" name="l2_6q1" value="d"/> To replace every software update / Maye gurbin duk sabunta software</label></div>
+<div class="question"><p><strong>2. What does an inbound firewall rule control? / Me inbound firewall rule yake sarrafawa?</strong></p>
+<label class="option"><input type="radio" name="l2_6q2" value="a"/> Only the computer's screen / Screen na kwamfuta kawai</label>
+<label class="option"><input type="radio" name="l2_6q2" value="b"/> Traffic entering a device or network / Traffic da ke shigowa na'ura ko network</label>
+<label class="option"><input type="radio" name="l2_6q2" value="c"/> The battery charging speed / Saurin cajin battery</label>
+<label class="option"><input type="radio" name="l2_6q2" value="d"/> The user's typing speed / Saurin rubutun user</label></div>
+<div class="question"><p><strong>3. What does the least-privilege principle mean for firewall rules? / Menene ma'anar least privilege ga dokokin firewall?</strong></p>
+<label class="option"><input type="radio" name="l2_6q3" value="a"/> Allow every connection from everywhere / Bada izinin duk haɗi daga ko'ina</label>
+<label class="option"><input type="radio" name="l2_6q3" value="b"/> Turn off all firewall rules / Kashe duk dokokin firewall</label>
+<label class="option"><input type="radio" name="l2_6q3" value="c"/> Allow only the traffic genuinely required / Bada izinin traffic da ake buƙata kawai</label>
+<label class="option"><input type="radio" name="l2_6q3" value="d"/> Share the administrator password / Raba password na administrator</label></div>
+<div class="question"><p><strong>4. Which is a safe firewall administration practice? / Wanne ne kyakkyawan matakin sarrafa firewall cikin aminci?</strong></p>
+<label class="option"><input type="radio" name="l2_6q4" value="a"/> Disable logging permanently / Kashe logging har abada</label>
+<label class="option"><input type="radio" name="l2_6q4" value="b"/> Open every port to avoid errors / Buɗe duk ports domin guje wa kuskure</label>
+<label class="option"><input type="radio" name="l2_6q4" value="c"/> Use the default password forever / Ci gaba da amfani da tsohon password</label>
+<label class="option"><input type="radio" name="l2_6q4" value="d"/> Back up configuration and document approved changes / Yi backup na configuration kuma rubuta canje-canjen da aka amince da su</label></div>
+<div class="question"><p><strong>5. Why is a firewall not enough by itself? / Me ya sa firewall shi kaɗai bai wadatar ba?</strong></p>
+<label class="option"><input type="radio" name="l2_6q5" value="a"/> It cannot replace other protections such as updates, MFA and endpoint security / Ba zai maye gurbin wasu kariya kamar updates, MFA da endpoint security ba</label>
+<label class="option"><input type="radio" name="l2_6q5" value="b"/> It automatically repairs all hardware / Yana gyara duk hardware kai tsaye</label>
+<label class="option"><input type="radio" name="l2_6q5" value="c"/> It guarantees that phishing never happens / Yana tabbatar da cewa phishing ba zai taɓa faruwa ba</label>
+<label class="option"><input type="radio" name="l2_6q5" value="d"/> It removes the need for backups / Yana kawar da buƙatar backups</label></div>
+<button type="button" onclick="checkLevel2Lesson6()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_6"></p>
+<p class="notice" id="level2Lesson6Complete" hidden><strong>Level 2 — Lesson 6 Passed!</strong><br/>Firewalls is complete. Lesson 7 — Antivirus and Endpoint Protection — is next. / An kammala Firewalls. Darasi na 7 — Antivirus and Endpoint Protection — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson7Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 7 / Na gaba: Jerin Level 2 — Darasi na 7</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1533,11 +1613,13 @@ const level2Lesson2Key = "abap_level2_topic2_windows_administration_passed_v1";
 const level2Lesson3Key = "abap_level2_topic3_command_line_passed_v1";
 const level2Lesson4Key = "abap_level2_topic4_linux_terminal_passed_v1";
 const level2Lesson5Key = "abap_level2_topic5_network_security_passed_v1";
+const level2Lesson6Key = "abap_level2_topic6_firewalls_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
 let level2Lesson4Passed = localStorage.getItem(level2Lesson4Key) === "yes";
 let level2Lesson5Passed = localStorage.getItem(level2Lesson5Key) === "yes";
+let level2Lesson6Passed = localStorage.getItem(level2Lesson6Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -1701,9 +1783,10 @@ function updateLevel2Status(){
   const lesson3Button = document.getElementById("startLevel2Lesson3Button");
   const lesson4Button = document.getElementById("startLevel2Lesson4Button");
   const lesson5Button = document.getElementById("startLevel2Lesson5Button");
+  const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -1729,6 +1812,10 @@ function updateLevel2Status(){
     lesson5Button.disabled = !level2Lesson4Passed;
     lesson5Button.textContent = !level2Lesson4Passed ? "Lesson 5 — Network Security (Locked) / A kulle" : (level2Lesson5Passed ? "Review Lesson 5 — Network Security / Sake duba Lesson 5" : "Start Lesson 5 — Network Security / Fara Lesson 5");
   }
+  if(lesson6Button){
+    lesson6Button.disabled = !level2Lesson5Passed;
+    lesson6Button.textContent = !level2Lesson5Passed ? "Lesson 6 — Firewalls (Locked) / A kulle" : (level2Lesson6Passed ? "Review Lesson 6 — Firewalls / Sake duba Lesson 6" : "Start Lesson 6 — Firewalls / Fara Lesson 6");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -1739,6 +1826,10 @@ function updateLevel2Status(){
   if(done4 && level2Lesson4Passed) done4.hidden = false;
   const done5 = document.getElementById("level2Lesson5Complete");
   if(done5 && level2Lesson5Passed) done5.hidden = false;
+  const done6 = document.getElementById("level2Lesson6Complete");
+  if(done6 && level2Lesson6Passed) done6.hidden = false;
+  const next6 = document.getElementById("nextLevel2Lesson7Button");
+  if(next6 && level2Lesson6Passed) next6.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
   if(next5 && level2Lesson5Passed) next5.hidden = false;
   const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
@@ -1796,6 +1887,22 @@ function checkLevel2Lesson5(){
       const done = document.getElementById("level2Lesson5Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson6Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+function openLevel2Lesson6(){
+  if(!level2Lesson5Passed){ alert("Pass Level 2 Lesson 5 — Network Security — first. / Ka fara ka ci Lesson 5 — Network Security — tukuna."); return; }
+  showLesson("level2lesson6");
+}
+function checkLevel2Lesson6(){
+  gradeQuiz(["l2_6q1","l2_6q2","l2_6q3","l2_6q4","l2_6q5"],
+    {l2_6q1:"a",l2_6q2:"b",l2_6q3:"c",l2_6q4:"d",l2_6q5:"a"},
+    4, "resultL2_6", level2Lesson6Key, () => {
+      level2Lesson6Passed = true;
+      const done = document.getElementById("level2Lesson6Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson7Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
@@ -2176,6 +2283,15 @@ if(level2Lesson5Passed){
   if(doneL25) doneL25.hidden=false;
   if(resultL25) resultL25.textContent="Level 2 Lesson 5 was previously passed. / Ka riga ka ci jarrabawar Lesson 5 na Level 2.";
   if(nextL25) nextL25.hidden=false;
+}
+
+if(level2Lesson6Passed){
+  const doneL26=document.getElementById("level2Lesson6Complete");
+  const resultL26=document.getElementById("resultL2_6");
+  const nextL26=document.getElementById("nextLevel2Lesson7Button");
+  if(doneL26) doneL26.hidden=false;
+  if(resultL26) resultL26.textContent="Level 2 Lesson 6 was previously passed. / Ka riga ka ci jarrabawar Lesson 6 na Level 2.";
+  if(nextL26) nextL26.hidden=false;
 }
 
 updateLevel2Status();
