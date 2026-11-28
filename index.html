@@ -101,7 +101,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson2Button" onclick="openLevel2Lesson2()" disabled>Lesson 2 — Windows Administration / Gudanar da Windows (Locked)</button>
 <button type="button" id="startLevel2Lesson3Button" onclick="openLevel2Lesson3()" disabled>Lesson 3 — Command Line (CMD and PowerShell) / Amfani da umarnin kwamfuta (Locked)</button>
 <button type="button" id="startLevel2Lesson4Button" onclick="openLevel2Lesson4()" disabled>Lesson 4 — Linux Terminal / Yin aiki da umarni a Linux (Locked)</button>
-<button type="button" disabled>Lesson 5 — Network Security / Kare hanyoyin sadarwa (Locked)</button>
+<button type="button" id="startLevel2Lesson5Button" onclick="openLevel2Lesson5()" disabled>Lesson 5 — Network Security / Kare hanyoyin sadarwa (Locked)</button>
 <button type="button" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
 <button type="button" disabled>Lesson 7 — Antivirus and Endpoint Protection / Kare kwamfuta da na’urorin ƙarshe (Locked)</button>
 <button type="button" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
@@ -257,7 +257,135 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_4"></p>
 <p class="notice" id="level2Lesson4Complete" hidden><strong>Level 2 — Lesson 4 Passed!</strong><br/>Linux Terminal is complete. Lesson 5 — Network Security — will be added next. / An kammala Linux Terminal. Za a ƙara Darasi na 5 — Network Security — a gaba.</p>
-<button class="next-button" id="nextAfterLevel2Lesson4Button" type="button" onclick="returnToDashboard()" hidden>Next: Return to Level 2 Roadmap / Na gaba: Komawa jerin darussan Level 2</button>
+<button class="next-button" id="nextAfterLevel2Lesson4Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 5 / Na gaba: Jerin Level 2 — Darasi na 5</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson5" style="display:none">
+<h2>LEVEL 2 — LESSON 5 / MATSAYI NA 2 — DARASI NA 5</h2>
+<h3>Network Security / Kare hanyoyin sadarwa</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain network security, identify common network threats, understand segmentation and secure configuration, recognize monitoring tools, and apply basic defensive practices in an authorized environment.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana network security, gane barazanar network, fahimtar raba network zuwa sassa (segmentation) da saitunan tsaro, sanin kayan sa ido, da amfani da matakan kariya a wurin da aka ba ka izini.</p></div>
+
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Network Security?</h3>
+<p>Network security is the practice of protecting network devices, connections, services and data from unauthorized access, misuse, disruption or damage. It combines policies, secure configurations, monitoring and technical controls. Its goal is to keep information confidential, accurate and available to authorized users.</p>
+<h3>2. Common Network Threats</h3>
+<ul>
+<li><strong>Unauthorized access:</strong> someone accesses a network or device without permission.</li>
+<li><strong>Malware:</strong> malicious software that can steal information, damage systems or disrupt services.</li>
+<li><strong>Phishing:</strong> deceptive messages that trick users into revealing credentials or opening harmful links.</li>
+<li><strong>Denial of Service (DoS):</strong> an attempt to make a service unavailable by overwhelming or disrupting it.</li>
+<li><strong>Eavesdropping:</strong> secretly observing network communications, especially when traffic is not properly protected.</li>
+<li><strong>Misconfiguration:</strong> weak or incorrect settings that expose devices, services or data.</li>
+</ul>
+<h3>3. Network Security Controls</h3>
+<ul>
+<li><strong>Firewalls:</strong> apply rules to allow or block network traffic.</li>
+<li><strong>Access control:</strong> allow only approved users and devices to connect.</li>
+<li><strong>Encryption:</strong> protect data while it travels across a network.</li>
+<li><strong>Antivirus and endpoint protection:</strong> help detect and contain malicious activity on devices.</li>
+<li><strong>Updates and patching:</strong> fix known weaknesses in operating systems and network equipment.</li>
+<li><strong>Backups:</strong> support recovery if data is lost, damaged or encrypted by malware.</li>
+</ul>
+<h3>4. Network Segmentation</h3>
+<p>Segmentation divides a network into smaller, controlled sections. For example, an organization may separate staff computers, guest Wi-Fi, servers and security cameras. This can limit unnecessary access and reduce how far an attacker can move if one device is compromised. VLANs and separate subnets are common ways to organize network segments.</p>
+<h3>5. Secure Network Practices</h3>
+<ul>
+<li>Change default router and access-point passwords.</li>
+<li>Use strong, unique passwords and multi-factor authentication where supported.</li>
+<li>Use modern Wi-Fi security such as WPA2-AES or WPA3; avoid open networks for sensitive work.</li>
+<li>Disable services and remote administration that are not needed.</li>
+<li>Keep routers, switches, access points and endpoint devices updated.</li>
+<li>Use a guest network for visitors and untrusted devices.</li>
+<li>Review logs and alerts for unusual activity.</li>
+<li>Keep an accurate inventory of network devices and authorized users.</li>
+</ul>
+<h3>6. Monitoring and Incident Response</h3>
+<p>Monitoring helps administrators notice unusual connections, unexpected traffic, repeated login failures and changes to network devices. Tools such as firewall logs, router logs, network monitoring systems and intrusion detection systems (IDS) can provide useful evidence. When an incident is suspected, follow the organization's response plan: record what happened, notify the responsible team, isolate affected systems only when authorized, preserve relevant evidence and restore services safely.</p>
+<h3>7. Authorized Practical Checks</h3>
+<p>On your own device or an approved lab, identify the connected network name, review the device's IP configuration, check whether the router firmware is current, and confirm that the Wi-Fi uses a strong security mode. Do not scan, access or test networks without the owner's permission.</p>
+
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Network Security?</h3>
+<p>Network Security shi ne kare na'urorin network, hanyoyin haɗi, services da bayanai daga shiga ba tare da izini ba, amfani da su ba bisa ƙa'ida ba, katsewa ko lalacewa. Yana haɗa dokoki, saitunan tsaro, sa ido da kayan kariya na fasaha. Manufarsa ita ce bayanai su kasance sirri, daidai kuma a samu su ga waɗanda aka ba izini.</p>
+<h3>2. Barazanar da ake samu a Network</h3>
+<ul>
+<li><strong>Unauthorized access:</strong> mutum ya shiga network ko na'ura ba tare da izini ba.</li>
+<li><strong>Malware:</strong> manhaja mai cutarwa da za ta iya satar bayanai, lalata tsarin kwamfuta ko hana aiki.</li>
+<li><strong>Phishing:</strong> saƙon yaudara da ke sa mutum ya bayar da password ko ya buɗe link mai haɗari.</li>
+<li><strong>Denial of Service (DoS):</strong> ƙoƙarin hana service aiki ta hanyar cunkushewa ko kawo cikas.</li>
+<li><strong>Eavesdropping:</strong> sauraro ko leƙen sadarwar network a ɓoye, musamman idan ba a kare traffic yadda ya kamata ba.</li>
+<li><strong>Misconfiguration:</strong> saituna marasa kyau ko kuskure da ke fallasa na'urori, services ko bayanai.</li>
+</ul>
+<h3>3. Kayan Kariyar Network</h3>
+<ul>
+<li><strong>Firewalls:</strong> suna amfani da dokoki wajen bari ko hana zirga-zirgar bayanai.</li>
+<li><strong>Access control:</strong> yana ba masu amfani da na'urorin da aka amince da su damar haɗi kawai.</li>
+<li><strong>Encryption:</strong> yana kare bayanai yayin da suke tafiya ta network.</li>
+<li><strong>Antivirus da endpoint protection:</strong> suna taimakawa wajen gano da dakatar da ayyukan malware a na'urori.</li>
+<li><strong>Updates da patching:</strong> suna gyara sanannun raunin tsaro a operating systems da kayan network.</li>
+<li><strong>Backups:</strong> suna taimakawa wajen dawo da bayanai idan sun ɓace, sun lalace ko malware ya ɓoye su.</li>
+</ul>
+<h3>4. Network Segmentation</h3>
+<p>Segmentation yana raba network zuwa ƙananan sassa masu iko da dokoki daban-daban. Misali, kamfani zai iya ware kwamfutocin ma'aikata, Wi-Fi na baƙi, servers da security cameras. Wannan yana rage damar shiga abubuwan da ba su dace ba, kuma yana rage yadda maharin zai iya bazuwa idan na'ura ɗaya ta kamu. Ana amfani da VLANs da subnets wajen tsara waɗannan sassa.</p>
+<h3>5. Kyawawan Hanyoyin Kare Network</h3>
+<ul>
+<li>Canza tsohon password na router da access point.</li>
+<li>Yi amfani da password mai ƙarfi kuma na musamman, da MFA idan akwai.</li>
+<li>Yi amfani da tsaron Wi-Fi na zamani kamar WPA2-AES ko WPA3; guji open Wi-Fi wajen muhimman ayyuka.</li>
+<li>Kashe services da remote administration da ba a buƙata.</li>
+<li>Sabunta router, switch, access point da sauran na'urori.</li>
+<li>Yi amfani da guest network ga baƙi da na'urorin da ba a amince da su ba.</li>
+<li>Duba logs da alerts domin gano abubuwan da ba su saba ba.</li>
+<li>Riƙe jerin duk na'urorin network da masu amfani da aka ba izini.</li>
+</ul>
+<h3>6. Sa Ido da Amsa wa Matsalar Tsaro</h3>
+<p>Monitoring yana taimaka wa masu kula da network su gano haɗe-haɗe marasa saba, traffic da ba a zata ba, yawan ƙoƙarin shiga da aka kasa, ko canje-canje a na'urorin network. Firewall logs, router logs, network monitoring systems da Intrusion Detection Systems (IDS) na iya bayar da hujjoji masu amfani. Idan an zargi matsalar tsaro, a bi tsarin aikin ƙungiyar: rubuta abin da ya faru, sanar da masu kula, ware na'urar da abin ya shafa ne kawai idan an ba da izini, kiyaye hujjoji, sannan a dawo da aiki cikin aminci.</p>
+<h3>7. Aikin Gwaji Mai Izini</h3>
+<p>A na'urarka ko lab da aka amince da shi, gano sunan network da ka haɗa, duba IP configuration, tabbatar da cewa firmware na router sabo ne, sannan duba cewa Wi-Fi yana amfani da ingantaccen tsarin tsaro. Kada ka bincika, shiga ko gwada network ba tare da izinin mai shi ba.</p>
+
+<h3>Practical Exercise / Aikin Gwaji</h3>
+<p><strong>Task 1:</strong> On your own Wi-Fi router or an authorized lab, find the Wi-Fi security mode (WPA2-AES or WPA3) and check whether the router uses a unique administrator password.</p>
+<p class="hausa"><strong>Aiki na 1:</strong> A router naka ko lab da aka ba ka izini, gano tsarin tsaron Wi-Fi (WPA2-AES ko WPA3), sannan ka duba ko router yana amfani da password na Administrator na musamman.</p>
+<p><strong>Task 2:</strong> Make a simple list of devices that are allowed to use your network. Identify any unknown device and ask the network owner or administrator to verify it before taking action.</p>
+<p class="hausa"><strong>Aiki na 2:</strong> Yi jerin na'urorin da aka yarda su yi amfani da network ɗinka. Idan ka ga na'urar da ba ka sani ba, ka tambayi mai network ko administrator ya tabbatar kafin ka ɗauki mataki.</p>
+
+<h3>Assessment — Quiz / Jarabawa</h3>
+<p>Choose one answer for each question. You need at least 4/5 to pass. / Zaɓi amsa guda ɗaya ga kowace tambaya. Kana buƙatar aƙalla 4/5 domin cin darasin.</p>
+<form id="quizL2_5">
+<div class="question"><p><strong>1. What is the main goal of network security? / Menene babban burin Network Security?</strong></p>
+<label class="option"><input type="radio" name="l2_5q1" value="a"/> Protect networks, devices and data from unauthorized access and disruption / Kare network, na'urori da bayanai daga shiga ba tare da izini ba da kawo cikas</label>
+<label class="option"><input type="radio" name="l2_5q1" value="b"/> Make every file public / Buɗe duk files ga kowa</label>
+<label class="option"><input type="radio" name="l2_5q1" value="c"/> Remove all passwords / Cire duk passwords</label>
+<label class="option"><input type="radio" name="l2_5q1" value="d"/> Turn off all network devices / Kashe duk na'urorin network</label></div>
+<div class="question"><p><strong>2. What does a firewall do? / Me firewall yake yi?</strong></p>
+<label class="option"><input type="radio" name="l2_5q2" value="a"/> Increase screen brightness / Ƙara hasken allo</label>
+<label class="option"><input type="radio" name="l2_5q2" value="b"/> Apply rules to allow or block network traffic / Amfani da dokoki wajen bari ko hana zirga-zirgar network</label>
+<label class="option"><input type="radio" name="l2_5q2" value="c"/> Create user photos / Ƙirƙirar hotunan users</label>
+<label class="option"><input type="radio" name="l2_5q2" value="d"/> Replace the operating system / Maye gurbin operating system</label></div>
+<div class="question"><p><strong>3. Why is network segmentation useful? / Me ya sa network segmentation yake da amfani?</strong></p>
+<label class="option"><input type="radio" name="l2_5q3" value="a"/> It removes the need for updates / Yana kawar da buƙatar updates</label>
+<label class="option"><input type="radio" name="l2_5q3" value="b"/> It makes every device accessible to everyone / Yana ba kowa damar shiga kowace na'ura</label>
+<label class="option"><input type="radio" name="l2_5q3" value="c"/> It separates network areas and can limit unauthorized movement / Yana raba sassan network kuma yana rage bazuwar shiga ba tare da izini ba</label>
+<label class="option"><input type="radio" name="l2_5q3" value="d"/> It disables encryption / Yana kashe encryption</label></div>
+<div class="question"><p><strong>4. Which Wi-Fi security choice is generally recommended? / Wane tsarin tsaron Wi-Fi ne aka fi ba da shawara?</strong></p>
+<label class="option"><input type="radio" name="l2_5q4" value="a"/> Open Wi-Fi for all sensitive work / Open Wi-Fi ga duk ayyukan sirri</label>
+<label class="option"><input type="radio" name="l2_5q4" value="b"/> No password and no encryption / Babu password kuma babu encryption</label>
+<label class="option"><input type="radio" name="l2_5q4" value="c"/> A shared default password / Tsohon password da kowa ke amfani da shi</label>
+<label class="option"><input type="radio" name="l2_5q4" value="d"/> WPA2-AES or WPA3 with a strong unique password / WPA2-AES ko WPA3 tare da password mai ƙarfi kuma na musamman</label></div>
+<div class="question"><p><strong>5. What should you do if you notice an unknown device on a network you manage? / Me ya kamata ka yi idan ka ga na'urar da ba ka sani ba a network da kake kulawa da shi?</strong></p>
+<label class="option"><input type="radio" name="l2_5q5" value="a"/> Ignore it forever / Yi watsi da ita har abada</label>
+<label class="option"><input type="radio" name="l2_5q5" value="b"/> Verify it with the network owner or administrator and follow the approved process / Tabbatar da ita tare da mai network ko administrator, sannan ka bi tsarin da aka amince da shi</label>
+<label class="option"><input type="radio" name="l2_5q5" value="c"/> Attack the device / Kai hari ga na'urar</label>
+<label class="option"><input type="radio" name="l2_5q5" value="d"/> Publish the network password / Sanya password na network a fili</label></div>
+<button type="button" onclick="checkLevel2Lesson5()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_5"></p>
+<p class="notice" id="level2Lesson5Complete" hidden><strong>Level 2 — Lesson 5 Passed!</strong><br/>Network Security is complete. Lesson 6 — Firewalls — is next. / An kammala Network Security. Darasi na 6 — Firewalls — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson6Button" type="button" onclick="returnToDashboard()" hidden>Next: Return to Level 2 Roadmap / Na gaba: Komawa jerin darussan Level 2</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1404,10 +1532,12 @@ const level2Lesson1Key = "abap_level2_topic1_linux_administration_passed_v1";
 const level2Lesson2Key = "abap_level2_topic2_windows_administration_passed_v1";
 const level2Lesson3Key = "abap_level2_topic3_command_line_passed_v1";
 const level2Lesson4Key = "abap_level2_topic4_linux_terminal_passed_v1";
+const level2Lesson5Key = "abap_level2_topic5_network_security_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
 let level2Lesson4Passed = localStorage.getItem(level2Lesson4Key) === "yes";
+let level2Lesson5Passed = localStorage.getItem(level2Lesson5Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -1570,9 +1700,10 @@ function updateLevel2Status(){
   const lesson2Button = document.getElementById("startLevel2Lesson2Button");
   const lesson3Button = document.getElementById("startLevel2Lesson3Button");
   const lesson4Button = document.getElementById("startLevel2Lesson4Button");
+  const lesson5Button = document.getElementById("startLevel2Lesson5Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -1594,6 +1725,10 @@ function updateLevel2Status(){
     lesson4Button.disabled = !level2Lesson3Passed;
     lesson4Button.textContent = !level2Lesson3Passed ? "Lesson 4 — Linux Terminal (Locked) / A kulle" : (level2Lesson4Passed ? "Review Lesson 4 — Linux Terminal / Sake duba Lesson 4" : "Start Lesson 4 — Linux Terminal / Fara Lesson 4");
   }
+  if(lesson5Button){
+    lesson5Button.disabled = !level2Lesson4Passed;
+    lesson5Button.textContent = !level2Lesson4Passed ? "Lesson 5 — Network Security (Locked) / A kulle" : (level2Lesson5Passed ? "Review Lesson 5 — Network Security / Sake duba Lesson 5" : "Start Lesson 5 — Network Security / Fara Lesson 5");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -1602,6 +1737,10 @@ function updateLevel2Status(){
   if(done3 && level2Lesson3Passed) done3.hidden = false;
   const done4 = document.getElementById("level2Lesson4Complete");
   if(done4 && level2Lesson4Passed) done4.hidden = false;
+  const done5 = document.getElementById("level2Lesson5Complete");
+  if(done5 && level2Lesson5Passed) done5.hidden = false;
+  const next5 = document.getElementById("nextLevel2Lesson6Button");
+  if(next5 && level2Lesson5Passed) next5.hidden = false;
   const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
   if(next4 && level2Lesson4Passed) next4.hidden = false;
   const next3 = document.getElementById("nextLevel2Lesson4Button");
@@ -1644,6 +1783,22 @@ function openLevel2Lesson3(){
 function openLevel2Lesson4(){
   if(!level2Lesson3Passed){ alert("Pass Level 2 Lesson 3 — Command Line — first. / Ka fara ka ci Lesson 3 — Command Line — tukuna."); return; }
   showLesson("level2lesson4");
+}
+function openLevel2Lesson5(){
+  if(!level2Lesson4Passed){ alert("Pass Level 2 Lesson 4 — Linux Terminal — first. / Ka fara ka ci Lesson 4 — Linux Terminal — tukuna."); return; }
+  showLesson("level2lesson5");
+}
+function checkLevel2Lesson5(){
+  gradeQuiz(["l2_5q1","l2_5q2","l2_5q3","l2_5q4","l2_5q5"],
+    {l2_5q1:"a",l2_5q2:"b",l2_5q3:"c",l2_5q4:"d",l2_5q5:"b"},
+    4, "resultL2_5", level2Lesson5Key, () => {
+      level2Lesson5Passed = true;
+      const done = document.getElementById("level2Lesson5Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson6Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
 }
 function checkLevel2Lesson4(){
   gradeQuiz(["l2_4q1","l2_4q2","l2_4q3","l2_4q4","l2_4q5"],
@@ -2013,6 +2168,16 @@ if(level2Lesson4Passed){
   if(resultL24) resultL24.textContent="Level 2 Lesson 4 was previously passed. / Ka riga ka ci jarrabawar Lesson 4 na Level 2.";
   if(nextL24) nextL24.hidden=false;
 }
+
+if(level2Lesson5Passed){
+  const doneL25=document.getElementById("level2Lesson5Complete");
+  const resultL25=document.getElementById("resultL2_5");
+  const nextL25=document.getElementById("nextLevel2Lesson6Button");
+  if(doneL25) doneL25.hidden=false;
+  if(resultL25) resultL25.textContent="Level 2 Lesson 5 was previously passed. / Ka riga ka ci jarrabawar Lesson 5 na Level 2.";
+  if(nextL25) nextL25.hidden=false;
+}
+
 updateLevel2Status();
 </script>
 </body>
