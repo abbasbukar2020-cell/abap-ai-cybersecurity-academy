@@ -104,7 +104,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson5Button" onclick="openLevel2Lesson5()" disabled>Lesson 5 — Network Security / Kare hanyoyin sadarwa (Locked)</button>
 <button type="button" id="startLevel2Lesson6Button" onclick="openLevel2Lesson6()" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
 <button type="button" id="startLevel2Lesson7Button" onclick="openLevel2Lesson7()" disabled>Lesson 7 — Antivirus and Endpoint Protection / Kare kwamfuta da na’urorin ƙarshe (Locked)</button>
-<button type="button" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
+<button type="button" id="startLevel2Lesson8Button" onclick="openLevel2Lesson8()" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
 <button type="button" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
 <button type="button" disabled>Lesson 10 — Password Security / Kare kalmomin sirri da amfani da MFA (Locked)</button>
 <button type="button" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
@@ -546,7 +546,85 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_7"></p>
 <p class="notice" id="level2Lesson7Complete" hidden><strong>Level 2 — Lesson 7 Passed!</strong><br/>Antivirus and Endpoint Protection is complete. Lesson 8 — Malware Analysis Fundamentals — is next. / An kammala darasi na 7. Darasi na 8 — Malware Analysis Fundamentals — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson8Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 8 / Na gaba: Jerin Level 2 — Darasi na 8</button>
+<button class="next-button" id="nextLevel2Lesson8Button" type="button" onclick="openLevel2Lesson8()" hidden>Next: Lesson 8 — Malware Analysis Fundamentals / Na gaba: Darasi na 8 — Malware Analysis Fundamentals</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+<section class="panel lesson" id="level2lesson8" style="display:none">
+<h2>LEVEL 2 — LESSON 8 / MATSAYI NA 2 — DARASI NA 8</h2>
+<h3>Malware Analysis Fundamentals / Tushen nazarin malware</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define malware analysis, explain its main goals, distinguish static and dynamic analysis, recognize safe lab practices, understand basic indicators of compromise, and describe how to document findings.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana malware analysis, manufofinsa, bambance static da dynamic analysis, sanin hanyoyin yin aiki cikin aminci, gane alamomin kutsen tsaro, da rubuta sakamakon bincike.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Malware Analysis?</h3>
+<p>Malware analysis is the controlled examination of a suspicious or malicious file, program, script or activity to understand what it does, how it behaves, what it may affect and how defenders can detect or contain it. It is performed for defensive security, incident response and research.</p>
+<h3>2. Main Goals of Malware Analysis</h3>
+<ul><li>Understand the purpose and behavior of a suspicious program.</li><li>Identify files, processes, network connections or system changes it may create.</li><li>Find indicators of compromise (IOCs) that defenders can use for detection.</li><li>Assess possible impact and support safe containment and recovery.</li><li>Share clear findings with the authorized security team.</li></ul>
+<h3>3. Static Analysis</h3>
+<p>Static analysis examines a file without running it. Analysts may inspect its file name, size, cryptographic hash, file type, digital signature, strings and metadata. Static analysis can provide useful clues while reducing the risk of executing the sample, but it may not reveal every behavior, especially when code is packed, encrypted or obfuscated.</p>
+<h3>4. Dynamic Analysis</h3>
+<p>Dynamic analysis observes a sample while it runs in a controlled, isolated environment. Analysts may monitor process activity, file and registry changes, system behavior and network attempts. It can reveal behavior that static inspection cannot, but it carries risk if the environment is not properly isolated and controlled.</p>
+<h3>5. Basic Indicators of Compromise (IOCs)</h3>
+<ul><li><strong>File hash:</strong> a calculated fingerprint, such as SHA-256, used to identify a particular file version.</li><li><strong>File or folder path:</strong> an unusual location where a suspicious file appears.</li><li><strong>Process name:</strong> an unexpected or suspicious running program.</li><li><strong>Network indicator:</strong> a suspicious domain, IP address or connection pattern.</li><li><strong>System change:</strong> unexpected startup entries, scheduled tasks or configuration changes.</li></ul>
+<p>An IOC is a clue, not automatic proof by itself. Verify it with context and trusted security intelligence before making a decision.</p>
+<h3>6. Safe Malware Analysis Rules</h3>
+<ol><li>Only analyze samples when you have explicit authorization and a legitimate defensive purpose.</li><li>Never run suspicious files on your personal or everyday computer.</li><li>Use a properly isolated, disposable lab managed by trained personnel. A virtual machine alone is not a guarantee of safety.</li><li>Do not connect a malware lab to sensitive networks or personal accounts.</li><li>Do not upload confidential files or unknown samples to public scanning services without approval.</li><li>Do not attempt to spread, modify or deploy malware. Focus on observation, detection and containment.</li></ol>
+<h3>7. Documenting Findings</h3>
+<p>A useful report records the date and analyst, authorization and scope, sample name and hash, tools and environment used, observed behavior, relevant IOCs, limitations, confidence level and recommended defensive actions. Keep evidence secure and follow the organization's reporting process.</p>
+<h3>8. Authorized Practical Exercise</h3>
+<p>Without downloading or executing malware, choose a harmless file that you own. Record its file type, size and SHA-256 hash using a trusted built-in or approved tool. Explain why a hash can help identify a file, and why a matching hash alone does not explain what the file does. Do not submit private files to public services.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Malware Analysis?</h3>
+<p>Malware analysis hanya ce ta binciken fayil, program ko script da ake zargi da cutarwa, domin fahimtar abin da yake yi, yadda yake aiki, abin da zai iya shafa, da yadda masu tsaro za su gano ko dakatar da shi. Ana yin wannan bincike ne domin kariya da amsa wa matsalar tsaro.</p>
+<h3>2. Manufofin Malware Analysis</h3>
+<ul><li>Fahimtar manufar da halayen program mai shakku.</li><li>Gano files, processes, network connections ko canje-canjen da zai iya yi.</li><li>Gano Indicators of Compromise (IOCs) da za su taimaka wajen gano barazana.</li><li>Tantance illar da zai iya haifarwa da taimakawa wajen dakatar da matsalar cikin aminci.</li><li>Isar da sakamako ga ƙungiyar tsaro da aka ba izini.</li></ul>
+<h3>3. Static Analysis</h3>
+<p>Static analysis na nufin binciken fayil ba tare da kunna shi ba. Ana iya duba sunansa, girmansa, hash, nau'in fayil, digital signature, rubutun da ke cikinsa da metadata. Wannan yana ba da wasu alamu ba tare da kunna fayil ɗin ba, amma ba lallai ya bayyana duk abin da fayil ɗin zai yi ba.</p>
+<h3>4. Dynamic Analysis</h3>
+<p>Dynamic analysis na lura da yadda sample yake aiki yayin da yake gudana a cikin keɓaɓɓen muhalli mai tsaro. Ana iya lura da processes, canje-canjen files, registry, tsarin kwamfuta da ƙoƙarin haɗin network. Yana iya bayyana halayen da static analysis bai nuna ba, amma yana da haɗari idan ba a ware muhalli yadda ya kamata ba.</p>
+<h3>5. Alamomin Kutsen Tsaro (IOCs)</h3>
+<ul><li><strong>File hash:</strong> lambar yatsa ta dijital da ake amfani da ita wajen gane wani fayil.</li><li><strong>File path:</strong> wurin da aka ajiye fayil mai shakku.</li><li><strong>Process name:</strong> sunan program da ke gudana kuma ake zargi da shi.</li><li><strong>Network indicator:</strong> domain, IP address ko tsarin haɗin network mai shakku.</li><li><strong>System change:</strong> canjin startup, scheduled task ko saitin kwamfuta ba zato ba tsammani.</li></ul>
+<p>IOC alama ce kawai; ba hujja cikakkiya ba ce ita kaɗai. A tabbatar da ita ta amfani da bayanai da amintattun hanyoyin tantancewa.</p>
+<h3>6. Dokokin Yin Bincike Cikin Aminci</h3>
+<ol><li>A yi bincike ne kawai idan akwai izini da manufar tsaro ta gaskiya.</li><li>Kada a kunna fayil mai shakku a kwamfutar yau da kullum.</li><li>A yi amfani da keɓaɓɓen lab da ƙwararru suka tsara. Virtual machine ita kaɗai ba ta tabbatar da cikakken tsaro ba.</li><li>Kada a haɗa lab da network mai muhimman bayanai ko account na kai.</li><li>Kada a tura fayil mai sirri ko sample da ba a sani ba zuwa public scanning service ba tare da izini ba.</li><li>Kada a yaɗa ko tura malware. A mayar da hankali kan lura, ganowa da dakatar da barazana.</li></ol>
+<h3>7. Rubuta Sakamakon Bincike</h3>
+<p>Rahoto mai kyau ya ƙunshi ranar bincike, sunan mai bincike, izini da iyakar aiki, sunan sample da hash, kayan aikin da aka yi amfani da su, halayen da aka gani, IOCs, iyakokin binciken da matakan kariya da ake ba da shawara. A kiyaye shaidun bincike kuma a bi tsarin rahoto na ƙungiya.</p>
+<h3>8. Aikin Gwaji Mai Aminci</h3>
+<p>Ba tare da sauke ko kunna malware ba, zaɓi fayil marar haɗari naka. Rubuta nau'in fayil ɗin, girmansa da SHA-256 hash ta amfani da kayan aiki amintacce. Ka bayyana yadda hash ke taimakawa wajen gane fayil, da kuma dalilin da ya sa hash kaɗai ba ya bayyana abin da fayil ɗin yake yi. Kada ka tura fayil mai sirri zuwa public service.</p>
+<h3>PART C — ASSESSMENT / JARRABAWA</h3>
+<p>Answer all five questions. You need at least 4/5 to pass. / Ka amsa duk tambayoyi biyar. Kana buƙatar aƙalla 4/5 domin cin darasin.</p>
+<form id="level2Lesson8Quiz">
+<div class="question"><p><strong>1. What is the main purpose of malware analysis? / Menene babban manufar malware analysis?</strong></p>
+<label class="option"><input type="radio" name="l2_8q1" value="a"/> To understand suspicious software and support defense / Fahimtar software mai shakku da taimakawa wajen kariya</label>
+<label class="option"><input type="radio" name="l2_8q1" value="b"/> To spread malware to more computers / Yaɗa malware zuwa wasu kwamfutoci</label>
+<label class="option"><input type="radio" name="l2_8q1" value="c"/> To steal passwords / Satar passwords</label>
+<label class="option"><input type="radio" name="l2_8q1" value="d"/> To disable all security tools / Kashe duk kayan aikin tsaro</label></div>
+<div class="question"><p><strong>2. What happens during static analysis? / Me ake yi yayin static analysis?</strong></p>
+<label class="option"><input type="radio" name="l2_8q2" value="a"/> The sample is spread across a network / Ana yaɗa sample a network</label>
+<label class="option"><input type="radio" name="l2_8q2" value="b"/> The file is examined without executing it / Ana binciken fayil ba tare da kunna shi ba</label>
+<label class="option"><input type="radio" name="l2_8q2" value="c"/> All files are deleted / Ana goge duk fayiloli</label>
+<label class="option"><input type="radio" name="l2_8q2" value="d"/> The computer is disconnected permanently / Ana cire kwamfuta daga network har abada</label></div>
+<div class="question"><p><strong>3. Why must dynamic analysis use an isolated, controlled lab? / Me ya sa dynamic analysis ke buƙatar keɓaɓɓen lab mai kulawa?</strong></p>
+<label class="option"><input type="radio" name="l2_8q3" value="a"/> To make malware stronger / Domin ƙarfafa malware</label>
+<label class="option"><input type="radio" name="l2_8q3" value="b"/> To allow the sample to attack public systems / Domin sample ya kai hari ga systems na jama'a</label>
+<label class="option"><input type="radio" name="l2_8q3" value="c"/> To reduce the risk of harming real devices and networks / Domin rage haɗarin cutar da na'urori da networks na gaske</label>
+<label class="option"><input type="radio" name="l2_8q3" value="d"/> To avoid documenting results / Domin guje wa rubuta sakamako</label></div>
+<div class="question"><p><strong>4. Which of these is an example of an IOC? / Wanne daga cikin waɗannan misali ne na IOC?</strong></p>
+<label class="option"><input type="radio" name="l2_8q4" value="a"/> A normal wallpaper image / Hoton wallpaper na yau da kullum</label>
+<label class="option"><input type="radio" name="l2_8q4" value="b"/> A computer's screen brightness / Hasken screen na kwamfuta</label>
+<label class="option"><input type="radio" name="l2_8q4" value="c"/> The keyboard language setting / Saitin harshen keyboard</label>
+<label class="option"><input type="radio" name="l2_8q4" value="d"/> A suspicious domain or file hash / Domain ko file hash da ake zargi da shi</label></div>
+<div class="question"><p><strong>5. What is the safest rule when handling a suspicious sample? / Wanne ne mafi aminci yayin mu'amala da sample mai shakku?</strong></p>
+<label class="option"><input type="radio" name="l2_8q5" value="a"/> Run it on your personal laptop / Ka kunna shi a laptop ɗinka na kanka</label>
+<label class="option"><input type="radio" name="l2_8q5" value="b"/> Send it to friends to test / Ka aika wa abokai su gwada</label>
+<label class="option"><input type="radio" name="l2_8q5" value="c"/> Analyze only with authorization in a properly isolated lab / Yi bincike ne kawai da izini a keɓaɓɓen lab mai tsaro</label>
+<label class="option"><input type="radio" name="l2_8q5" value="d"/> Disable security software before opening it / Kashe security software kafin buɗe shi</label></div>
+<button type="button" onclick="checkLevel2Lesson8()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_8"></p>
+<p class="notice" id="level2Lesson8Complete" hidden><strong>Level 2 — Lesson 8 Passed!</strong><br/>Malware Analysis Fundamentals is complete. Lesson 9 — Phishing and Social Engineering — is next. / An kammala darasi na 8. Darasi na 9 — Phishing and Social Engineering — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson9Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 9 / Na gaba: Jerin Level 2 — Darasi na 9</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1696,6 +1774,7 @@ const level2Lesson4Key = "abap_level2_topic4_linux_terminal_passed_v1";
 const level2Lesson5Key = "abap_level2_topic5_network_security_passed_v1";
 const level2Lesson6Key = "abap_level2_topic6_firewalls_passed_v1";
 const level2Lesson7Key = "abap_level2_topic7_antivirus_endpoint_passed_v1";
+const level2Lesson8Key = "abap_level2_topic8_malware_analysis_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -1703,6 +1782,7 @@ let level2Lesson4Passed = localStorage.getItem(level2Lesson4Key) === "yes";
 let level2Lesson5Passed = localStorage.getItem(level2Lesson5Key) === "yes";
 let level2Lesson6Passed = localStorage.getItem(level2Lesson6Key) === "yes";
 let level2Lesson7Passed = localStorage.getItem(level2Lesson7Key) === "yes";
+let level2Lesson8Passed = localStorage.getItem(level2Lesson8Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -1869,7 +1949,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -1904,6 +1984,11 @@ function updateLevel2Status(){
     lesson7Button.disabled = !level2Lesson6Passed;
     lesson7Button.textContent = !level2Lesson6Passed ? "Lesson 7 — Antivirus and Endpoint Protection (Locked) / A kulle" : (level2Lesson7Passed ? "Review Lesson 7 — Antivirus and Endpoint Protection / Sake duba Lesson 7" : "Start Lesson 7 — Antivirus and Endpoint Protection / Fara Lesson 7");
   }
+  const lesson8Button = document.getElementById("startLevel2Lesson8Button");
+  if(lesson8Button){
+    lesson8Button.disabled = !level2Lesson7Passed;
+    lesson8Button.textContent = !level2Lesson7Passed ? "Lesson 8 — Malware Analysis Fundamentals (Locked) / A kulle" : (level2Lesson8Passed ? "Review Lesson 8 — Malware Analysis Fundamentals / Sake duba Lesson 8" : "Start Lesson 8 — Malware Analysis Fundamentals / Fara Lesson 8");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -1922,6 +2007,10 @@ function updateLevel2Status(){
   if(done7 && level2Lesson7Passed) done7.hidden = false;
   const next7 = document.getElementById("nextLevel2Lesson8Button");
   if(next7 && level2Lesson7Passed) next7.hidden = false;
+  const done8 = document.getElementById("level2Lesson8Complete");
+  if(done8 && level2Lesson8Passed) done8.hidden = false;
+  const next8 = document.getElementById("nextLevel2Lesson9Button");
+  if(next8 && level2Lesson8Passed) next8.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
   if(next5 && level2Lesson5Passed) next5.hidden = false;
   const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
@@ -2011,6 +2100,22 @@ function checkLevel2Lesson7(){
       const done = document.getElementById("level2Lesson7Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson8Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+function openLevel2Lesson8(){
+  if(!level2Lesson7Passed){ alert("Pass Level 2 Lesson 7 — Antivirus and Endpoint Protection — first. / Ka fara ka ci Lesson 7 — Antivirus and Endpoint Protection — tukuna."); return; }
+  showLesson("level2lesson8");
+}
+function checkLevel2Lesson8(){
+  gradeQuiz(["l2_8q1","l2_8q2","l2_8q3","l2_8q4","l2_8q5"],
+    {l2_8q1:"a",l2_8q2:"b",l2_8q3:"c",l2_8q4:"d",l2_8q5:"c"},
+    4, "resultL2_8", level2Lesson8Key, () => {
+      level2Lesson8Passed = true;
+      const done = document.getElementById("level2Lesson8Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson9Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
