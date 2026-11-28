@@ -105,7 +105,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson6Button" onclick="openLevel2Lesson6()" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
 <button type="button" id="startLevel2Lesson7Button" onclick="openLevel2Lesson7()" disabled>Lesson 7 — Antivirus and Endpoint Protection / Kare kwamfuta da na’urorin ƙarshe (Locked)</button>
 <button type="button" id="startLevel2Lesson8Button" onclick="openLevel2Lesson8()" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
-<button type="button" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
+<button type="button" id="startLevel2Lesson9Button" onclick="openLevel2Lesson9()" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
 <button type="button" disabled>Lesson 10 — Password Security / Kare kalmomin sirri da amfani da MFA (Locked)</button>
 <button type="button" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
 <button type="button" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
@@ -624,7 +624,155 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_8"></p>
 <p class="notice" id="level2Lesson8Complete" hidden><strong>Level 2 — Lesson 8 Passed!</strong><br/>Malware Analysis Fundamentals is complete. Lesson 9 — Phishing and Social Engineering — is next. / An kammala darasi na 8. Darasi na 9 — Phishing and Social Engineering — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson9Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 9 / Na gaba: Jerin Level 2 — Darasi na 9</button>
+<button class="next-button" id="nextLevel2Lesson9Button" type="button" onclick="openLevel2Lesson9()" hidden>Next: Level 2 — Lesson 9: Phishing and Social Engineering / Na gaba: Jerin Level 2 — Darasi na 9</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson9" style="display:none">
+<h2>LEVEL 2 — LESSON 9 / MATSAYI NA 2 — DARASI NA 9</h2>
+<h3>Phishing and Social Engineering / Yaudarar mutane ta hanyar saƙonni ko hulɗa</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define phishing and social engineering, recognize common attack methods and warning signs, verify suspicious requests, respond safely to suspected phishing, and explain how organizations reduce human-targeted risks.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana phishing da social engineering, gane hanyoyin yaudara da alamominsu, tantance saƙonni ko buƙatu masu shakku, ɗaukar matakin kariya idan ka ga phishing, da bayyana yadda ƙungiyoyi ke rage haɗarin yaudarar mutane.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Social Engineering?</h3>
+<p>Social engineering is the use of deception or psychological manipulation to persuade people to reveal information, send money, grant access or take an unsafe action. Instead of attacking technology directly, an attacker targets human trust, emotions, habits or sense of urgency.</p>
+<h3>2. What Is Phishing?</h3>
+<p>Phishing is a common form of social engineering. An attacker sends a deceptive email, text message, social media message or website link that appears to come from a trusted person or organization. The goal may be to steal passwords, payment details or personal information, deliver malware, or trick a person into approving an action.</p>
+<h3>3. Common Types of Phishing</h3>
+<ul>
+<li><strong>Email phishing:</strong> deceptive bulk emails sent to many people.</li>
+<li><strong>Spear phishing:</strong> a targeted message tailored to a particular person or organization.</li>
+<li><strong>Whaling:</strong> a targeted attempt against senior leaders or high-value individuals.</li>
+<li><strong>Smishing:</strong> phishing through SMS or text messages.</li>
+<li><strong>Vishing:</strong> phishing through voice calls.</li>
+<li><strong>Clone phishing:</strong> a fake copy of a legitimate message, altered to include a malicious link or attachment.</li>
+<li><strong>Business Email Compromise (BEC):</strong> impersonation or compromise of a business email account to manipulate payments or sensitive business actions.</li>
+</ul>
+<h3>4. Warning Signs of a Phishing Attempt</h3>
+<ul>
+<li>An unexpected message asking you to act immediately or threatening account closure.</li>
+<li>A sender address, phone number or website domain that does not match the genuine organization.</li>
+<li>Requests for passwords, one-time codes, bank details or confidential information.</li>
+<li>Links with misspelled, shortened or unfamiliar domains.</li>
+<li>Unexpected attachments, especially files asking you to enable macros or install software.</li>
+<li>Unusual payment instructions or a sudden change to a supplier's bank details.</li>
+<li>Unexpected requests to bypass normal approval or verification procedures.</li>
+</ul>
+<p>Good grammar and a familiar logo do not prove that a message is genuine. Attackers can copy branding and write convincing messages. A warning sign should prompt independent verification, not an assumption based on appearance alone.</p>
+<h3>5. How to Verify a Suspicious Message</h3>
+<ol>
+<li>Do not click links, open unexpected attachments or reply with sensitive information.</li>
+<li>Contact the person or organization using a trusted phone number, saved contact or official website that you find independently—not the contact details in the suspicious message.</li>
+<li>For payment or account changes, use a second trusted channel and follow the organization's approval process.</li>
+<li>Check the complete sender address and domain carefully, but remember that these checks alone are not conclusive.</li>
+<li>Report the message to your IT or security team, email provider or relevant organization using its official reporting process.</li>
+</ol>
+<h3>6. What to Do If You Clicked or Shared Information</h3>
+<ul>
+<li>Stop interacting with the message and report the incident promptly.</li>
+<li>If you entered a password, change it from a trusted device using the genuine service website. Change reused passwords on other accounts too.</li>
+<li>If available, revoke active sessions, review account activity and enable multi-factor authentication.</li>
+<li>If you shared a one-time code or approved an unexpected login, contact the service provider or security team immediately.</li>
+<li>If money or bank details are involved, contact your bank through its official number without delay.</li>
+<li>Do not delete evidence before reporting; follow the organization's incident-response instructions.</li>
+</ul>
+<h3>7. How Organizations Reduce Social Engineering Risk</h3>
+<ul>
+<li>Provide regular, practical security-awareness training.</li>
+<li>Use multi-factor authentication, preferably phishing-resistant methods where available.</li>
+<li>Require independent verification and dual approval for sensitive payments or account changes.</li>
+<li>Configure email authentication and filtering, keep systems updated, and monitor suspicious activity.</li>
+<li>Make reporting easy and encourage people to report mistakes quickly without fear of blame.</li>
+</ul>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Social Engineering?</h3>
+<p>Social engineering hanya ce ta amfani da yaudara ko rinjayar tunanin mutum domin sa shi ya bayyana bayanai, aika kuɗi, ba da izini ko yin abin da zai jefa shi cikin haɗari. Maimakon kai hari ga fasaha kai tsaye, mai hari yana amfani da amincewar mutane, motsin zuciya, al'ada ko gaggawa.</p>
+<h3>2. Menene Phishing?</h3>
+<p>Phishing wani sanannen nau'in social engineering ne. Mai hari yana aika saƙon email, SMS, saƙon social media ko link na website na bogi wanda yake kama da na mutum ko ƙungiya amintacciya. Manufarsa na iya zama satar password, bayanan biyan kuɗi ko bayanan sirri, tura malware, ko yaudarar mutum ya amince da wani aiki.</p>
+<h3>3. Nau'o'in Phishing</h3>
+<ul>
+<li><strong>Email phishing:</strong> aika saƙonnin bogi ta email ga mutane da yawa.</li>
+<li><strong>Spear phishing:</strong> saƙon yaudara da aka shirya musamman domin wani mutum ko ƙungiya.</li>
+<li><strong>Whaling:</strong> kai hari ta yaudara ga manyan shugabanni ko mutane masu muhimmanci.</li>
+<li><strong>Smishing:</strong> phishing ta hanyar SMS ko saƙon waya.</li>
+<li><strong>Vishing:</strong> phishing ta hanyar kiran waya.</li>
+<li><strong>Clone phishing:</strong> ƙirƙirar kwafin saƙo na gaskiya amma a sauya shi da link ko attachment mai haɗari.</li>
+<li><strong>Business Email Compromise (BEC):</strong> yin kwaikwayon ko kutsawa cikin email na kasuwanci domin yaudarar mutane su aika kuɗi ko bayanan sirri.</li>
+</ul>
+<h3>4. Alamomin Saƙon Phishing</h3>
+<ul>
+<li>Saƙon da ba ka yi tsammani ba, yana neman ka yi gaggawa ko yana barazanar rufe account.</li>
+<li>Adireshin mai aikawa, lambar waya ko domain da bai dace da na ƙungiyar gaskiya ba.</li>
+<li>Neman password, one-time code, bayanan banki ko wasu bayanan sirri.</li>
+<li>Link mai kuskuren rubutu, wanda aka taƙaita ko domain da ba ka sani ba.</li>
+<li>Attachment da ba ka yi tsammani ba, musamman wanda ke neman ka kunna macros ko shigar da software.</li>
+<li>Canjin umarnin biyan kuɗi ko sabon account na banki da aka ce na mai kaya ne.</li>
+<li>Neman ka kauce wa tsarin tantancewa ko amincewa da aka saba bi.</li>
+</ul>
+<p>Rubutu mai kyau ko logo da ka sani ba hujja ba ce cewa saƙon gaskiya ne. Masu hari na iya kwaikwayon tambarin kamfani da rubuta saƙo mai kama da na gaskiya. Idan ka ga alama mai shakku, ka tantance ta wata hanya mai zaman kanta.</p>
+<h3>5. Yadda Ake Tantance Saƙon da Ake Zargi</h3>
+<ol>
+<li>Kada ka danna link, buɗe attachment da ba ka yi tsammani ba, ko amsa da bayanan sirri.</li>
+<li>Ka tuntuɓi mutum ko ƙungiyar ta amfani da lambar waya da ka riga ka amince da ita, contact ɗin da ka ajiye, ko official website da ka nema da kanka—ba bayanan da ke cikin saƙon ba.</li>
+<li>Idan batun kuɗi ko canjin account ne, yi amfani da wata hanya ta daban da aka amince da ita, sannan ka bi tsarin amincewa.</li>
+<li>Ka duba cikakken adireshin email da domain, amma ka tuna wannan bincike shi kaɗai ba ya tabbatar da gaskiya.</li>
+<li>Ka kai rahoto ga IT ko security team, email provider ko ƙungiyar da abin ya shafa ta hanyar official reporting process.</li>
+</ol>
+<h3>6. Me Za Ka Yi Idan Ka Danna Link ko Ka Bayar da Bayani?</h3>
+<ul>
+<li>Ka daina hulɗa da saƙon kuma ka kai rahoto da wuri.</li>
+<li>Idan ka shigar da password, ka canza shi daga na'urar da ka amince da ita ta official website. Ka canza shi a sauran accounts idan ka sake amfani da password ɗin.</li>
+<li>Idan akwai damar hakan, ka soke sessions da ke aiki, duba tarihin account, sannan ka kunna multi-factor authentication.</li>
+<li>Idan ka bayar da one-time code ko ka amince da login da ba ka sani ba, ka tuntubi mai kula da service ko security team nan take.</li>
+<li>Idan kuɗi ko bayanan banki sun shiga, ka kira bankinka ta official number ba tare da ɓata lokaci ba.</li>
+<li>Kada ka goge shaidar abin da ya faru kafin ka kai rahoto; ka bi umarnin incident-response na ƙungiyarka.</li>
+</ul>
+<h3>7. Yadda Ƙungiyoyi Ke Rage Haɗarin Social Engineering</h3>
+<ul>
+<li>Ba da horon tsaro akai-akai mai amfani a aikace.</li>
+<li>Amfani da multi-factor authentication, musamman hanyoyin da phishing ba ya iya yaudararsu idan akwai.</li>
+<li>Buƙatar tantancewa ta wata hanya da amincewar mutane biyu ga manyan kuɗaɗe ko canjin account.</li>
+<li>Saita kariyar email, sabunta systems, da sa ido kan ayyukan da ake zargi.</li>
+<li>Sauƙaƙa hanyar kai rahoto, kuma a ƙarfafa mutane su sanar da kuskure da wuri ba tare da tsoron zargi ba.</li>
+</ul>
+<h3>Practical Exercise / Aikin Gwaji</h3>
+<p>Read a sample suspicious message supplied by your instructor or create a harmless fictional example. Identify the sender, requested action, urgency, link or attachment, and any warning signs. Do not click the link or open the attachment. Explain how you would verify the request through a trusted independent channel and report it.</p>
+<p class="hausa">Karanta misalin saƙon da ake zargi wanda malami ya bayar, ko ƙirƙiri misali na bogi marar haɗari. Gano mai aikawa, abin da yake nema, gaggawa, link ko attachment, da alamomin shakku. Kada ka danna link ko buɗe attachment. Bayyana yadda za ka tantance buƙatar ta wata hanya amintacciya da kuma yadda za ka kai rahoto.</p>
+<h3>ASSESSMENT — QUIZ (5 QUESTIONS) / JARRABAWA — TAMBAYOYI 5</h3>
+<p>Answer all five questions. You need at least <strong>4/5</strong> to pass. / Ka amsa duk tambayoyi biyar. Kana buƙatar aƙalla <strong>4/5</strong> domin cin darasin.</p>
+<form id="level2Lesson9Quiz">
+<div class="question"><p><strong>1. What is the main goal of phishing? / Menene babban manufar phishing?</strong></p>
+<label class="option"><input type="radio" name="l2_9q1" value="a"/> To trick people into revealing information or taking unsafe actions / Yaudarar mutane su bayyana bayanai ko su yi abin da ba shi da aminci</label>
+<label class="option"><input type="radio" name="l2_9q1" value="b"/> To improve computer speed / Ƙara saurin kwamfuta</label>
+<label class="option"><input type="radio" name="l2_9q1" value="c"/> To back up files automatically / Yin backup na files kai tsaye</label>
+<label class="option"><input type="radio" name="l2_9q1" value="d"/> To repair network cables / Gyara wayoyin network</label></div>
+<div class="question"><p><strong>2. What is smishing? / Menene smishing?</strong></p>
+<label class="option"><input type="radio" name="l2_9q2" value="a"/> Phishing through voice calls / Phishing ta kiran waya</label>
+<label class="option"><input type="radio" name="l2_9q2" value="b"/> Phishing through SMS or text messages / Phishing ta SMS ko saƙonnin rubutu</label>
+<label class="option"><input type="radio" name="l2_9q2" value="c"/> A type of firewall / Wani nau'in firewall</label>
+<label class="option"><input type="radio" name="l2_9q2" value="d"/> A file backup method / Hanyar backup na fayil</label></div>
+<div class="question"><p><strong>3. How should you verify an unexpected request for money? / Ta yaya ya kamata ka tantance buƙatar kuɗi da ba ka yi tsammani ba?</strong></p>
+<label class="option"><input type="radio" name="l2_9q3" value="a"/> Reply to the same message and trust the answer / Amsa saƙon ɗin kuma ka yarda da amsar</label>
+<label class="option"><input type="radio" name="l2_9q3" value="b"/> Pay immediately because it says urgent / Biya nan take saboda an ce gaggawa ce</label>
+<label class="option"><input type="radio" name="l2_9q3" value="c"/> Verify through a trusted, independent contact channel / Tantance ta hanyar contact mai aminci da ba ta cikin saƙon</label>
+<label class="option"><input type="radio" name="l2_9q3" value="d"/> Forward it to everyone / A tura wa kowa</label></div>
+<div class="question"><p><strong>4. What should you do if you entered your password on a phishing site? / Me ya kamata ka yi idan ka shigar da password a phishing site?</strong></p>
+<label class="option"><input type="radio" name="l2_9q4" value="a"/> Ignore it and keep using the same password / Yi watsi da shi ka ci gaba da amfani da password ɗin</label>
+<label class="option"><input type="radio" name="l2_9q4" value="b"/> Share the password with friends / Ka raba password ɗin da abokai</label>
+<label class="option"><input type="radio" name="l2_9q4" value="c"/> Turn off all security updates / Kashe duk security updates</label>
+<label class="option"><input type="radio" name="l2_9q4" value="d"/> Change it using the genuine service from a trusted device and report the incident / Canza shi ta official service daga na'urar aminci sannan ka kai rahoto</label></div>
+<div class="question"><p><strong>5. Which is a good organizational defense against social engineering? / Wanne ne kyakkyawar kariya ga ƙungiya daga social engineering?</strong></p>
+<label class="option"><input type="radio" name="l2_9q5" value="a"/> Allow urgent payment changes without checks / Amince da canjin biyan kuɗi cikin gaggawa ba tare da tantancewa ba</label>
+<label class="option"><input type="radio" name="l2_9q5" value="b"/> Remove all reporting channels / Cire duk hanyoyin kai rahoto</label>
+<label class="option"><input type="radio" name="l2_9q5" value="c"/> Reuse one password for every account / Amfani da password guda a duk accounts</label>
+<label class="option"><input type="radio" name="l2_9q5" value="d"/> Train staff and independently verify sensitive requests / Horar da ma'aikata da tantance buƙatu masu muhimmanci ta wata hanya</label></div>
+<button type="button" onclick="checkLevel2Lesson9()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_9"></p>
+<p class="notice" id="level2Lesson9Complete" hidden><strong>Level 2 — Lesson 9 Passed!</strong><br/>Phishing and Social Engineering is complete. Lesson 10 — Password Security — is next. / An kammala darasi na 9. Darasi na 10 — Password Security — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson10Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 10 / Na gaba: Jerin Level 2 — Darasi na 10</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1775,6 +1923,7 @@ const level2Lesson5Key = "abap_level2_topic5_network_security_passed_v1";
 const level2Lesson6Key = "abap_level2_topic6_firewalls_passed_v1";
 const level2Lesson7Key = "abap_level2_topic7_antivirus_endpoint_passed_v1";
 const level2Lesson8Key = "abap_level2_topic8_malware_analysis_passed_v1";
+const level2Lesson9Key = "abap_level2_topic9_phishing_social_engineering_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -1783,6 +1932,7 @@ let level2Lesson5Passed = localStorage.getItem(level2Lesson5Key) === "yes";
 let level2Lesson6Passed = localStorage.getItem(level2Lesson6Key) === "yes";
 let level2Lesson7Passed = localStorage.getItem(level2Lesson7Key) === "yes";
 let level2Lesson8Passed = localStorage.getItem(level2Lesson8Key) === "yes";
+let level2Lesson9Passed = localStorage.getItem(level2Lesson9Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -1949,7 +2099,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -1989,6 +2139,11 @@ function updateLevel2Status(){
     lesson8Button.disabled = !level2Lesson7Passed;
     lesson8Button.textContent = !level2Lesson7Passed ? "Lesson 8 — Malware Analysis Fundamentals (Locked) / A kulle" : (level2Lesson8Passed ? "Review Lesson 8 — Malware Analysis Fundamentals / Sake duba Lesson 8" : "Start Lesson 8 — Malware Analysis Fundamentals / Fara Lesson 8");
   }
+  const lesson9Button = document.getElementById("startLevel2Lesson9Button");
+  if(lesson9Button){
+    lesson9Button.disabled = !level2Lesson8Passed;
+    lesson9Button.textContent = !level2Lesson8Passed ? "Lesson 9 — Phishing and Social Engineering (Locked) / A kulle" : (level2Lesson9Passed ? "Review Lesson 9 — Phishing and Social Engineering / Sake duba Lesson 9" : "Start Lesson 9 — Phishing and Social Engineering / Fara Lesson 9");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2011,6 +2166,10 @@ function updateLevel2Status(){
   if(done8 && level2Lesson8Passed) done8.hidden = false;
   const next8 = document.getElementById("nextLevel2Lesson9Button");
   if(next8 && level2Lesson8Passed) next8.hidden = false;
+  const done9 = document.getElementById("level2Lesson9Complete");
+  if(done9 && level2Lesson9Passed) done9.hidden = false;
+  const next9 = document.getElementById("nextLevel2Lesson10Button");
+  if(next9 && level2Lesson9Passed) next9.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
   if(next5 && level2Lesson5Passed) next5.hidden = false;
   const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
@@ -2116,6 +2275,22 @@ function checkLevel2Lesson8(){
       const done = document.getElementById("level2Lesson8Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson9Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+function openLevel2Lesson9(){
+  if(!level2Lesson8Passed){ alert("Pass Level 2 Lesson 8 — Malware Analysis Fundamentals — first. / Ka fara ka ci Lesson 8 — Malware Analysis Fundamentals — tukuna."); return; }
+  showLesson("level2lesson9");
+}
+function checkLevel2Lesson9(){
+  gradeQuiz(["l2_9q1","l2_9q2","l2_9q3","l2_9q4","l2_9q5"],
+    {l2_9q1:"a",l2_9q2:"b",l2_9q3:"c",l2_9q4:"d",l2_9q5:"d"},
+    4, "resultL2_9", level2Lesson9Key, () => {
+      level2Lesson9Passed = true;
+      const done = document.getElementById("level2Lesson9Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson10Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
