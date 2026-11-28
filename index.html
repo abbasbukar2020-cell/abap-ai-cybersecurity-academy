@@ -100,7 +100,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Button" onclick="openLevel2Lesson1()" disabled>Lesson 1 — Linux Administration / Gudanar da Linux (Locked)</button>
 <button type="button" id="startLevel2Lesson2Button" onclick="openLevel2Lesson2()" disabled>Lesson 2 — Windows Administration / Gudanar da Windows (Locked)</button>
 <button type="button" id="startLevel2Lesson3Button" onclick="openLevel2Lesson3()" disabled>Lesson 3 — Command Line (CMD and PowerShell) / Amfani da umarnin kwamfuta (Locked)</button>
-<button type="button" disabled>Lesson 4 — Linux Terminal / Yin aiki da umarni a Linux (Locked)</button>
+<button type="button" id="startLevel2Lesson4Button" onclick="openLevel2Lesson4()" disabled>Lesson 4 — Linux Terminal / Yin aiki da umarni a Linux (Locked)</button>
 <button type="button" disabled>Lesson 5 — Network Security / Kare hanyoyin sadarwa (Locked)</button>
 <button type="button" disabled>Lesson 6 — Firewalls / Tacewa da sarrafa zirga-zirgar network (Locked)</button>
 <button type="button" disabled>Lesson 7 — Antivirus and Endpoint Protection / Kare kwamfuta da na’urorin ƙarshe (Locked)</button>
@@ -119,6 +119,148 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <p class="small">Level 2 follows the official 18-topic roadmap. Each lesson unlocks only after the previous lesson is passed. / Level 2 yana bin ainihin roadmap mai darussa 18. Kowane darasi zai buɗe ne bayan an ci wanda ke gabansa.</p>
 </section>
 <section class="panel"><h2>Six-Level Professional Roadmap</h2><p>The order and topic counts below follow the supplied Cybersecurity &amp; Ethical Hacking Complete Professional Training Roadmap.</p><ol><li><strong>Level 1 — Beginner (15 topics)</strong> — Computer, internet, networking and cybersecurity foundations.</li><li><strong>Level 2 — Intermediate (18 topics)</strong> — Protecting devices, operating systems and networks.</li><li><strong>Level 3 — Advanced (21 topics)</strong> — Authorized security testing and threat investigation in labs.</li><li><strong>Level 4 — Specialist (19 topics)</strong> — Choosing and developing a specialist cybersecurity discipline.</li><li><strong>Level 5 — Expert / Master (20 topics)</strong> — Advanced security projects, architecture and research.</li><li><strong>Level 6 — Executive / Strategic Leadership (18 topics)</strong> — Leadership, governance, risk, policy and strategic security.</li></ol><p class="notice" id="roadmapAlignmentNotice">Curriculum alignment: Lessons 1–10 now follow the first ten topics in the official Level 1 roadmap. Older legacy material is not counted toward Level 1 completion and will not be presented as a substitute for the official topic order.</p></section>
+
+
+<section class="panel lesson" id="level2lesson4" style="display:none">
+<h2>LEVEL 2 — LESSON 4 / MATSAYI NA 2 — DARASI NA 4</h2>
+<h3>Linux Terminal / Yin aiki da umarni a Linux</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to open a Linux terminal, understand the shell prompt, navigate directories, create and inspect files, manage permissions safely, and use basic commands for system and network checks.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya buɗe Linux Terminal, fahimtar alamar shell prompt, zagayawa cikin directories, ƙirƙira da duba files, sarrafa permissions cikin aminci, da amfani da commands na asali wajen duba tsarin kwamfuta da network.</p></div>
+
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is a Linux Terminal?</h3>
+<p>A Linux terminal is a text-based interface where you type commands to communicate with the shell. The shell reads a command and asks the operating system to perform the requested task. A terminal is the window or application; the shell is the command interpreter running inside it. Common shells include Bash and Zsh.</p>
+<h3>2. Understanding the Prompt</h3>
+<p>A prompt may show your username, computer name and current directory. For example, <code>user@computer:~$</code> commonly indicates an ordinary user. A prompt ending in <code>#</code> may indicate a root shell. Prompt appearance can vary, so do not rely on the symbol alone to decide whether a command is safe.</p>
+<h3>3. Moving Around the File System</h3>
+<ul>
+<li><code>pwd</code> — print the current working directory.</li>
+<li><code>ls</code> — list files and folders.</li>
+<li><code>ls -la</code> — list details, including hidden entries.</li>
+<li><code>cd /path</code> — change to a specified directory.</li>
+<li><code>cd ..</code> — move to the parent directory.</li>
+<li><code>cd ~</code> — move to your home directory.</li>
+</ul>
+<h3>4. Creating and Inspecting Files</h3>
+<ul>
+<li><code>mkdir practice</code> — create a directory named practice.</li>
+<li><code>touch notes.txt</code> — create an empty file if it does not exist, or update its timestamp.</li>
+<li><code>cat notes.txt</code> — display a text file's contents.</li>
+<li><code>less notes.txt</code> — view a file page by page.</li>
+<li><code>cp notes.txt copy.txt</code> — copy a file.</li>
+<li><code>mv copy.txt renamed.txt</code> — move or rename a file.</li>
+</ul>
+<p>Practise these commands inside a folder you created for learning. Check the current directory with <code>pwd</code> before creating, moving or copying files.</p>
+<h3>5. Permissions and Ownership</h3>
+<p>Linux permissions commonly use read (<code>r</code>), write (<code>w</code>) and execute (<code>x</code>) for the owner, group and others. Use <code>ls -l</code> to inspect permissions. The <code>chmod</code> command changes permissions and <code>chown</code> changes ownership; these can affect security and access. Do not change permissions on system files unless you understand the effect and have authorization.</p>
+<h3>6. Useful System and Network Commands</h3>
+<ul>
+<li><code>whoami</code> — show the current username.</li>
+<li><code>id</code> — show user and group identifiers.</li>
+<li><code>uname -a</code> — show kernel and system information.</li>
+<li><code>df -h</code> — show available disk space.</li>
+<li><code>free -h</code> — show memory information on systems that provide this command.</li>
+<li><code>ip addr</code> — display network interface addresses.</li>
+<li><code>ping -c 4 example.com</code> — send four test packets to a destination; use only where permitted.</li>
+</ul>
+<h3>7. Safe Terminal Practices</h3>
+<ul>
+<li>Understand a command before running it.</li>
+<li>Use <code>man command</code> or <code>command --help</code> to read help.</li>
+<li>Be especially careful with <code>sudo</code>; it runs a command with elevated privileges.</li>
+<li>Never copy unknown commands that delete files, change permissions or download and execute scripts.</li>
+<li>Practise on your own device or an authorized lab, not on systems you do not own or manage.</li>
+</ul>
+<div class="notice"><strong>Safe practice / Aiki cikin aminci</strong><p>For this lesson, use read-only commands first: <code>pwd</code>, <code>ls</code>, <code>whoami</code>, <code>id</code> and <code>uname -a</code>. Create practice files only in your own learning folder.</p></div>
+
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Linux Terminal?</h3>
+<p>Linux Terminal wata hanya ce ta rubutu da ake amfani da ita wajen shigar da umarni (commands) domin sadarwa da shell. Shell yana karanta umarnin da ka rubuta sannan ya nemi operating system ya aiwatar da shi. Terminal shi ne taga ko manhajar da kake rubutu a ciki; shell kuma shi ne mai fassara umarnin. Bash da Zsh misalai ne na shells.</p>
+<h3>2. Fahimtar Prompt</h3>
+<p>Prompt na iya nuna sunan mai amfani, sunan kwamfuta da directory da kake ciki. Misali <code>user@computer:~$</code> yawanci yana nuna ordinary user. Idan prompt ya ƙare da <code>#</code>, yana iya nuna root shell. Amma kamannin prompt na iya bambanta, saboda haka kada ka dogara da alamar kawai wajen yanke hukuncin cewa command yana da aminci.</p>
+<h3>3. Yadda ake zagayawa cikin File System</h3>
+<ul>
+<li><code>pwd</code> — nuna directory da kake ciki yanzu.</li>
+<li><code>ls</code> — nuna files da folders.</li>
+<li><code>ls -la</code> — nuna cikakken bayani har da abubuwan ɓoye.</li>
+<li><code>cd /path</code> — shiga directory da ka nuna.</li>
+<li><code>cd ..</code> — komawa directory na sama.</li>
+<li><code>cd ~</code> — komawa home directory naka.</li>
+</ul>
+<h3>4. Ƙirƙira da Duba Files</h3>
+<ul>
+<li><code>mkdir practice</code> — ƙirƙiri folder mai suna practice.</li>
+<li><code>touch notes.txt</code> — ƙirƙiri file mara komai idan babu shi, ko sabunta timestamp ɗinsa.</li>
+<li><code>cat notes.txt</code> — nuna abin da ke cikin text file.</li>
+<li><code>less notes.txt</code> — karanta file a shafuka.</li>
+<li><code>cp notes.txt copy.txt</code> — kwafi file.</li>
+<li><code>mv copy.txt renamed.txt</code> — matsar ko canza sunan file.</li>
+</ul>
+<p>Ka yi atisaye a cikin folder da ka ƙirƙira domin koyo. Ka fara duba inda kake da <code>pwd</code> kafin ƙirƙira, matsarwa ko kwafe files.</p>
+<h3>5. Permissions da Ownership</h3>
+<p>Linux permissions suna amfani da read (<code>r</code>), write (<code>w</code>) da execute (<code>x</code>) ga mai file, group da sauran users. Yi amfani da <code>ls -l</code> domin duba permissions. <code>chmod</code> yana canza permissions, yayin da <code>chown</code> yake canza ownership. Waɗannan commands na iya shafar tsaro da damar shiga. Kada ka canza permissions na system files idan ba ka fahimci sakamakon ba kuma ba ka da izini.</p>
+<h3>6. Commands na Duba Tsari da Network</h3>
+<ul>
+<li><code>whoami</code> — nuna sunan user ɗin da yake aiki.</li>
+<li><code>id</code> — nuna bayanan user da groups ɗinsa.</li>
+<li><code>uname -a</code> — nuna bayanan kernel da system.</li>
+<li><code>df -h</code> — nuna sararin disk da ya rage.</li>
+<li><code>free -h</code> — nuna bayanan memory a tsarin da ke da wannan command.</li>
+<li><code>ip addr</code> — nuna adireshin network interfaces.</li>
+<li><code>ping -c 4 example.com</code> — aika packets huɗu domin gwada haɗi; yi hakan ne inda aka ba da izini.</li>
+</ul>
+<h3>7. Matakan Tsaro yayin Amfani da Terminal</h3>
+<ul>
+<li>Ka fahimci command kafin ka gudanar da shi.</li>
+<li>Yi amfani da <code>man command</code> ko <code>command --help</code> domin karanta taimako.</li>
+<li>Ka kula sosai da <code>sudo</code>; yana gudanar da command da babban izini.</li>
+<li>Kada ka kwafi commands daga wurin da ba ka sani ba, musamman waɗanda ke goge files, canza permissions ko sauke script su gudanar kai tsaye.</li>
+<li>Ka yi atisaye a na'urarka ko lab da aka ba ka izini, ba a tsarin da ba naka ba.</li>
+</ul>
+
+<h3>Practical Exercise / Aikin Gwaji</h3>
+<p><strong>Task 1:</strong> Open a Linux terminal and run <code>whoami</code>, <code>pwd</code> and <code>ls</code>. Write down what each command displays.</p>
+<p class="hausa"><strong>Aiki na 1:</strong> Buɗe Linux Terminal ka gudanar da <code>whoami</code>, <code>pwd</code> da <code>ls</code>. Ka rubuta abin da kowane command ya nuna.</p>
+<p><strong>Task 2:</strong> In your own home directory, create a folder named <code>cyber-practice</code>, enter it, create <code>notes.txt</code>, then list the files. Do not use administrator privileges.</p>
+<p class="hausa"><strong>Aiki na 2:</strong> A home directory naka, ƙirƙiri folder mai suna <code>cyber-practice</code>, shiga cikinsa, ƙirƙiri <code>notes.txt</code>, sannan ka nuna files ɗin. Kada ka yi amfani da administrator privileges.</p>
+
+<h3>Assessment — Quiz / Jarabawa</h3>
+<p>Choose one answer for each question. You need at least 4/5 to pass. / Zaɓi amsa guda ɗaya ga kowace tambaya. Kana buƙatar aƙalla 4/5 domin cin darasin.</p>
+<form id="quizL2_4">
+<div class="question"><p><strong>1. What is the main purpose of a Linux terminal? / Menene babban aikin Linux Terminal?</strong></p>
+<label class="option"><input type="radio" name="l2_4q1" value="a"/> To type commands and interact with the shell / Rubuta commands da hulɗa da shell</label>
+<label class="option"><input type="radio" name="l2_4q1" value="b"/> To physically repair hardware / Gyara kayan kwamfuta da hannu</label>
+<label class="option"><input type="radio" name="l2_4q1" value="c"/> To replace the monitor / Maye gurbin monitor</label>
+<label class="option"><input type="radio" name="l2_4q1" value="d"/> To create internet service automatically / Ƙirƙirar internet kai tsaye</label></div>
+<div class="question"><p><strong>2. Which command shows your current working directory? / Wane command ne yake nuna directory da kake ciki yanzu?</strong></p>
+<label class="option"><input type="radio" name="l2_4q2" value="a"/> ls / ls</label>
+<label class="option"><input type="radio" name="l2_4q2" value="b"/> pwd / pwd</label>
+<label class="option"><input type="radio" name="l2_4q2" value="c"/> cp / cp</label>
+<label class="option"><input type="radio" name="l2_4q2" value="d"/> whoami / whoami</label></div>
+<div class="question"><p><strong>3. What does <code>mkdir practice</code> do? / Me <code>mkdir practice</code> yake yi?</strong></p>
+<label class="option"><input type="radio" name="l2_4q3" value="a"/> Deletes the home directory / Yana goge home directory</label>
+<label class="option"><input type="radio" name="l2_4q3" value="b"/> Displays network settings / Yana nuna network settings</label>
+<label class="option"><input type="radio" name="l2_4q3" value="c"/> Creates a directory named practice / Yana ƙirƙirar directory mai suna practice</label>
+<label class="option"><input type="radio" name="l2_4q3" value="d"/> Changes the password / Yana canza password</label></div>
+<div class="question"><p><strong>4. What should you do before using an unfamiliar command with sudo? / Me ya kamata ka yi kafin amfani da command da ba ka sani ba tare da sudo?</strong></p>
+<label class="option"><input type="radio" name="l2_4q4" value="a"/> Run it immediately / Ka gudanar da shi nan take</label>
+<label class="option"><input type="radio" name="l2_4q4" value="b"/> Disable security tools / Ka kashe kayan tsaro</label>
+<label class="option"><input type="radio" name="l2_4q4" value="c"/> Give the command to a stranger / Ka ba baƙo command ɗin</label>
+<label class="option"><input type="radio" name="l2_4q4" value="d"/> Understand its effect and confirm authorization / Ka fahimci aikinsa kuma ka tabbatar kana da izini</label></div>
+<div class="question"><p><strong>5. Which command displays network interface addresses on many modern Linux systems? / Wane command ne yake nuna adireshin network interfaces a yawancin Linux na zamani?</strong></p>
+<label class="option"><input type="radio" name="l2_4q5" value="a"/> ip addr / ip addr</label>
+<label class="option"><input type="radio" name="l2_4q5" value="b"/> mkdir / mkdir</label>
+<label class="option"><input type="radio" name="l2_4q5" value="c"/> touch / touch</label>
+<label class="option"><input type="radio" name="l2_4q5" value="d"/> cd .. / cd ..</label></div>
+<button type="button" onclick="checkLevel2Lesson4()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_4"></p>
+<p class="notice" id="level2Lesson4Complete" hidden><strong>Level 2 — Lesson 4 Passed!</strong><br/>Linux Terminal is complete. Lesson 5 — Network Security — will be added next. / An kammala Linux Terminal. Za a ƙara Darasi na 5 — Network Security — a gaba.</p>
+<button class="next-button" id="nextAfterLevel2Lesson4Button" type="button" onclick="returnToDashboard()" hidden>Next: Return to Level 2 Roadmap / Na gaba: Komawa jerin darussan Level 2</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
 <section class="panel lesson" id="lesson1">
 <h2>LEVEL 1 — BEGINNER</h2>
 <nav aria-label="Lesson navigation" class="lesson-nav"><strong>Available lessons / Darussan da suke nan:</strong><button class="lesson-jump" onclick="showLesson1()" type="button">Lesson 1</button><button class="lesson-jump" onclick="showLesson2()" type="button">Lesson 2</button><button class="lesson-jump" onclick="openLesson3()" type="button">Lesson 3</button><button class="lesson-jump" onclick="openLesson4()" type="button">Lesson 4</button><button class="lesson-jump" onclick="openLesson5()" type="button">Lesson 5</button><button class="lesson-jump" onclick="openLesson8()" type="button">Lesson 8</button><button class="lesson-jump" id="jumpLesson9" disabled onclick="openLesson9()" type="button">Lesson 9 — Locked</button></nav>
@@ -1216,6 +1358,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" onclick="checkLevel2Lesson2()">Submit Answers / Aika Amsoshi</button></form>
 <p aria-live="polite" class="result" id="resultL2_2"></p>
 <p class="notice" id="level2Lesson2Complete" hidden><strong>Level 2 — Lesson 2 Passed!</strong><br/>Windows Administration is complete. Lesson 3 — Command Line (CMD and PowerShell) — is next. / An kammala Windows Administration. Darasi na 3 — Command Line (CMD and PowerShell) — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson3Button" type="button" onclick="openLevel2Lesson3()" hidden>Next: Lesson 3 — Command Line / Na gaba: Darasi na 3 — Command Line</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1249,6 +1392,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" onclick="checkLevel2Lesson3()">Submit Answers / Aika Amsoshi</button></form>
 <p aria-live="polite" class="result" id="resultL2_3"></p>
 <p class="notice" id="level2Lesson3Complete" hidden><strong>Level 2 — Lesson 3 Passed!</strong><br/>Command Line is complete. Lesson 4 — Linux Terminal — is next. / An kammala Command Line. Darasi na 4 — Linux Terminal — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson4Button" type="button" onclick="openLevel2Lesson4()" hidden>Next: Lesson 4 — Linux Terminal / Na gaba: Darasi na 4 — Linux Terminal</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -1259,9 +1403,11 @@ const lessonKeys = ["abap_level1_topic1_passed_v2","abap_level1_topic2_history_p
 const level2Lesson1Key = "abap_level2_topic1_linux_administration_passed_v1";
 const level2Lesson2Key = "abap_level2_topic2_windows_administration_passed_v1";
 const level2Lesson3Key = "abap_level2_topic3_command_line_passed_v1";
+const level2Lesson4Key = "abap_level2_topic4_linux_terminal_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
+let level2Lesson4Passed = localStorage.getItem(level2Lesson4Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -1423,9 +1569,10 @@ function updateLevel2Status(){
   const button = document.getElementById("startLevel2Button");
   const lesson2Button = document.getElementById("startLevel2Lesson2Button");
   const lesson3Button = document.getElementById("startLevel2Lesson3Button");
+  const lesson4Button = document.getElementById("startLevel2Lesson4Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -1443,12 +1590,22 @@ function updateLevel2Status(){
     lesson3Button.disabled = !level2Lesson2Passed;
     lesson3Button.textContent = !level2Lesson2Passed ? "Lesson 3 — Command Line (Locked) / A kulle" : (level2Lesson3Passed ? "Review Lesson 3 — Command Line / Sake duba Darasi na 3" : "Start Lesson 3 — Command Line / Fara Darasi na 3");
   }
+  if(lesson4Button){
+    lesson4Button.disabled = !level2Lesson3Passed;
+    lesson4Button.textContent = !level2Lesson3Passed ? "Lesson 4 — Linux Terminal (Locked) / A kulle" : (level2Lesson4Passed ? "Review Lesson 4 — Linux Terminal / Sake duba Lesson 4" : "Start Lesson 4 — Linux Terminal / Fara Lesson 4");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
   if(done2 && level2Lesson2Passed) done2.hidden = false;
   const done3 = document.getElementById("level2Lesson3Complete");
   if(done3 && level2Lesson3Passed) done3.hidden = false;
+  const done4 = document.getElementById("level2Lesson4Complete");
+  if(done4 && level2Lesson4Passed) done4.hidden = false;
+  const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
+  if(next4 && level2Lesson4Passed) next4.hidden = false;
+  const next3 = document.getElementById("nextLevel2Lesson4Button");
+  if(next3 && level2Lesson3Passed) next3.hidden = false;
 }
 function openLevel2Lesson1(){
   if(!passed15){ alert("Complete and pass all 15 Level 1 lessons first. / Ka kammala kuma ka ci duk darussa 15 na Level 1 tukuna."); return; }
@@ -1475,12 +1632,30 @@ function checkLevel2Lesson2(){
       level2Lesson2Passed = true;
       const done = document.getElementById("level2Lesson2Complete");
       if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson3Button");
+      if(next) next.hidden = false;
       updateLevel2Status();
     });
 }
 function openLevel2Lesson3(){
   if(!level2Lesson2Passed){ alert("Pass Level 2 Lesson 2 — Windows Administration — first. / Ka fara ka ci Lesson 2 — Windows Administration — tukuna."); return; }
   showLesson("level2lesson3");
+}
+function openLevel2Lesson4(){
+  if(!level2Lesson3Passed){ alert("Pass Level 2 Lesson 3 — Command Line — first. / Ka fara ka ci Lesson 3 — Command Line — tukuna."); return; }
+  showLesson("level2lesson4");
+}
+function checkLevel2Lesson4(){
+  gradeQuiz(["l2_4q1","l2_4q2","l2_4q3","l2_4q4","l2_4q5"],
+    {l2_4q1:"a",l2_4q2:"b",l2_4q3:"c",l2_4q4:"d",l2_4q5:"a"},
+    4, "resultL2_4", level2Lesson4Key, () => {
+      level2Lesson4Passed = true;
+      const done = document.getElementById("level2Lesson4Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextAfterLevel2Lesson4Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
 }
 function checkLevel2Lesson3(){
   gradeQuiz(["l2_3q1","l2_3q2","l2_3q3","l2_3q4","l2_3q5"],
@@ -1489,6 +1664,8 @@ function checkLevel2Lesson3(){
       level2Lesson3Passed = true;
       const done = document.getElementById("level2Lesson3Complete");
       if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson4Button");
+      if(next) next.hidden = false;
       updateLevel2Status();
     });
 }
@@ -1824,9 +2001,18 @@ if(level2Lesson2Passed){
   const doneL22 = document.getElementById("level2Lesson2Complete");
   const resultL22 = document.getElementById("resultL2_2");
   if(doneL22) doneL22.hidden = false;
+  const nextL23=document.getElementById("nextLevel2Lesson3Button"); if(nextL23) nextL23.hidden=false;
   if(resultL22) resultL22.textContent = "Level 2 Lesson 2 was previously passed. / Ka riga ka ci jarrabawar Lesson 2 na Level 2.";
 }
 if(level2Lesson3Passed){ const doneL23=document.getElementById("level2Lesson3Complete"); const resultL23=document.getElementById("resultL2_3"); if(doneL23) doneL23.hidden=false; if(resultL23) resultL23.textContent="Level 2 Lesson 3 was previously passed. / Ka riga ka ci jarrabawar Lesson 3 na Level 2."; }
+if(level2Lesson4Passed){
+  const doneL24=document.getElementById("level2Lesson4Complete");
+  const resultL24=document.getElementById("resultL2_4");
+  const nextL24=document.getElementById("nextAfterLevel2Lesson4Button");
+  if(doneL24) doneL24.hidden=false;
+  if(resultL24) resultL24.textContent="Level 2 Lesson 4 was previously passed. / Ka riga ka ci jarrabawar Lesson 4 na Level 2.";
+  if(nextL24) nextL24.hidden=false;
+}
 updateLevel2Status();
 </script>
 </body>
