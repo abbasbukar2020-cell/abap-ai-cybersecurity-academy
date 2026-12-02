@@ -110,7 +110,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson11Button" onclick="openLevel2Lesson11()" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
 <button type="button" id="startLevel2Lesson12Button" onclick="openLevel2Lesson12()" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
 <button type="button" id="startLevel2Lesson13Button" onclick="openLevel2Lesson13()" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
-<button type="button" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
+<button type="button" id="startLevel2Lesson14Button" onclick="openLevel2Lesson14()" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
 <button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
 <button type="button" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
@@ -1129,7 +1129,66 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_13"></p>
 <p class="notice" id="level2Lesson13Complete" hidden><strong>Level 2 — Lesson 13 Passed!</strong><br/>VPN and Proxy is complete. Lesson 14 — Wi-Fi Security — is next. / An kammala VPN and Proxy. Darasi na 14 — Wi-Fi Security — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson14Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 14 / Na gaba: Jerin Level 2 — Darasi na 14</button>
+<button class="next-button" id="nextLevel2Lesson14Button" type="button" onclick="openLevel2Lesson14()" hidden>Next: Level 2 Roadmap — Lesson 14 / Na gaba: Jerin Level 2 — Darasi na 14</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson14" style="display:none">
+<h2>LEVEL 2 — LESSON 14 / MATSAYI NA 2 — DARASI NA 14</h2>
+<h3>Wi-Fi Security / Tsaron Wi-Fi</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain how Wi-Fi networks work, identify common wireless security risks, choose secure router settings, and respond safely to suspicious devices or activity.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana yadda Wi-Fi ke aiki, gano haɗurran wireless network, zaɓar saitunan router masu tsaro, da ɗaukar mataki idan ka ga na'ura ko aiki mai shakku.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Wi-Fi?</h3>
+<p>Wi-Fi is a wireless networking technology that allows devices such as phones, laptops and smart TVs to connect to a local network and, often, the internet through a wireless access point or router. Radio signals travel through the air, so nearby people may be able to detect the network even when they are not authorized to use it.</p>
+<h3>2. Common Wi-Fi Security Risks</h3>
+<ul><li><strong>Weak passwords:</strong> short or predictable Wi-Fi passwords can be guessed.</li><li><strong>Outdated router firmware:</strong> old software may contain security weaknesses.</li><li><strong>Rogue access points:</strong> unauthorized wireless devices may imitate or extend a network.</li><li><strong>Evil twin networks:</strong> a malicious hotspot may use a name similar to a trusted network to trick users into connecting.</li><li><strong>Eavesdropping:</strong> poorly protected wireless traffic may expose information.</li><li><strong>WPS risks:</strong> some implementations of Wi-Fi Protected Setup can weaken security; disable WPS if it is not needed.</li></ul>
+<h3>3. Wi-Fi Encryption Standards</h3>
+<ul><li><strong>WPA3-Personal:</strong> a modern recommended option for supported home networks.</li><li><strong>WPA2-AES:</strong> a widely supported secure choice when WPA3 is unavailable.</li><li><strong>WEP and WPA (original):</strong> outdated and insecure; do not use them.</li><li><strong>Open network:</strong> has no Wi-Fi password encryption; avoid sending sensitive information unless protected by properly validated HTTPS or a trusted VPN.</li></ul>
+<p>Use the strongest mode supported by all devices that need to connect. Do not downgrade to WEP or old WPA just to support an outdated device; replace or isolate that device where possible.</p>
+<h3>4. Secure Your Home or Office Router</h3>
+<ol><li>Change the router's default administrator username and password, if the router allows it.</li><li>Use WPA3-Personal, or WPA2-AES if WPA3 is not supported.</li><li>Create a long, unique Wi-Fi passphrase and do not reuse an account password.</li><li>Update router firmware using the manufacturer's official instructions.</li><li>Disable WPS if it is not required.</li><li>Use a guest network for visitors and untrusted smart devices where available.</li><li>Review the connected-device list and remove unknown devices after verifying they are not yours.</li><li>Place the router in a physically secure location and change settings only through its trusted management interface.</li></ol>
+<h3>5. Public Wi-Fi Safety</h3>
+<ul><li>Confirm the exact network name with staff; attackers can create look-alike hotspots.</li><li>Turn off automatic connection to open networks.</li><li>Use HTTPS and pay attention to browser certificate warnings.</li><li>Avoid accessing sensitive accounts on untrusted networks when possible; use a reputable VPN if appropriate.</li><li>Do not ignore unexpected login pages, certificate alerts or requests to install unknown profiles or applications.</li><li>Turn off file sharing and unnecessary discovery features while on public Wi-Fi.</li></ul>
+<h3>6. What Wi-Fi Security Does Not Guarantee</h3>
+<p>Strong Wi-Fi encryption protects the wireless link, but it does not make every connected device safe. Malware, phishing, stolen passwords, insecure websites and compromised routers remain possible. Keep devices updated, use MFA for important accounts, and back up important data.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Wi-Fi?</h3>
+<p>Wi-Fi fasahar sadarwa ce ta wireless da ke ba waya, laptop, smart TV da sauran na'urori damar haɗuwa da local network, sannan galibi su shiga internet ta hanyar wireless access point ko router. Siginar rediyo tana tafiya ta iska, saboda haka mutane da ke kusa za su iya ganin sunan network ko da ba su da izinin amfani da shi.</p>
+<h3>2. Haɗurran Tsaron Wi-Fi</h3>
+<ul><li><strong>Raunin password:</strong> password gajere ko wanda ake iya hasashe yana da sauƙin ganowa.</li><li><strong>Router firmware da bai sabunta ba:</strong> tsohuwar manhaja na iya ƙunsar raunin tsaro.</li><li><strong>Rogue access point:</strong> na'urar wireless da ba a ba izini ba na iya kwaikwayon network ko ƙara wata hanyar shiga.</li><li><strong>Evil twin:</strong> mai hari na iya ƙirƙirar hotspot mai suna kusa da na network na gaskiya domin ya yaudari mutane su haɗu da shi.</li><li><strong>Eavesdropping:</strong> idan ba a kare zirga-zirgar bayanai ba, wani na iya sauraro ko tattara bayanai.</li><li><strong>Haɗarin WPS:</strong> wasu nau'ikan WPS na iya rage tsaro; kashe shi idan ba ka buƙatarsa.</li></ul>
+<h3>3. Nau'o'in Wi-Fi Encryption</h3>
+<ul><li><strong>WPA3-Personal:</strong> zaɓi ne na zamani da ake ba da shawara ga router da ke goyon bayansa.</li><li><strong>WPA2-AES:</strong> zaɓi ne mai kyau kuma ana samun goyon bayansa sosai idan WPA3 babu.</li><li><strong>WEP da WPA na farko:</strong> tsofaffi ne kuma ba su da tsaro; kada a yi amfani da su.</li><li><strong>Open network:</strong> ba ya amfani da Wi-Fi password encryption; ka guji aika bayanai masu muhimmanci sai an kare su da HTTPS ingantacce ko VPN amintacce.</li></ul>
+<p>Ka zaɓi mafi ƙarfi daga cikin waɗanda na'urorinka ke tallafawa. Kada ka koma WEP ko tsohon WPA saboda tsohuwar na'ura; idan zai yiwu, maye gurbin na'urar ko ware ta a network daban.</p>
+<h3>4. Yadda Za Ka Kare Router</h3>
+<ol><li>Canza default administrator username da password na router idan yana ba da damar hakan.</li><li>Yi amfani da WPA3-Personal, ko WPA2-AES idan WPA3 ba ya samuwa.</li><li>Ƙirƙiri dogon Wi-Fi passphrase na musamman; kada ka sake amfani da password na account.</li><li>Sabunta firmware ta bin umarnin kamfanin router daga official source.</li><li>Kashe WPS idan ba ka buƙatarsa.</li><li>Yi amfani da guest network ga baƙi da smart devices da ba ka amince da su sosai ba idan akwai.</li><li>Duba jerin na'urorin da suka haɗu; tabbatar da na'urar da ba ka sani ba kafin cire ta.</li><li>Ajiye router a wuri mai tsaro, kuma ka canza saituna ta hanyar management interface da ka amince da shi.</li></ol>
+<h3>5. Amfani da Public Wi-Fi Cikin Aminci</h3>
+<ul><li>Tabbatar da ainihin sunan network daga ma'aikatan wurin; masu hari na iya ƙirƙirar hotspot mai kama da shi.</li><li>Kashe automatic connection zuwa open networks.</li><li>Yi amfani da HTTPS kuma ka kula da certificate warnings na browser.</li><li>Idan zai yiwu, ka guji shiga muhimman accounts ta network da ba ka amince da shi ba; yi amfani da VPN sahihi idan ya dace.</li><li>Kada ka yi watsi da login page ko certificate alert da ba ka yi tsammani ba, ko buƙatar saka application da ba ka sani ba.</li><li>Kashe file sharing da sauran discovery features da ba ka buƙata yayin amfani da public Wi-Fi.</li></ul>
+<h3>6. Abin da Wi-Fi Security Ba Ya Tabbatarwa</h3>
+<p>Ƙarfin Wi-Fi encryption yana kare hanyar wireless, amma ba ya tabbatar da cewa duk na'urorin da suka haɗu suna da tsaro. Malware, phishing, satar password, website mara tsaro da router da aka kutsa cikinsa har yanzu suna iya zama haɗari. Sabunta na'urori, kunna MFA ga muhimman accounts, kuma yi backup na bayanai masu muhimmanci.</p>
+<h3>PART C — PRACTICAL EXERCISE / AIKIN GWaji</h3>
+<p>On a router you own or are authorized to manage, inspect the security mode, firmware update status, WPS setting and connected-device list. Do not change a shared or workplace router without permission. Record which settings are secure and list two improvements you would recommend.</p>
+<p class="hausa">A router da ka mallaka ko aka ba ka izinin sarrafawa, duba security mode, matsayin firmware update, saitin WPS da jerin na'urorin da suka haɗu. Kada ka canza router na wani ko na wurin aiki ba tare da izini ba. Rubuta saitunan da suke da tsaro da gyare-gyare biyu da za ka ba da shawara.</p>
+<h3>PART D — QUIZ / JARABAWA (5 QUESTIONS)</h3>
+<p>Answer all five questions. You need at least <strong>4/5</strong> to pass. / Ka amsa duk tambayoyi biyar. Kana buƙatar aƙalla <strong>4/5</strong> domin cin darasin.</p>
+<form id="quizLevel2Lesson14">
+<div class="question"><p><strong>1. Which Wi-Fi security mode is recommended when supported? / Wanne Wi-Fi security mode ake ba da shawara idan na'ura tana goyon bayansa?</strong></p>
+<label class="option"><input type="radio" name="l2_14q1" value="a"/> WPA3-Personal / WPA3-Personal</label><label class="option"><input type="radio" name="l2_14q1" value="b"/> WEP / WEP</label><label class="option"><input type="radio" name="l2_14q1" value="c"/> Open network / Open network</label><label class="option"><input type="radio" name="l2_14q1" value="d"/> No password / Ba tare da password ba</label></div>
+<div class="question"><p><strong>2. What is an evil twin Wi-Fi network? / Menene evil twin Wi-Fi network?</strong></p>
+<label class="option"><input type="radio" name="l2_14q2" value="a"/> A router backup file / Fayil ɗin ajiyar router</label><label class="option"><input type="radio" name="l2_14q2" value="b"/> A fake hotspot designed to imitate a trusted network / Hotspot na bogi da aka ƙirƙira domin kwaikwayon network amintacce</label><label class="option"><input type="radio" name="l2_14q2" value="c"/> A type of printer / Wani nau'in printer</label><label class="option"><input type="radio" name="l2_14q2" value="d"/> A secure password manager / Password manager mai tsaro</label></div>
+<div class="question"><p><strong>3. Which action helps secure a home router? / Wanne mataki ke taimakawa wajen kare router na gida?</strong></p>
+<label class="option"><input type="radio" name="l2_14q3" value="a"/> Keep the default administrator password / Barin default administrator password</label><label class="option"><input type="radio" name="l2_14q3" value="b"/> Never update firmware / Kada a taɓa sabunta firmware</label><label class="option"><input type="radio" name="l2_14q3" value="c"/> Use a strong unique Wi-Fi passphrase and update firmware / Amfani da Wi-Fi passphrase mai ƙarfi na musamman da sabunta firmware</label><label class="option"><input type="radio" name="l2_14q3" value="d"/> Share the Wi-Fi password publicly / Bayyana Wi-Fi password ga kowa</label></div>
+<div class="question"><p><strong>4. What should you do before connecting to public Wi-Fi? / Me ya kamata ka yi kafin haɗuwa da public Wi-Fi?</strong></p>
+<label class="option"><input type="radio" name="l2_14q4" value="a"/> Connect to any network with the strongest signal / Haɗuwa da duk network mai sigina mafi ƙarfi</label><label class="option"><input type="radio" name="l2_14q4" value="b"/> Disable HTTPS / Kashe HTTPS</label><label class="option"><input type="radio" name="l2_14q4" value="c"/> Install any profile requested by the hotspot / Saka duk profile da hotspot ya nema</label><label class="option"><input type="radio" name="l2_14q4" value="d"/> Confirm the exact network name with staff / Tabbatar da ainihin sunan network daga ma'aikata</label></div>
+<div class="question"><p><strong>5. Does Wi-Fi encryption protect a device from all malware and phishing? / Shin Wi-Fi encryption yana kare na'ura daga duk malware da phishing?</strong></p>
+<label class="option"><input type="radio" name="l2_14q5" value="a"/> No; endpoint security and safe behavior are still needed / A'a; har yanzu ana buƙatar tsaron na'ura da halayya mai kyau</label><label class="option"><input type="radio" name="l2_14q5" value="b"/> Yes, it blocks every threat / Eh, yana hana duk barazana</label><label class="option"><input type="radio" name="l2_14q5" value="c"/> Yes, it replaces antivirus / Eh, yana maye gurbin antivirus</label><label class="option"><input type="radio" name="l2_14q5" value="d"/> Yes, it removes the need for updates / Eh, yana kawar da buƙatar updates</label></div>
+<button type="button" onclick="checkLevel2Lesson14()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_14"></p>
+<p class="notice" id="level2Lesson14Complete" hidden><strong>Level 2 — Lesson 14 Passed!</strong><br/>Wi-Fi Security is complete. Lesson 15 — System Hardening — is next. / An kammala darasi na 14. Darasi na 15 — System Hardening — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson15Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 15 / Na gaba: Jerin Level 2 — Darasi na 15</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2285,6 +2344,7 @@ const level2Lesson10Key = "abap_level2_topic10_password_security_passed_v1";
 const level2Lesson11Key = "abap_level2_topic11_cryptography_fundamentals_passed_v1";
 const level2Lesson12Key = "abap_level2_topic12_encryption_decryption_passed_v1";
 const level2Lesson13Key = "abap_level2_topic13_vpn_proxy_passed_v1";
+const level2Lesson14Key = "abap_level2_topic14_wifi_security_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2298,6 +2358,7 @@ let level2Lesson10Passed = localStorage.getItem(level2Lesson10Key) === "yes";
 let level2Lesson11Passed = localStorage.getItem(level2Lesson11Key) === "yes";
 let level2Lesson12Passed = localStorage.getItem(level2Lesson12Key) === "yes";
 let level2Lesson13Passed = localStorage.getItem(level2Lesson13Key) === "yes";
+let level2Lesson14Passed = localStorage.getItem(level2Lesson14Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2464,7 +2525,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2529,6 +2590,11 @@ function updateLevel2Status(){
     lesson13Button.disabled = !level2Lesson12Passed;
     lesson13Button.textContent = !level2Lesson12Passed ? "Lesson 13 — VPN and Proxy (Locked) / A kulle" : (level2Lesson13Passed ? "Review Lesson 13 — VPN and Proxy / Sake duba Lesson 13" : "Start Lesson 13 — VPN and Proxy / Fara Lesson 13");
   }
+  const lesson14Button = document.getElementById("startLevel2Lesson14Button");
+  if(lesson14Button){
+    lesson14Button.disabled = !level2Lesson13Passed;
+    lesson14Button.textContent = !level2Lesson13Passed ? "Lesson 14 — Wi-Fi Security (Locked) / A kulle" : (level2Lesson14Passed ? "Review Lesson 14 — Wi-Fi Security / Sake duba Lesson 14" : "Start Lesson 14 — Wi-Fi Security / Fara Lesson 14");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2569,6 +2635,10 @@ function updateLevel2Status(){
   if(done13 && level2Lesson13Passed) done13.hidden = false;
   const next13 = document.getElementById("nextLevel2Lesson14Button");
   if(next13 && level2Lesson13Passed) next13.hidden = false;
+  const done14 = document.getElementById("level2Lesson14Complete");
+  if(done14 && level2Lesson14Passed) done14.hidden = false;
+  const next14 = document.getElementById("nextLevel2Lesson15Button");
+  if(next14 && level2Lesson14Passed) next14.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -2760,6 +2830,23 @@ function checkLevel2Lesson13(){
       const done = document.getElementById("level2Lesson13Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson14Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson14(){
+  if(!level2Lesson13Passed){ alert("Pass Level 2 Lesson 13 — VPN and Proxy — first. / Ka fara ka ci Lesson 13 — VPN and Proxy — tukuna."); return; }
+  showLesson("level2lesson14");
+}
+function checkLevel2Lesson14(){
+  gradeQuiz(["l2_14q1","l2_14q2","l2_14q3","l2_14q4","l2_14q5"],
+    {l2_14q1:"a",l2_14q2:"b",l2_14q3:"c",l2_14q4:"d",l2_14q5:"a"},
+    4, "resultL2_14", level2Lesson14Key, () => {
+      level2Lesson14Passed = true;
+      const done = document.getElementById("level2Lesson14Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson15Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
