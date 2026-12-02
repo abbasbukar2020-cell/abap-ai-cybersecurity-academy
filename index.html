@@ -109,7 +109,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson10Button" onclick="openLevel2Lesson10()" disabled>Lesson 10 — Password Security / Kare kalmomin sirri da amfani da MFA (Locked)</button>
 <button type="button" id="startLevel2Lesson11Button" onclick="openLevel2Lesson11()" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
 <button type="button" id="startLevel2Lesson12Button" onclick="openLevel2Lesson12()" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
-<button type="button" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
+<button type="button" id="startLevel2Lesson13Button" onclick="openLevel2Lesson13()" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
 <button type="button" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
 <button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
@@ -1058,7 +1058,78 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_12"></p>
 <p class="notice" id="level2Lesson12Complete" hidden><strong>Level 2 — Lesson 12 Passed!</strong><br/>Encryption and Decryption is complete. Lesson 13 — VPN and Proxy — is next. / An kammala Encryption and Decryption. Darasi na 13 — VPN and Proxy — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson13Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 13 / Na gaba: Jerin Level 2 — Darasi na 13</button>
+<button class="next-button" id="nextLevel2Lesson13Button" type="button" onclick="openLevel2Lesson13()" hidden>Next: Level 2 Roadmap — Lesson 13 / Na gaba: Jerin Level 2 — Darasi na 13</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson13" style="display:none">
+<h2>LEVEL 2 — LESSON 13 / MATSAYI NA 2 — DARASI NA 13</h2>
+<h3>VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain what a VPN and a proxy do, distinguish their common uses, understand basic limitations, recognize HTTPS and DNS considerations, and choose safe practices when using these services.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana aikin VPN da Proxy, bambance amfaninsu, fahimtar iyakokinsu, gane batutuwan HTTPS da DNS, da zaɓar hanyoyin amfani da su cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is a VPN?</h3>
+<p>A Virtual Private Network (VPN) creates an encrypted tunnel between your device and a VPN server across a network such as the internet. It can help protect traffic on untrusted networks and can hide your public IP address from websites by making requests appear to come from the VPN server. A VPN does not make you completely anonymous or protect you from every threat.</p>
+<h3>2. What Is a Proxy Server?</h3>
+<p>A proxy server acts as an intermediary between a client and another server. The client sends a request to the proxy, and the proxy forwards it to the destination. Depending on its type and configuration, a proxy may filter web access, cache content, log requests, or mask the client's IP address from the destination. Many ordinary proxies do not encrypt all traffic between your device and the proxy.</p>
+<h3>3. VPN and Proxy: Key Differences</h3>
+<ul><li><strong>VPN:</strong> commonly creates an encrypted tunnel for network traffic from a device or selected applications to a VPN endpoint.</li><li><strong>Proxy:</strong> usually handles requests for a particular application or protocol, such as web browsing; encryption depends on the proxy protocol and the connection used.</li><li><strong>Both:</strong> can route traffic through another server, but neither guarantees anonymity or makes unsafe downloads and links safe.</li></ul>
+<h3>4. Common Types</h3>
+<ul><li><strong>Remote-access VPN:</strong> connects an individual device to an organization's private network.</li><li><strong>Site-to-site VPN:</strong> securely connects networks in different offices or locations.</li><li><strong>HTTP/HTTPS proxy:</strong> forwards web requests; HTTPS protects content in transit between the browser and website when certificates are valid.</li><li><strong>SOCKS proxy:</strong> can relay different kinds of application traffic and does not itself guarantee encryption.</li><li><strong>Transparent proxy:</strong> intercepts or forwards traffic without requiring users to manually configure a conventional proxy setting.</li></ul>
+<h3>5. Important Security Limitations</h3>
+<p>A VPN provider may be able to observe some connection metadata, and a proxy operator may log requests. HTTPS still matters because it protects the connection from the VPN or proxy endpoint to the destination website. DNS requests, browser fingerprints, cookies, account logins and malware can still reveal information or create risk. A VPN is not a substitute for endpoint protection, updates, MFA or careful browsing.</p>
+<h3>6. Safe Practices</h3>
+<ul><li>Use an organization-approved or reputable VPN provider and review its privacy and logging policy.</li><li>Download VPN or proxy software only from trusted official sources.</li><li>Keep the client software and operating system updated.</li><li>Use HTTPS and check for certificate warnings; do not ignore them.</li><li>Avoid free services that make unclear promises about privacy, data collection or security.</li><li>Do not use a VPN or proxy to bypass organizational security rules or access systems without permission.</li></ul>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene VPN?</h3>
+<p>Virtual Private Network (VPN) yana ƙirƙirar hanyar sadarwa mai ɓoyayyen tsaro (encrypted tunnel) tsakanin na'urarka da uwar garken VPN ta hanyar network kamar internet. Zai iya taimakawa wajen kare zirga-zirgar bayanai a network da ba a amince da shi ba. Haka kuma, website na iya ganin public IP address na VPN server maimakon naka. Amma VPN ba ya sa mutum ya zama wanda ba za a iya gano shi kwata-kwata ba, kuma ba ya kare mutum daga dukkan barazana.</p>
+<h3>2. Menene Proxy Server?</h3>
+<p>Proxy server wata uwar garke ce da ke zama tsaka-tsaki tsakanin na'urarka da wata uwar garke. Na'urarka tana aika buƙata zuwa proxy, shi kuma ya tura ta zuwa inda ake so. Bisa nau'insa da saitinsa, proxy na iya tace damar shiga website, adana wasu bayanai na ɗan lokaci, rubuta tarihin buƙatu, ko ɓoye IP address daga inda aka aika buƙatar. Yawancin proxy na yau da kullum ba sa ɓoye duk zirga-zirgar bayanai daga na'urarka zuwa gare su.</p>
+<h3>3. Bambancin VPN da Proxy</h3>
+<ul><li><strong>VPN:</strong> yawanci yana ƙirƙirar encrypted tunnel domin zirga-zirgar bayanai daga na'ura ko wasu applications zuwa VPN server.</li><li><strong>Proxy:</strong> yawanci yana sarrafa buƙatun wani application ko protocol, kamar browsing; ko yana ɓoye bayanai ya danganta da nau'insa da haɗin da aka yi amfani da shi.</li><li><strong>Dukansu:</strong> suna iya tura zirga-zirgar bayanai ta wata uwar garke, amma babu wanda ke tabbatar da cikakken ɓoyuwar sirri ko kare mutum daga dukkan haɗari.</li></ul>
+<h3>4. Nau'o'in da Aka Fi Amfani da Su</h3>
+<ul><li><strong>Remote-access VPN:</strong> yana haɗa na'urar mutum da private network na ƙungiya ko kamfani.</li><li><strong>Site-to-site VPN:</strong> yana haɗa networks na ofisoshi ko wurare daban-daban cikin tsaro.</li><li><strong>HTTP/HTTPS proxy:</strong> yana tura buƙatun yanar gizo; HTTPS yana kare bayanai tsakanin browser da website idan certificate ɗin ya inganta.</li><li><strong>SOCKS proxy:</strong> yana iya tura nau'o'in zirga-zirgar applications daban-daban, amma shi kaɗai ba ya tabbatar da encryption.</li><li><strong>Transparent proxy:</strong> yana iya karɓa ko tura zirga-zirga ba tare da mai amfani ya saita proxy irin na al'ada da hannu ba.</li></ul>
+<h3>5. Iyakokin Tsaron VPN da Proxy</h3>
+<p>Kamfanin VPN na iya ganin wasu bayanan haɗi, kuma mai kula da proxy na iya rubuta buƙatun da aka aika. HTTPS yana da muhimmanci domin yana kare haɗin daga VPN ko proxy zuwa website. DNS requests, cookies, bayanan browser, shiga account da malware na iya ci gaba da tona wasu bayanai ko haifar da haɗari. VPN ba ya maye gurbin antivirus, updates, MFA ko yin browsing cikin hankali.</p>
+<h3>6. Hanyoyin Amfani Cikin Aminci</h3>
+<ul><li>Yi amfani da VPN da ƙungiyarka ta amince da shi ko kamfani mai suna da kyakkyawan tsari; karanta dokar privacy da logging.</li><li>Sauke VPN ko proxy daga sahihin shafin kamfani kawai.</li><li>Sabunta software da operating system akai-akai.</li><li>Yi amfani da HTTPS kuma ka kula da certificate warnings; kada ka yi watsi da su.</li><li>Ka guji free services da ba su bayyana yadda suke kare bayananka ko yadda suke amfani da su ba.</li><li>Kada ka yi amfani da VPN ko proxy domin karya dokokin tsaron aikinka ko shiga tsarin da ba ka da izini.</li></ul>
+<h3>PART C — PRACTICAL EXERCISE / AIKIN GWaji</h3>
+<p>On a device you own or are authorized to manage, identify whether a trusted VPN client is installed. Review its connection status and the provider's privacy information. Do not install unknown proxy or VPN applications. Record what a VPN can protect and at least two things it cannot guarantee.</p>
+<p class="hausa">A na'urar da ka mallaka ko aka ba ka izinin sarrafawa, duba ko akwai VPN client sahihi. Ka duba matsayin haɗinsa da bayanan privacy na kamfanin. Kada ka saka VPN ko proxy application da ba ka sani ba. Rubuta abubuwan da VPN zai iya karewa da aƙalla abubuwa biyu da ba zai iya tabbatarwa ba.</p>
+<h3>PART D — QUIZ / JARABAWA</h3>
+<form id="quizLevel2Lesson13">
+<div class="question"><p><strong>1. What is the main function of a VPN? / Menene babban aikin VPN?</strong></p>
+<label class="option"><input type="radio" name="l2_13q1" value="a"/> To create an encrypted tunnel to a VPN server / Ƙirƙirar encrypted tunnel zuwa VPN server</label>
+<label class="option"><input type="radio" name="l2_13q1" value="b"/> To remove all malware automatically / Cire duk malware kai tsaye</label>
+<label class="option"><input type="radio" name="l2_13q1" value="c"/> To increase computer memory / Ƙara memory na kwamfuta</label>
+<label class="option"><input type="radio" name="l2_13q1" value="d"/> To replace every password / Maye gurbin duk passwords</label></div>
+<div class="question"><p><strong>2. What does a proxy server commonly do? / Me proxy server yake yi a yawancin lokuta?</strong></p>
+<label class="option"><input type="radio" name="l2_13q2" value="a"/> Repairs damaged hardware / Yana gyara hardware da ya lalace</label>
+<label class="option"><input type="radio" name="l2_13q2" value="b"/> Acts as an intermediary and forwards requests / Yana zama tsaka-tsaki kuma yana tura buƙatu</label>
+<label class="option"><input type="radio" name="l2_13q2" value="c"/> Guarantees complete anonymity / Yana tabbatar da cikakken ɓoyuwar sirri</label>
+<label class="option"><input type="radio" name="l2_13q2" value="d"/> Replaces operating system updates / Yana maye gurbin updates na operating system</label></div>
+<div class="question"><p><strong>3. Which statement about VPNs is correct? / Wanne bayani ne daidai game da VPN?</strong></p>
+<label class="option"><input type="radio" name="l2_13q3" value="a"/> A VPN guarantees that every website is safe / VPN yana tabbatar da cewa duk websites suna da aminci</label>
+<label class="option"><input type="radio" name="l2_13q3" value="b"/> A VPN removes the need for MFA / VPN yana kawar da buƙatar MFA</label>
+<label class="option"><input type="radio" name="l2_13q3" value="c"/> A VPN can protect traffic to its endpoint but does not guarantee anonymity / VPN na iya kare zirga-zirga zuwa endpoint ɗinsa amma ba ya tabbatar da anonymity</label>
+<label class="option"><input type="radio" name="l2_13q3" value="d"/> A VPN prevents all phishing attacks / VPN yana hana duk hare-haren phishing</label></div>
+<div class="question"><p><strong>4. Why is HTTPS still important when using a VPN or proxy? / Me ya sa HTTPS yake da muhimmanci ko da ana amfani da VPN ko proxy?</strong></p>
+<label class="option"><input type="radio" name="l2_13q4" value="a"/> It makes the internet free / Yana sa internet ya zama kyauta</label>
+<label class="option"><input type="radio" name="l2_13q4" value="b"/> It disables DNS / Yana kashe DNS</label>
+<label class="option"><input type="radio" name="l2_13q4" value="c"/> It hides every activity from everyone / Yana ɓoye duk ayyuka daga kowa</label>
+<label class="option"><input type="radio" name="l2_13q4" value="d"/> It protects the connection between the browser and the website / Yana kare haɗin tsakanin browser da website</label></div>
+<div class="question"><p><strong>5. What is a safe practice when choosing a VPN? / Wanne mataki ne mai aminci wajen zaɓar VPN?</strong></p>
+<label class="option"><input type="radio" name="l2_13q5" value="a"/> Install any free app from an unknown website / Saka duk free app daga website da ba a sani ba</label>
+<label class="option"><input type="radio" name="l2_13q5" value="b"/> Ignore privacy and logging policies / Yi watsi da dokokin privacy da logging</label>
+<label class="option"><input type="radio" name="l2_13q5" value="c"/> Use a reputable or organization-approved provider and review its privacy policy / Yi amfani da sahihin provider ko wanda ƙungiya ta amince da shi, sannan a karanta privacy policy</label>
+<label class="option"><input type="radio" name="l2_13q5" value="d"/> Share your account password with the provider / Ba provider password na account ɗinka</label></div>
+<button type="button" onclick="checkLevel2Lesson13()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_13"></p>
+<p class="notice" id="level2Lesson13Complete" hidden><strong>Level 2 — Lesson 13 Passed!</strong><br/>VPN and Proxy is complete. Lesson 14 — Wi-Fi Security — is next. / An kammala VPN and Proxy. Darasi na 14 — Wi-Fi Security — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson14Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 14 / Na gaba: Jerin Level 2 — Darasi na 14</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2213,6 +2284,7 @@ const level2Lesson9Key = "abap_level2_topic9_phishing_social_engineering_passed_
 const level2Lesson10Key = "abap_level2_topic10_password_security_passed_v1";
 const level2Lesson11Key = "abap_level2_topic11_cryptography_fundamentals_passed_v1";
 const level2Lesson12Key = "abap_level2_topic12_encryption_decryption_passed_v1";
+const level2Lesson13Key = "abap_level2_topic13_vpn_proxy_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2225,6 +2297,7 @@ let level2Lesson9Passed = localStorage.getItem(level2Lesson9Key) === "yes";
 let level2Lesson10Passed = localStorage.getItem(level2Lesson10Key) === "yes";
 let level2Lesson11Passed = localStorage.getItem(level2Lesson11Key) === "yes";
 let level2Lesson12Passed = localStorage.getItem(level2Lesson12Key) === "yes";
+let level2Lesson13Passed = localStorage.getItem(level2Lesson13Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2391,7 +2464,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2451,6 +2524,11 @@ function updateLevel2Status(){
     lesson12Button.disabled = !level2Lesson11Passed;
     lesson12Button.textContent = !level2Lesson11Passed ? "Lesson 12 — Encryption and Decryption (Locked) / A kulle" : (level2Lesson12Passed ? "Review Lesson 12 — Encryption and Decryption / Sake duba Lesson 12" : "Start Lesson 12 — Encryption and Decryption / Fara Lesson 12");
   }
+  const lesson13Button = document.getElementById("startLevel2Lesson13Button");
+  if(lesson13Button){
+    lesson13Button.disabled = !level2Lesson12Passed;
+    lesson13Button.textContent = !level2Lesson12Passed ? "Lesson 13 — VPN and Proxy (Locked) / A kulle" : (level2Lesson13Passed ? "Review Lesson 13 — VPN and Proxy / Sake duba Lesson 13" : "Start Lesson 13 — VPN and Proxy / Fara Lesson 13");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2487,6 +2565,10 @@ function updateLevel2Status(){
   if(done12 && level2Lesson12Passed) done12.hidden = false;
   const next12 = document.getElementById("nextLevel2Lesson13Button");
   if(next12 && level2Lesson12Passed) next12.hidden = false;
+  const done13 = document.getElementById("level2Lesson13Complete");
+  if(done13 && level2Lesson13Passed) done13.hidden = false;
+  const next13 = document.getElementById("nextLevel2Lesson14Button");
+  if(next13 && level2Lesson13Passed) next13.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -2661,6 +2743,23 @@ function checkLevel2Lesson12(){
       const done = document.getElementById("level2Lesson12Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson13Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson13(){
+  if(!level2Lesson12Passed){ alert("Pass Level 2 Lesson 12 — Encryption and Decryption — first. / Ka fara ka ci Lesson 12 — Encryption and Decryption — tukuna."); return; }
+  showLesson("level2lesson13");
+}
+function checkLevel2Lesson13(){
+  gradeQuiz(["l2_13q1","l2_13q2","l2_13q3","l2_13q4","l2_13q5"],
+    {l2_13q1:"a",l2_13q2:"b",l2_13q3:"c",l2_13q4:"d",l2_13q5:"c"},
+    4, "resultL2_13", level2Lesson13Key, () => {
+      level2Lesson13Passed = true;
+      const done = document.getElementById("level2Lesson13Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson14Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
