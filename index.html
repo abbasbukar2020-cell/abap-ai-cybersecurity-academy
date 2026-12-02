@@ -112,9 +112,8 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson13Button" onclick="openLevel2Lesson13()" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
 <button type="button" id="startLevel2Lesson14Button" onclick="openLevel2Lesson14()" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
 <button type="button" id="startLevel2Lesson15Button" onclick="openLevel2Lesson15()" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
-<button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" id="startLevel2Lesson16Button" onclick="openLevel2Lesson16()" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
-<button type="button" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
+<button type="button" id="startLevel2Lesson17Button" onclick="openLevel2Lesson17()" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 18 — Backup and Disaster Recovery / Ajiyar bayanai da dawo da aiki bayan matsala (Locked)</button>
 </div>
 <p class="small">Level 2 follows the official 18-topic roadmap. Each lesson unlocks only after the previous lesson is passed. / Level 2 yana bin ainihin roadmap mai darussa 18. Kowane darasi zai buɗe ne bayan an ci wanda ke gabansa.</p>
@@ -1341,7 +1340,126 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_16"></p>
 <p class="notice" id="level2Lesson16Complete" hidden><strong>Level 2 — Lesson 16 Passed!</strong><br/>Vulnerability Management is complete. Lesson 17 — Security Policies and Procedures — is next. / An kammala Vulnerability Management. Darasi na 17 — Security Policies and Procedures — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson17Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 17 / Na gaba: Jerin Level 2 — Darasi na 17</button>
+<button class="next-button" id="nextLevel2Lesson17Button" type="button" onclick="openLevel2Lesson17()" hidden>Next: Lesson 17 — Security Policies and Procedures / Na gaba: Darasi na 17</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+<section class="panel lesson" id="level2lesson17" style="display:none">
+<h2>LEVEL 2 — LESSON 17 / MATAKI NA 2 — DARASI NA 17</h2>
+<h3>Security Policies and Procedures / Dokoki da matakan tsaro</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain security policies, standards, procedures and guidelines; understand common policy areas; identify roles and responsibilities; and describe policy review, communication and enforcement.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana security policies, standards, procedures da guidelines; fahimtar muhimman dokokin tsaro; sanin nauyin ma'aikata; da bayyana yadda ake duba dokoki, sanar da mutane da tabbatar da bin su.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is an Information Security Policy?</h3>
+<p>A security policy is an approved set of high-level rules that explains how an organization protects its information, systems and people. It states management expectations and helps employees understand what is required. A policy should support the organization's mission, legal obligations and risk tolerance.</p>
+<h3>2. Policy, Standard, Procedure and Guideline</h3>
+<ul>
+<li><strong>Policy:</strong> states what must be protected and the rules that must be followed.</li>
+<li><strong>Standard:</strong> defines mandatory, measurable requirements, such as minimum password length or approved encryption.</li>
+<li><strong>Procedure:</strong> gives the step-by-step instructions for carrying out a task, such as reporting a suspected phishing email.</li>
+<li><strong>Guideline:</strong> provides recommended good practices that allow some flexibility.</li>
+</ul>
+<p><strong>Example:</strong> A policy requires accounts to be protected. A standard requires multi-factor authentication for remote access. A procedure explains how staff enroll their accounts. A guideline recommends using a password manager.</p>
+<h3>3. Common Security Policies</h3>
+<ul>
+<li><strong>Acceptable Use Policy:</strong> explains appropriate use of company devices, internet, email and accounts.</li>
+<li><strong>Access Control Policy:</strong> defines who may access systems and how permissions are approved and reviewed.</li>
+<li><strong>Password and Authentication Policy:</strong> sets requirements for passwords, MFA and account recovery.</li>
+<li><strong>Data Classification and Handling Policy:</strong> explains how information is labelled, stored, shared and destroyed.</li>
+<li><strong>Remote Access and BYOD Policy:</strong> sets conditions for remote connections and personal devices used for work.</li>
+<li><strong>Incident Response Policy:</strong> explains how security incidents are reported, escalated and managed.</li>
+<li><strong>Backup and Retention Policy:</strong> defines what must be backed up, how long records are kept and how restoration is tested.</li>
+</ul>
+<h3>4. Roles and Responsibilities</h3>
+<p>Senior management approves policies and provides resources. Security teams develop controls, monitor risks and advise the organization. IT teams configure and maintain systems. Managers make sure their teams understand and follow requirements. Every user must protect credentials, handle data properly and report suspicious activity. Responsibilities should be clear; security is not only the IT department's job.</p>
+<h3>5. Creating and Maintaining a Policy</h3>
+<ol>
+<li>Identify business goals, legal obligations, important information assets and risks.</li>
+<li>Define the policy scope, owner, responsibilities and approval authority.</li>
+<li>Write clear, practical requirements that people can understand and follow.</li>
+<li>Have the appropriate management or governance body review and approve it.</li>
+<li>Communicate the policy and provide training before expecting compliance.</li>
+<li>Monitor compliance, handle exceptions through an approved process and apply fair consequences.</li>
+<li>Review the policy periodically and after major changes, incidents, or new legal requirements.</li>
+</ol>
+<h3>6. Exceptions, Evidence and Enforcement</h3>
+<p>Sometimes a business need makes a requirement temporarily impractical. An exception should be documented, approved by the correct authority, limited in time and supported by compensating controls. Keep appropriate evidence of approvals, training, reviews and corrective actions. Do not create rules that cannot realistically be followed or monitored.</p>
+<h3>7. Why Policies Matter</h3>
+<p>Good policies create consistent expectations, reduce avoidable risk, support legal and contractual obligations, guide incident response and help demonstrate accountability. A document alone does not create security: staff need training, usable procedures, technical controls and regular review.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Information Security Policy?</h3>
+<p><strong>Security policy</strong> tarin dokoki ne da shugabancin kungiya ya amince da su domin kare bayanai, na'urori da ma'aikata. Yana bayyana abin da ake bukata daga ma'aikata da yadda za a kare tsarin aiki. Dole dokokin su dace da manufofin kungiya, dokokin kasa da irin haɗarin da ta yarda da shi.</p>
+<h3>2. Bambanci tsakanin Policy, Standard, Procedure da Guideline</h3>
+<ul>
+<li><strong>Policy:</strong> yana bayyana babban dokar da dole a bi da abin da ake son karewa.</li>
+<li><strong>Standard:</strong> yana fayyace sharudda masu aunawa da dole a cika, kamar tsawon password ko nau'in encryption.</li>
+<li><strong>Procedure:</strong> yana bayar da matakai dalla-dalla na yadda za a gudanar da aiki, kamar yadda za a kai rahoton saƙon phishing.</li>
+<li><strong>Guideline:</strong> shawara ce ta kyakkyawar hanya wadda ke ba da ɗan sassauci.</li>
+</ul>
+<p><strong>Misali:</strong> Policy ya ce dole a kare accounts. Standard ya ce a yi MFA wajen remote access. Procedure ya nuna yadda ma'aikaci zai kunna MFA. Guideline ya ba da shawarar amfani da password manager.</p>
+<h3>3. Wasu Muhimman Dokokin Tsaro</h3>
+<ul>
+<li><strong>Acceptable Use Policy:</strong> yadda ya kamata a yi amfani da kwamfuta, internet, email da accounts na kamfani.</li>
+<li><strong>Access Control Policy:</strong> wanda zai samu damar shiga system da yadda ake bayarwa da sake duba izini.</li>
+<li><strong>Password and Authentication Policy:</strong> dokokin password, MFA da dawo da account.</li>
+<li><strong>Data Classification and Handling Policy:</strong> yadda ake ware bayanai bisa muhimmancinsu, adanawa, turawa da lalata su cikin aminci.</li>
+<li><strong>Remote Access and BYOD Policy:</strong> sharuddan shiga daga nesa da amfani da na'urar mutum wajen aiki.</li>
+<li><strong>Incident Response Policy:</strong> yadda ake kai rahoto da gudanar da matsalar tsaro.</li>
+<li><strong>Backup and Retention Policy:</strong> bayanan da za a adana, tsawon lokacin ajiyarsu da gwajin dawo da su.</li>
+</ul>
+<h3>4. Nauyin Kowane Bangare</h3>
+<p>Manyan shugabanni suna amincewa da dokoki kuma suna samar da kayan aiki. Masu cybersecurity suna tsara kariya, lura da haɗari da ba da shawara. IT suna saita na'urori da kula da su. Shugabannin sassa suna tabbatar da cewa ma'aikatansu sun fahimci dokoki. Kowane mai amfani yana kare password, kula da bayanai da kai rahoton abin da yake zargi. Tsaro ba aikin sashen IT kaɗai ba ne.</p>
+<h3>5. Yadda Ake Ƙirƙira da Sabunta Policy</h3>
+<ol>
+<li>A gano manufofin kungiya, dokokin da suka shafe ta, muhimman bayanai da haɗarurruka.</li>
+<li>A bayyana inda policy zai shafa, mai kula da shi da wanda ke da ikon amincewa da shi.</li>
+<li>A rubuta dokoki masu sauƙin fahimta kuma masu yiwuwa a aiwatar.</li>
+<li>A kai wa shugabanci ko kwamitin da ya dace domin dubawa da amincewa.</li>
+<li>A sanar da ma'aikata kuma a ba su horo.</li>
+<li>A lura da bin dokoki, sannan a bi tsarin neman izinin keɓancewa idan akwai dalili.</li>
+<li>A sake duba policy lokaci-lokaci ko bayan babban sauyi, matsalar tsaro ko sabon ƙa'idar doka.</li>
+</ol>
+<h3>6. Keɓancewa, Shaida da Tilasta Bin Doka</h3>
+<p>Wani lokaci aikin kungiya na iya sa ba zai yiwu a bi wata doka na ɗan lokaci ba. Dole a rubuta dalili, a samu amincewar wanda ke da iko, a sanya wa keɓancewar wa'adin ƙarewa, sannan a samar da wata kariya ta wucin gadi. A adana hujjojin amincewa, horo da gyara. Kada a ƙirƙiri dokar da ba za a iya aiwatarwa ko lura da ita ba.</p>
+<h3>7. Muhimmancin Security Policies</h3>
+<p>Dokoki masu kyau suna sa kowa ya san abin da ake bukata, suna rage haɗari, taimakawa bin dokokin gwamnati da yarjejeniyoyi, da jagorantar yadda za a magance matsalar tsaro. Amma rubuta policy kaɗai ba ya samar da tsaro; ana buƙatar horo, hanyoyin aiki masu sauƙi, kariyar fasaha da sake dubawa akai-akai.</p>
+<div class="notice"><strong>Practical Exercise / Aikin Gwaji</strong>
+<p>For a fictional small organization, draft five short rules for acceptable use, account access, passwords and MFA, data handling, and incident reporting. For each rule, identify who is responsible and how compliance could be checked. Do not publish real passwords or confidential information.</p>
+<p class="hausa">Ka ɗauki misalin ƙaramin kamfani na ƙirƙira, ka rubuta dokoki biyar kan amfani da na'urori, damar shiga accounts, password da MFA, kula da bayanai, da kai rahoton matsalar tsaro. Ga kowace doka, ka bayyana wanda ke da alhaki da yadda za a tabbatar ana bin ta. Kada ka wallafa password ko bayanan sirri na gaske.</p></div>
+<h3>LESSON 17 QUIZ / JARRABAWAR DARASI NA 17</h3>
+<p>Choose one answer for each question. You must answer all five questions before submitting. You need at least 4/5 to pass. / Zaɓi amsa guda ɗaya ga kowace tambaya. Dole ne ka amsa duk tambayoyi biyar kafin aikawa. Kana buƙatar 4/5 ko fiye domin cin jarabawar.</p>
+<form id="quizL2_17" onsubmit="return false">
+<div class="question"><p><strong>1. What does a security policy mainly do? / Menene babban aikin security policy?</strong></p>
+<label class="option"><input type="radio" name="l2_17q1" value="a"/> Sets approved high-level security rules / Yana tsara manyan dokokin tsaro da aka amince da su</label>
+<label class="option"><input type="radio" name="l2_17q1" value="b"/> Replaces all technical controls / Yana maye gurbin duk kariyar fasaha</label>
+<label class="option"><input type="radio" name="l2_17q1" value="c"/> Guarantees no incident can happen / Yana tabbatar da cewa babu matsalar tsaro da za ta faru</label>
+<label class="option"><input type="radio" name="l2_17q1" value="d"/> Lists employee salaries / Yana lissafa albashin ma'aikata</label></div>
+<div class="question"><p><strong>2. Which document gives step-by-step instructions? / Wane takarda ce ke bayar da umarni mataki-mataki?</strong></p>
+<label class="option"><input type="radio" name="l2_17q2" value="a"/> Policy / Babbar dokar tsaro</label>
+<label class="option"><input type="radio" name="l2_17q2" value="b"/> Procedure / Hanyar gudanar da aiki mataki-mataki</label>
+<label class="option"><input type="radio" name="l2_17q2" value="c"/> Guideline / Shawara</label>
+<label class="option"><input type="radio" name="l2_17q2" value="d"/> Asset label / Alamar na'ura</label></div>
+<div class="question"><p><strong>3. Who is responsible for information security? / Wa ke da alhakin tsaron bayanai?</strong></p>
+<label class="option"><input type="radio" name="l2_17q3" value="a"/> IT department only / Sashen IT kaɗai</label>
+<label class="option"><input type="radio" name="l2_17q3" value="b"/> External auditors only / Masu bincike daga waje kaɗai</label>
+<label class="option"><input type="radio" name="l2_17q3" value="c"/> Every user has responsibilities, supported by management and security teams / Kowane mai amfani yana da nauyi tare da tallafin shugabanci da masu tsaro</label>
+<label class="option"><input type="radio" name="l2_17q3" value="d"/> Nobody after policy approval / Babu kowa bayan an amince da policy</label></div>
+<div class="question"><p><strong>4. What should happen before a policy exception is allowed? / Me ya kamata ya faru kafin a amince da keɓancewa daga policy?</strong></p>
+<label class="option"><input type="radio" name="l2_17q4" value="a"/> Ignore the policy without telling anyone / A yi watsi da policy ba tare da sanarwa ba</label>
+<label class="option"><input type="radio" name="l2_17q4" value="b"/> Delete the policy / A goge policy</label>
+<label class="option"><input type="radio" name="l2_17q4" value="c"/> Share administrator passwords / A raba passwords na admin</label>
+<label class="option"><input type="radio" name="l2_17q4" value="d"/> Document and obtain approval from the proper authority / A rubuta dalili kuma a samu amincewar wanda ya dace</label></div>
+<div class="question"><p><strong>5. Why should policies be reviewed regularly? / Me ya sa ake sake duba policies akai-akai?</strong></p>
+<label class="option"><input type="radio" name="l2_17q5" value="a"/> To keep them aligned with changing risks, systems and requirements / Domin su dace da sauyin haɗari, systems da dokoki</label>
+<label class="option"><input type="radio" name="l2_17q5" value="b"/> To make them longer every year / Domin a tsawaita su duk shekara</label>
+<label class="option"><input type="radio" name="l2_17q5" value="c"/> To avoid training staff / Domin a guji horar da ma'aikata</label>
+<label class="option"><input type="radio" name="l2_17q5" value="d"/> To remove all accountability / Domin a cire alhaki</label></div>
+<button type="button" onclick="checkLevel2Lesson17()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_17"></p>
+<p class="notice" id="level2Lesson17Complete" hidden><strong>Level 2 — Lesson 17 Passed!</strong><br/>Security Policies and Procedures is complete. Lesson 18 — Backup and Disaster Recovery — is next. / An kammala Security Policies and Procedures. Darasi na 18 — Backup and Disaster Recovery — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson18Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 18 / Na gaba: Jerin Level 2 — Darasi na 18</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2500,6 +2618,7 @@ const level2Lesson13Key = "abap_level2_topic13_vpn_proxy_passed_v1";
 const level2Lesson14Key = "abap_level2_topic14_wifi_security_passed_v1";
 const level2Lesson15Key = "abap_level2_topic15_system_hardening_passed_v1";
 const level2Lesson16Key = "abap_level2_topic16_vulnerability_management_passed_v1";
+const level2Lesson17Key = "abap_level2_topic17_security_policies_procedures_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2516,6 +2635,7 @@ let level2Lesson13Passed = localStorage.getItem(level2Lesson13Key) === "yes";
 let level2Lesson14Passed = localStorage.getItem(level2Lesson14Key) === "yes";
 let level2Lesson15Passed = localStorage.getItem(level2Lesson15Key) === "yes";
 let level2Lesson16Passed = localStorage.getItem(level2Lesson16Key) === "yes";
+let level2Lesson17Passed = localStorage.getItem(level2Lesson17Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2682,7 +2802,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed, level2Lesson16Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed, level2Lesson16Passed, level2Lesson17Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2761,6 +2881,11 @@ function updateLevel2Status(){
   if(lesson16Button){
     lesson16Button.disabled = !level2Lesson15Passed;
     lesson16Button.textContent = !level2Lesson15Passed ? "Lesson 16 — Vulnerability Management (Locked) / A kulle" : (level2Lesson16Passed ? "Review Lesson 16 — Vulnerability Management / Sake duba Lesson 16" : "Start Lesson 16 — Vulnerability Management / Fara Lesson 16");
+  }
+  const lesson17Button = document.getElementById("startLevel2Lesson17Button");
+  if(lesson17Button){
+    lesson17Button.disabled = !level2Lesson16Passed;
+    lesson17Button.textContent = !level2Lesson16Passed ? "Lesson 17 — Security Policies and Procedures (Locked) / A kulle" : (level2Lesson17Passed ? "Review Lesson 17 — Security Policies and Procedures / Sake duba Lesson 17" : "Start Lesson 17 — Security Policies and Procedures / Fara Lesson 17");
   }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
@@ -3057,6 +3182,23 @@ function checkLevel2Lesson16(){
       const done = document.getElementById("level2Lesson16Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson17Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson17(){
+  if(!level2Lesson16Passed){ alert("Pass Level 2 Lesson 16 — Vulnerability Management — first. / Ka fara ka ci Lesson 16 — Vulnerability Management — tukuna."); return; }
+  showLesson("level2lesson17");
+}
+function checkLevel2Lesson17(){
+  gradeQuiz(["l2_17q1","l2_17q2","l2_17q3","l2_17q4","l2_17q5"],
+    {l2_17q1:"a",l2_17q2:"b",l2_17q3:"c",l2_17q4:"d",l2_17q5:"a"},
+    4, "resultL2_17", level2Lesson17Key, () => {
+      level2Lesson17Passed = true;
+      const done = document.getElementById("level2Lesson17Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson18Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
