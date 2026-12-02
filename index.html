@@ -107,7 +107,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson8Button" onclick="openLevel2Lesson8()" disabled>Lesson 8 — Malware Analysis Fundamentals / Fahimtar yadda malware ke aiki (Locked)</button>
 <button type="button" id="startLevel2Lesson9Button" onclick="openLevel2Lesson9()" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
 <button type="button" id="startLevel2Lesson10Button" onclick="openLevel2Lesson10()" disabled>Lesson 10 — Password Security / Kare kalmomin sirri da amfani da MFA (Locked)</button>
-<button type="button" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
+<button type="button" id="startLevel2Lesson11Button" onclick="openLevel2Lesson11()" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
 <button type="button" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
 <button type="button" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
 <button type="button" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
@@ -880,7 +880,114 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_10"></p>
 <p class="notice" id="level2Lesson10Complete" hidden><strong>Level 2 — Lesson 10 Passed!</strong><br/>Password Security is complete. Lesson 11 — Cryptography Fundamentals — is next. / An kammala Password Security. Darasi na 11 — Cryptography Fundamentals — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson11Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 11 / Na gaba: Komawa jerin Level 2 — Darasi na 11</button>
+<button class="next-button" id="nextLevel2Lesson11Button" type="button" onclick="openLevel2Lesson11()" hidden>Next: Lesson 11 — Cryptography Fundamentals / Na gaba: Darasi na 11 — Cryptography Fundamentals</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson11" style="display:none">
+<h2>LEVEL 2 — LESSON 11 / MATSAYI NA 2 — DARASI NA 11</h2>
+<h3>Cryptography Fundamentals / Tushen Ilimin Kare Bayanai ta Hanyar Sirri</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain cryptography, distinguish encryption from hashing and encoding, identify the roles of keys, compare symmetric and asymmetric cryptography, and describe digital signatures and certificates at a basic level.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana cryptography, bambance encryption da hashing da encoding, fahimtar aikin keys, kwatanta symmetric da asymmetric cryptography, da bayyana digital signatures da certificates a matakin farko.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Cryptography?</h3>
+<p>Cryptography is the use of mathematical methods and algorithms to protect information. It helps provide confidentiality, integrity, authentication and, in some systems, non-repudiation. Cryptography is used in secure websites, messaging, banking, software updates and data storage.</p>
+<h3>2. Important Terms</h3>
+<ul>
+<li><strong>Plaintext:</strong> information in its readable, original form.</li>
+<li><strong>Ciphertext:</strong> information transformed into an unreadable form by encryption.</li>
+<li><strong>Algorithm:</strong> the defined mathematical procedure used by a cryptographic system.</li>
+<li><strong>Key:</strong> a value used by an algorithm to encrypt, decrypt or perform another cryptographic operation.</li>
+</ul>
+<h3>3. Symmetric and Asymmetric Cryptography</h3>
+<ul>
+<li><strong>Symmetric cryptography:</strong> uses the same secret key to encrypt and decrypt data. The key must be shared securely. It is commonly efficient for protecting large amounts of data.</li>
+<li><strong>Asymmetric cryptography:</strong> uses a related public key and private key. A public key can be shared, while the private key must be kept secret. Depending on the algorithm and use, it supports encryption, key exchange or digital signatures.</li>
+</ul>
+<h3>4. Encryption, Hashing and Encoding Are Different</h3>
+<ul>
+<li><strong>Encryption</strong> protects confidentiality and is designed to be reversed by someone with the correct key.</li>
+<li><strong>Hashing</strong> produces a fixed-length digest. A secure hash function is designed to be one-way; it is used for integrity checks and, with suitable password-hashing methods, password storage.</li>
+<li><strong>Encoding</strong> changes data into another representation for compatibility or transport. It is not a security control and usually requires no secret key to reverse.</li>
+</ul>
+<h3>5. Digital Signatures and Certificates</h3>
+<p>A digital signature is created using a private key and can be checked with the corresponding public key. It helps verify the origin and integrity of a message or file. A digital certificate binds a public key to an identified person, organization or website; certificates are commonly issued and validated through a Public Key Infrastructure (PKI).</p>
+<h3>6. Key Management and Safe Practice</h3>
+<ul>
+<li>Protect private and secret keys; do not publish or casually share them.</li>
+<li>Use trusted, modern cryptographic protocols and well-maintained libraries.</li>
+<li>Do not invent your own encryption algorithm.</li>
+<li>Rotate or revoke keys when required by policy or when compromise is suspected.</li>
+<li>Remember that strong cryptography cannot fix weak passwords, compromised devices or poor key management.</li>
+</ul>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Cryptography?</h3>
+<p>Cryptography hanya ce ta amfani da lissafi da algorithms domin kare bayanai. Tana taimakawa wajen tabbatar da sirrin bayanai (confidentiality), ingancin bayanai (integrity), tantancewa (authentication), da kuma hana musun sa hannu a wasu tsare-tsare.</p>
+<h3>2. Muhimman Kalmomi</h3>
+<ul>
+<li><strong>Plaintext:</strong> bayanai a sigar da mutum zai iya karantawa kai tsaye.</li>
+<li><strong>Ciphertext:</strong> bayanan da aka canza zuwa sigar da ba a iya karantawa cikin sauƙi ta hanyar encryption.</li>
+<li><strong>Algorithm:</strong> ƙa'idar lissafi da tsarin da ake bi wajen kare bayanai.</li>
+<li><strong>Key:</strong> maɓalli na sirri ko na jama'a da ake amfani da shi wajen aiwatar da aikin cryptography.</li>
+</ul>
+<h3>3. Symmetric da Asymmetric Cryptography</h3>
+<ul>
+<li><strong>Symmetric cryptography:</strong> ana amfani da key guda wajen ɓoye bayanai da kuma buɗe su. Dole ne a raba wannan key cikin aminci.</li>
+<li><strong>Asymmetric cryptography:</strong> tana amfani da public key da private key masu alaƙa. Ana iya rabawa public key, amma dole ne a kiyaye private key. Ana amfani da ita wajen ayyuka kamar key exchange da digital signatures.</li>
+</ul>
+<h3>4. Bambancin Encryption, Hashing da Encoding</h3>
+<ul>
+<li><strong>Encryption:</strong> yana ɓoye bayanai domin kare sirrinsu; ana iya buɗe su da key da ya dace.</li>
+<li><strong>Hashing:</strong> yana samar da digest mai tsawon da aka ƙayyade. An tsara secure hash ya zama hanya ta hanya ɗaya; ana amfani da shi wajen duba ko bayanai sun canza.</li>
+<li><strong>Encoding:</strong> yana sauya yadda ake wakiltar bayanai domin dacewa da tsarin aika ko adana su. Shi kaɗai ba kariyar tsaro ba ne.</li>
+</ul>
+<h3>5. Digital Signature da Certificate</h3>
+<p>Digital signature ana ƙirƙirarsa da private key, sannan a tantance shi da public key ɗin da ya dace. Yana taimakawa wajen tabbatar da wanda ya aika da bayanai da kuma cewa ba a canza su ba. Digital certificate yana haɗa public key da sahihin mutum, kamfani ko website.</p>
+<h3>6. Kiyaye Keys Cikin Aminci</h3>
+<ul>
+<li>Kada ka bayyana private key ko secret key ga wasu.</li>
+<li>Yi amfani da ingantattun algorithms da software da ake sabuntawa.</li>
+<li>Kada ka ƙirƙiri naka encryption algorithm.</li>
+<li>Idan ana zargin an sace key, a bi tsarin revoke ko sauya shi.</li>
+<li>Ka tuna cewa cryptography mai ƙarfi ba zai gyara raunin password ko na'urar da aka kutsa cikinta ba.</li>
+</ul>
+<h3>PART C — PRACTICAL EXERCISE / AIKIN GWaji</h3>
+<p><strong>Exercise:</strong> Compare these three actions: encrypting a file with a key, generating a SHA-256 hash of a file, and converting text to Base64. Identify which protects confidentiality, which helps check integrity, and which is only encoding.</p>
+<p class="hausa"><strong>Aiki:</strong> Ka kwatanta waɗannan ayyuka uku: ɓoye file da key, samar da SHA-256 hash na file, da canza rubutu zuwa Base64. Ka bayyana wanda ke kare sirri, wanda ke taimakawa wajen duba canjin bayanai, da wanda encoding ne kawai.</p>
+<h3>PART D — QUIZ / JARABAWA</h3>
+<form id="level2Lesson11Quiz">
+<div class="question"><p><strong>1. What is the main purpose of cryptography? / Menene babban manufar cryptography?</strong></p>
+<label class="option"><input type="radio" name="l2_11q1" value="a"/> To make computers run faster / Don sa kwamfuta ta yi sauri</label>
+<label class="option"><input type="radio" name="l2_11q1" value="b"/> To protect information using mathematical methods / Kare bayanai ta amfani da hanyoyin lissafi</label>
+<label class="option"><input type="radio" name="l2_11q1" value="c"/> To increase screen brightness / Ƙara hasken allo</label>
+<label class="option"><input type="radio" name="l2_11q1" value="d"/> To delete every file / Goge dukkan fayiloli</label></div>
+<div class="question"><p><strong>2. Which key arrangement is used in symmetric cryptography? / Wane tsarin key ake amfani da shi a symmetric cryptography?</strong></p>
+<label class="option"><input type="radio" name="l2_11q2" value="a"/> One shared secret key for encryption and decryption / Secret key guda ɗaya wajen ɓoyewa da buɗewa</label>
+<label class="option"><input type="radio" name="l2_11q2" value="b"/> No key is ever used / Ba a amfani da key</label>
+<label class="option"><input type="radio" name="l2_11q2" value="c"/> Only a public key / Public key kawai</label>
+<label class="option"><input type="radio" name="l2_11q2" value="d"/> A different password for every file without an algorithm / Password daban ga kowane file ba tare da algorithm ba</label></div>
+<div class="question"><p><strong>3. What is a key feature of hashing? / Wane muhimmin hali ne hashing yake da shi?</strong></p>
+<label class="option"><input type="radio" name="l2_11q3" value="a"/> It always allows the original data to be decrypted / Kullum yana ba da damar buɗe asalin bayanai</label>
+<label class="option"><input type="radio" name="l2_11q3" value="b"/> It is the same as Base64 encoding / Daidai yake da Base64 encoding</label>
+<label class="option"><input type="radio" name="l2_11q3" value="c"/> It produces a digest and is designed to be one-way / Yana samar da digest kuma an tsara shi ta hanya ɗaya</label>
+<label class="option"><input type="radio" name="l2_11q3" value="d"/> It requires no computing / Ba ya buƙatar kwamfuta</label></div>
+<div class="question"><p><strong>4. In asymmetric cryptography, which key must remain secret? / A asymmetric cryptography, wane key ne dole a ɓoye?</strong></p>
+<label class="option"><input type="radio" name="l2_11q4" value="a"/> Public key / Public key</label>
+<label class="option"><input type="radio" name="l2_11q4" value="b"/> Website address / Adireshin website</label>
+<label class="option"><input type="radio" name="l2_11q4" value="c"/> Certificate name / Sunan certificate</label>
+<label class="option"><input type="radio" name="l2_11q4" value="d"/> Private key / Private key</label></div>
+<div class="question"><p><strong>5. What does a digital signature help verify? / Me digital signature yake taimakawa wajen tantancewa?</strong></p>
+<label class="option"><input type="radio" name="l2_11q5" value="a"/> The device battery level / Matsayin cajin na'ura</label>
+<label class="option"><input type="radio" name="l2_11q5" value="b"/> The origin and integrity of data / Asalin bayanai da cewa ba a canza su ba</label>
+<label class="option"><input type="radio" name="l2_11q5" value="c"/> The user's internet speed / Saurin internet ɗin mai amfani</label>
+<label class="option"><input type="radio" name="l2_11q5" value="d"/> The file's physical location only / Wurin da file yake kawai</label></div>
+<button type="button" onclick="checkLevel2Lesson11()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_11"></p>
+<p class="notice" id="level2Lesson11Complete" hidden><strong>Level 2 — Lesson 11 Passed!</strong><br/>Cryptography Fundamentals is complete. Lesson 12 — Encryption and Decryption — is next. / An kammala Cryptography Fundamentals. Darasi na 12 — Encryption and Decryption — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson12Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 12 / Na gaba: Jerin Level 2 — Darasi na 12</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2033,6 +2140,7 @@ const level2Lesson7Key = "abap_level2_topic7_antivirus_endpoint_passed_v1";
 const level2Lesson8Key = "abap_level2_topic8_malware_analysis_passed_v1";
 const level2Lesson9Key = "abap_level2_topic9_phishing_social_engineering_passed_v1";
 const level2Lesson10Key = "abap_level2_topic10_password_security_passed_v1";
+const level2Lesson11Key = "abap_level2_topic11_cryptography_fundamentals_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2043,6 +2151,7 @@ let level2Lesson7Passed = localStorage.getItem(level2Lesson7Key) === "yes";
 let level2Lesson8Passed = localStorage.getItem(level2Lesson8Key) === "yes";
 let level2Lesson9Passed = localStorage.getItem(level2Lesson9Key) === "yes";
 let level2Lesson10Passed = localStorage.getItem(level2Lesson10Key) === "yes";
+let level2Lesson11Passed = localStorage.getItem(level2Lesson11Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2209,7 +2318,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2259,6 +2368,11 @@ function updateLevel2Status(){
     lesson10Button.disabled = !level2Lesson9Passed;
     lesson10Button.textContent = !level2Lesson9Passed ? "Lesson 10 — Password Security (Locked) / A kulle" : (level2Lesson10Passed ? "Review Lesson 10 — Password Security / Sake duba Lesson 10" : "Start Lesson 10 — Password Security / Fara Lesson 10");
   }
+  const lesson11Button = document.getElementById("startLevel2Lesson11Button");
+  if(lesson11Button){
+    lesson11Button.disabled = !level2Lesson10Passed;
+    lesson11Button.textContent = !level2Lesson10Passed ? "Lesson 11 — Cryptography Fundamentals (Locked) / A kulle" : (level2Lesson11Passed ? "Review Lesson 11 — Cryptography Fundamentals / Sake duba Lesson 11" : "Start Lesson 11 — Cryptography Fundamentals / Fara Lesson 11");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2289,6 +2403,10 @@ function updateLevel2Status(){
   if(done10 && level2Lesson10Passed) done10.hidden = false;
   const next10 = document.getElementById("nextLevel2Lesson11Button");
   if(next10 && level2Lesson10Passed) next10.hidden = false;
+  const done11 = document.getElementById("level2Lesson11Complete");
+  if(done11 && level2Lesson11Passed) done11.hidden = false;
+  const next11 = document.getElementById("nextLevel2Lesson12Button");
+  if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
   if(next5 && level2Lesson5Passed) next5.hidden = false;
   const next4 = document.getElementById("nextAfterLevel2Lesson4Button");
@@ -2427,6 +2545,23 @@ function checkLevel2Lesson10(){
       const done = document.getElementById("level2Lesson10Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson11Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson11(){
+  if(!level2Lesson10Passed){ alert("Pass Level 2 Lesson 10 — Password Security — first. / Ka fara ka ci Lesson 10 — Password Security — tukuna."); return; }
+  showLesson("level2lesson11");
+}
+function checkLevel2Lesson11(){
+  gradeQuiz(["l2_11q1","l2_11q2","l2_11q3","l2_11q4","l2_11q5"],
+    {l2_11q1:"b",l2_11q2:"a",l2_11q3:"c",l2_11q4:"d",l2_11q5:"b"},
+    4, "resultL2_11", level2Lesson11Key, () => {
+      level2Lesson11Passed = true;
+      const done = document.getElementById("level2Lesson11Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson12Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
