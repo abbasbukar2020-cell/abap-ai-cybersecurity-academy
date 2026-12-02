@@ -113,7 +113,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson14Button" onclick="openLevel2Lesson14()" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
 <button type="button" id="startLevel2Lesson15Button" onclick="openLevel2Lesson15()" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
-<button type="button" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
+<button type="button" id="startLevel2Lesson16Button" onclick="openLevel2Lesson16()" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
 <button type="button" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 18 — Backup and Disaster Recovery / Ajiyar bayanai da dawo da aiki bayan matsala (Locked)</button>
 </div>
@@ -1264,7 +1264,84 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_15"></p>
 <p class="notice" id="level2Lesson15Complete" hidden><strong>Level 2 — Lesson 15 Passed!</strong><br/>System Hardening is complete. Lesson 16 — Vulnerability Management — is next. / An kammala System Hardening. Darasi na 16 — Vulnerability Management — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson16Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 16 / Na gaba: Jerin Level 2 — Darasi na 16</button>
+<button class="next-button" id="nextLevel2Lesson16Button" type="button" onclick="openLevel2Lesson16()" hidden>Next: Level 2 Roadmap — Lesson 16 / Na gaba: Jerin Level 2 — Darasi na 16</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson16" style="display:none">
+<h2>LEVEL 2 — LESSON 16 / MATSAYI NA 2 — DARASI NA 16</h2>
+<h3>Vulnerability Management / Gano, tantancewa da gyara raunin tsaro</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define a vulnerability, distinguish vulnerabilities from threats and risks, explain the vulnerability-management lifecycle, understand CVE and CVSS at a basic level, prioritize findings, and verify remediation safely.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana vulnerability, bambance vulnerability da threat da risk, fahimtar matakan kula da raunin tsaro, sanin CVE da CVSS a matakin farko, tsara abin da za a fara gyarawa, da tabbatar da cewa an gyara matsala cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is a Vulnerability?</h3>
+<p>A vulnerability is a weakness in software, hardware, a configuration, a process or a human-controlled system that could be exploited and cause harm. Examples include unpatched software, weak access controls, exposed services, insecure default settings and poorly protected data.</p>
+<h3>2. Vulnerability, Threat and Risk</h3>
+<ul><li><strong>Vulnerability:</strong> a weakness that may be exploited.</li><li><strong>Threat:</strong> a person, event or condition capable of causing harm, such as a criminal attacker, malware or accidental damage.</li><li><strong>Risk:</strong> the possibility and impact of harm when a threat can exploit a vulnerability.</li></ul>
+<p><strong>Example:</strong> An internet-facing server has an unpatched weakness (vulnerability). A criminal group attempting to exploit it is a threat. The chance of a successful attack and the resulting service outage or data theft represent risk.</p>
+<h3>3. The Vulnerability Management Lifecycle</h3>
+<ol><li><strong>Discover assets:</strong> maintain an accurate inventory of authorized computers, servers, applications and network devices.</li><li><strong>Find weaknesses:</strong> use approved vulnerability scanners, configuration reviews, vendor advisories and secure testing.</li><li><strong>Assess and validate:</strong> confirm findings, remove false positives and understand which systems and data are affected.</li><li><strong>Prioritize:</strong> consider severity, exploit availability, whether the system is exposed to the internet, business importance and potential impact.</li><li><strong>Remediate or mitigate:</strong> apply a vendor fix, update software, change a risky configuration, restrict access or use a temporary compensating control.</li><li><strong>Verify and report:</strong> rescan or retest, document evidence, record any accepted residual risk and track the issue to closure.</li></ol>
+<h3>4. CVE and CVSS</h3>
+<p><strong>CVE (Common Vulnerabilities and Exposures)</strong> is a public identification system that gives many known cybersecurity vulnerabilities a standard identifier, such as CVE-YYYY-NNNN. A CVE identifier helps teams refer to the same publicly documented issue.</p>
+<p><strong>CVSS (Common Vulnerability Scoring System)</strong> is a framework for expressing the technical severity of a vulnerability. A CVSS score is useful, but it is not a complete business-risk assessment. A high score does not automatically mean every organization must fix that issue before all others; exposure, exploit activity, asset value and available mitigations also matter.</p>
+<h3>5. Scanning Safely</h3>
+<ul><li>Scan only systems you own or have explicit permission to assess.</li><li>Agree on scope, timing and approved tools before scanning.</li><li>Use safe scan settings because aggressive scans can disrupt fragile or critical systems.</li><li>Protect scan reports because they may reveal sensitive system details.</li><li>Do not attempt exploitation just because a scanner reports a weakness. Validation must stay within the authorized scope.</li></ul>
+<h3>6. Prioritization Example</h3>
+<p>Imagine two findings: (A) a critical vulnerability on an internet-facing payment server with public exploit activity; (B) a medium-severity issue on an isolated test computer containing no sensitive data. Finding A will usually deserve faster attention because it is exposed, actively targeted and supports an important service. Confirm the facts and follow the organization's incident and change-management procedures.</p>
+<h3>7. Remediation Is Not Complete Until Verified</h3>
+<p>Installing a patch is not enough by itself. Confirm that the correct version is installed, the vulnerable configuration is corrected, the service still works, and a follow-up scan no longer reports the issue. If a fix cannot be applied immediately, document the reason, owner, temporary mitigation and deadline for review.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Vulnerability?</h3>
+<p><strong>Vulnerability</strong> na nufin rauni ko gibi a cikin software, hardware, saitin na'ura, tsarin aiki ko hanyar gudanarwa wanda maharin zai iya amfani da shi ya jawo illa. Misalai sun haɗa da tsohuwar manhaja da ba a sabunta ba, izinin shiga mai rauni, buɗaɗɗun services da saitunan farko marasa tsaro.</p>
+<h3>2. Bambanci tsakanin Vulnerability, Threat da Risk</h3>
+<ul><li><strong>Vulnerability:</strong> rauni ne da za a iya amfani da shi wajen kai hari.</li><li><strong>Threat:</strong> mutum, abu ko yanayi da zai iya jawo illa, kamar hacker, malware ko kuskuren mutum.</li><li><strong>Risk:</strong> yiwuwar samun illa da girman illar idan threat ya yi amfani da vulnerability.</li></ul>
+<p><strong>Misali:</strong> Server da ke internet yana da raunin tsaro da ba a gyara ba — wannan vulnerability ne. Mai laifi da ke ƙoƙarin amfani da raunin threat ne. Yiwuwar satar bayanai ko dakatar da aikin server ita ce risk.</p>
+<h3>3. Matakan Vulnerability Management</h3>
+<ol><li><strong>Gano kadarori:</strong> rubuta duk kwamfutoci, servers, applications da na'urorin network da aka ba da izinin tantancewa.</li><li><strong>Nemo rauni:</strong> amfani da vulnerability scanner da aka amince da shi, duba saituna da sanarwar kamfanonin software.</li><li><strong>Tantance sakamako:</strong> tabbatar da cewa matsalar gaskiya ce, ba false positive ba, sannan a gano abin da ta shafa.</li><li><strong>Tsara fifiko:</strong> duba tsananin rauni, ko akwai hanyar amfani da shi, ko yana fuskantar internet, muhimmancin na'urar da illar da za ta iya haifarwa.</li><li><strong>Gyara ko rage haɗari:</strong> saka patch, sabunta software, gyara saituna, takaita damar shiga ko amfani da kariya ta wucin gadi.</li><li><strong>Tabbatarwa da rahoto:</strong> sake scan ko gwaji, adana hujja, rubuta abin da aka yi da abin da ya rage.</li></ol>
+<h3>4. Menene CVE da CVSS?</h3>
+<p><strong>CVE</strong> hanya ce ta bai wa sanannun raunin cybersecurity lambar shaida ta musamman domin mutane su gane matsala ɗaya. <strong>CVSS</strong> kuma tsari ne na auna tsananin raunin tsaro ta fuskar fasaha. Amma CVSS kaɗai ba ya nuna cikakken haɗarin kasuwanci; dole a duba yadda ake amfani da na'urar, muhimmancinta da yiwuwar kai mata hari.</p>
+<h3>5. Yadda Ake Yin Scanning Cikin Aminci</h3>
+<ul><li>Ka yi scan ne kawai a na'urorin da kake da su ko aka ba ka izini a rubuce.</li><li>Ka fayyace na'urorin da za a duba, lokaci da kayan aikin da aka amince da su.</li><li>Ka guji scan mai tsanani wanda zai iya katse muhimman services.</li><li>Ka kare rahoton scan domin yana iya bayyana sirrin tsarin kamfani.</li><li>Kada ka yi ƙoƙarin amfani da rauni wajen kai hari saboda scanner ya gano shi; ka tsaya cikin iyakar izinin da aka ba ka.</li></ul>
+<h3>6. Misalin Tsara Fifiko</h3>
+<p>Idan an gano rauni mai tsanani a payment server da ke fuskantar internet kuma ana amfani da shi wajen kai hari, sannan aka gano rauni matsakaici a test computer da ba ta haɗu da internet ba, yawanci payment server zai fi buƙatar kulawa cikin gaggawa. Dalili shi ne fallasa shi ga internet, yiwuwar kai hari da muhimmancin aikinsa.</p>
+<h3>7. Yaushe Ake Cewa An Kammala Gyara?</h3>
+<p>Ba a gama gyara kawai saboda an saka patch ba. Dole a tabbatar da cewa an saka sigar da ta dace, an gyara saitin da ke da rauni, tsarin yana aiki yadda ya kamata, kuma sabon scan bai sake nuna matsalar ba. Idan ba za a iya gyarawa nan take ba, a rubuta dalili, wanda ke da alhaki, kariyar wucin gadi da ranar sake dubawa.</p>
+<div class="notice"><strong>Practical Exercise / Aikin Gwaji</strong><p>On a computer or lab system you are authorized to manage, list its operating system and installed applications, check whether security updates are pending, and write a short report with: asset, finding, severity, evidence, recommended fix and verification method. Do not scan public systems without permission.</p><p class="hausa">A kwamfuta ko lab da aka ba ka izinin kulawa da shi, rubuta sunan operating system da applications, duba ko akwai updates, sannan ka rubuta rahoto mai ɗauke da: na'ura, matsalar da aka gano, tsanani, hujja, shawarar gyara da yadda za ka tabbatar da gyaran. Kada ka yi scan a tsarin jama'a ba tare da izini ba.</p></div>
+<h3>LESSON 16 QUIZ / JARRABAWAR DARASI NA 16</h3>
+<p>Choose one answer for each question. You must answer all five questions before submitting. You need at least 4/5 to pass. / Zaɓi amsa guda ɗaya ga kowace tambaya. Dole ne ka amsa duk tambayoyi biyar kafin aikawa. Kana buƙatar 4/5 ko fiye domin cin jarabawar.</p>
+<form id="quizL2_16" onsubmit="return false">
+<div class="question"><p><strong>1. What is a vulnerability? / Menene Vulnerability?</strong></p>
+<label class="option"><input type="radio" name="l2_16q1" value="a"/> A weakness that could be exploited / Rauni da za a iya amfani da shi wajen kai hari</label>
+<label class="option"><input type="radio" name="l2_16q1" value="b"/> A security update / Sabuntawar tsaro</label>
+<label class="option"><input type="radio" name="l2_16q1" value="c"/> A backup copy / Kwafin ajiyar bayanai</label>
+<label class="option"><input type="radio" name="l2_16q1" value="d"/> A type of firewall / Wani nau'in firewall</label></div>
+<div class="question"><p><strong>2. Which statement best describes risk? / Wace magana ce ta fi bayyana Risk?</strong></p>
+<label class="option"><input type="radio" name="l2_16q2" value="a"/> The name of a software company / Sunan kamfanin software</label>
+<label class="option"><input type="radio" name="l2_16q2" value="b"/> The possibility and impact of harm when a threat exploits a weakness / Yiwuwar samun illa da girman illar idan threat ya yi amfani da rauni</label>
+<label class="option"><input type="radio" name="l2_16q2" value="c"/> A password length / Tsawon password</label>
+<label class="option"><input type="radio" name="l2_16q2" value="d"/> A type of computer memory / Wani nau'in memory na kwamfuta</label></div>
+<div class="question"><p><strong>3. What is CVE mainly used for? / Menene babban amfanin CVE?</strong></p>
+<label class="option"><input type="radio" name="l2_16q3" value="a"/> Encrypting files / Ɓoye fayiloli</label>
+<label class="option"><input type="radio" name="l2_16q3" value="b"/> Measuring internet speed / Auna saurin internet</label>
+<label class="option"><input type="radio" name="l2_16q3" value="c"/> Giving known vulnerabilities standard identifiers / Bai wa sanannun vulnerabilities lambobin shaida</label>
+<label class="option"><input type="radio" name="l2_16q3" value="d"/> Creating user accounts / Ƙirƙirar user accounts</label></div>
+<div class="question"><p><strong>4. What should you do before scanning a system? / Me ya kamata ka yi kafin scan na system?</strong></p>
+<label class="option"><input type="radio" name="l2_16q4" value="a"/> Scan any public server you find / Yi scan ga duk server na jama'a da ka gani</label>
+<label class="option"><input type="radio" name="l2_16q4" value="b"/> Disable its firewall without approval / Kashe firewall ba tare da izini ba</label>
+<label class="option"><input type="radio" name="l2_16q4" value="c"/> Publish the scan report / Sanya rahoton scan a fili</label>
+<label class="option"><input type="radio" name="l2_16q4" value="d"/> Confirm authorization, scope and safe timing / Tabbatar da izini, iyakar aikin da lokacin da ya dace</label></div>
+<div class="question"><p><strong>5. When is remediation properly verified? / Yaushe ake tabbatar da cewa an gyara matsala yadda ya kamata?</strong></p>
+<label class="option"><input type="radio" name="l2_16q5" value="a"/> When someone says it is fixed / Idan wani ya ce an gyara</label>
+<label class="option"><input type="radio" name="l2_16q5" value="b"/> When the computer is restarted only / Idan an sake kunna kwamfuta kawai</label>
+<label class="option"><input type="radio" name="l2_16q5" value="c"/> When the finding is hidden from the report / Idan an ɓoye matsalar daga rahoto</label>
+<label class="option"><input type="radio" name="l2_16q5" value="d"/> After retesting confirms the weakness is resolved and the system still works / Bayan sake gwaji ya tabbatar an gyara raunin kuma system yana aiki</label></div>
+<button type="button" onclick="checkLevel2Lesson16()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_16"></p>
+<p class="notice" id="level2Lesson16Complete" hidden><strong>Level 2 — Lesson 16 Passed!</strong><br/>Vulnerability Management is complete. Lesson 17 — Security Policies and Procedures — is next. / An kammala Vulnerability Management. Darasi na 17 — Security Policies and Procedures — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson17Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 17 / Na gaba: Jerin Level 2 — Darasi na 17</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2422,6 +2499,7 @@ const level2Lesson12Key = "abap_level2_topic12_encryption_decryption_passed_v1";
 const level2Lesson13Key = "abap_level2_topic13_vpn_proxy_passed_v1";
 const level2Lesson14Key = "abap_level2_topic14_wifi_security_passed_v1";
 const level2Lesson15Key = "abap_level2_topic15_system_hardening_passed_v1";
+const level2Lesson16Key = "abap_level2_topic16_vulnerability_management_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2437,6 +2515,7 @@ let level2Lesson12Passed = localStorage.getItem(level2Lesson12Key) === "yes";
 let level2Lesson13Passed = localStorage.getItem(level2Lesson13Key) === "yes";
 let level2Lesson14Passed = localStorage.getItem(level2Lesson14Key) === "yes";
 let level2Lesson15Passed = localStorage.getItem(level2Lesson15Key) === "yes";
+let level2Lesson16Passed = localStorage.getItem(level2Lesson16Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2603,7 +2682,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed, level2Lesson16Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2678,6 +2757,11 @@ function updateLevel2Status(){
     lesson15Button.disabled = !level2Lesson14Passed;
     lesson15Button.textContent = !level2Lesson14Passed ? "Lesson 15 — System Hardening (Locked) / A kulle" : (level2Lesson15Passed ? "Review Lesson 15 — System Hardening / Sake duba Lesson 15" : "Start Lesson 15 — System Hardening / Fara Lesson 15");
   }
+  const lesson16Button = document.getElementById("startLevel2Lesson16Button");
+  if(lesson16Button){
+    lesson16Button.disabled = !level2Lesson15Passed;
+    lesson16Button.textContent = !level2Lesson15Passed ? "Lesson 16 — Vulnerability Management (Locked) / A kulle" : (level2Lesson16Passed ? "Review Lesson 16 — Vulnerability Management / Sake duba Lesson 16" : "Start Lesson 16 — Vulnerability Management / Fara Lesson 16");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2726,6 +2810,10 @@ function updateLevel2Status(){
   if(done15 && level2Lesson15Passed) done15.hidden = false;
   const next15 = document.getElementById("nextLevel2Lesson16Button");
   if(next15 && level2Lesson15Passed) next15.hidden = false;
+  const done16 = document.getElementById("level2Lesson16Complete");
+  if(done16 && level2Lesson16Passed) done16.hidden = false;
+  const next16 = document.getElementById("nextLevel2Lesson17Button");
+  if(next16 && level2Lesson16Passed) next16.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -2951,6 +3039,24 @@ function checkLevel2Lesson15(){
       const done = document.getElementById("level2Lesson15Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson16Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+
+function openLevel2Lesson16(){
+  if(!level2Lesson15Passed){ alert("Pass Level 2 Lesson 15 — System Hardening — first. / Ka fara ka ci Lesson 15 — System Hardening — tukuna."); return; }
+  showLesson("level2lesson16");
+}
+function checkLevel2Lesson16(){
+  gradeQuiz(["l2_16q1","l2_16q2","l2_16q3","l2_16q4","l2_16q5"],
+    {l2_16q1:"a",l2_16q2:"b",l2_16q3:"c",l2_16q4:"d",l2_16q5:"d"},
+    4, "resultL2_16", level2Lesson16Key, () => {
+      level2Lesson16Passed = true;
+      const done = document.getElementById("level2Lesson16Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson17Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
