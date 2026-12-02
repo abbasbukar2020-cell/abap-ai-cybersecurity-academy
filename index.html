@@ -108,7 +108,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson9Button" onclick="openLevel2Lesson9()" disabled>Lesson 9 — Phishing and Social Engineering / Yaudarar mutane ta saƙonni ko hulɗa (Locked)</button>
 <button type="button" id="startLevel2Lesson10Button" onclick="openLevel2Lesson10()" disabled>Lesson 10 — Password Security / Kare kalmomin sirri da amfani da MFA (Locked)</button>
 <button type="button" id="startLevel2Lesson11Button" onclick="openLevel2Lesson11()" disabled>Lesson 11 — Cryptography Fundamentals / Tushen ɓoye bayanai (Locked)</button>
-<button type="button" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
+<button type="button" id="startLevel2Lesson12Button" onclick="openLevel2Lesson12()" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
 <button type="button" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
 <button type="button" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
 <button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
@@ -987,7 +987,78 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_11"></p>
 <p class="notice" id="level2Lesson11Complete" hidden><strong>Level 2 — Lesson 11 Passed!</strong><br/>Cryptography Fundamentals is complete. Lesson 12 — Encryption and Decryption — is next. / An kammala Cryptography Fundamentals. Darasi na 12 — Encryption and Decryption — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson12Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 12 / Na gaba: Jerin Level 2 — Darasi na 12</button>
+<button class="next-button" id="nextLevel2Lesson12Button" type="button" onclick="openLevel2Lesson12()" hidden>Next: Level 2 Roadmap — Lesson 12 / Na gaba: Jerin Level 2 — Darasi na 12</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson12" style="display:none">
+<h2>LEVEL 2 — LESSON 12 / MATSAYI NA 2 — DARASI NA 12</h2>
+<h3>Encryption and Decryption / Ɓoyewa da Buɗe Bayanai</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain encryption and decryption, distinguish data at rest from data in transit, compare symmetric and public-key encryption, understand keys and initialization data at a basic level, and identify safe encryption practices.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana encryption da decryption, bambance bayanan da aka ajiye da waɗanda ke tafiya a network, kwatanta symmetric da public-key encryption, fahimtar keys, da gane hanyoyin amfani da encryption cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Encryption?</h3>
+<p>Encryption transforms readable data (plaintext) into an unreadable form (ciphertext) using a cryptographic algorithm and a key. Its main purpose is to protect confidentiality so that unauthorized people cannot understand the data.</p>
+<h3>2. What Is Decryption?</h3>
+<p>Decryption is the process of turning ciphertext back into readable plaintext using the correct key and approved cryptographic process. Only authorized users or systems with the required key should be able to decrypt protected information.</p>
+<h3>3. Data at Rest and Data in Transit</h3>
+<ul><li><strong>Data at rest:</strong> information stored on a laptop, phone, server, USB drive or cloud storage. Full-disk or file-level encryption can help protect it if a device or storage medium is lost or stolen.</li><li><strong>Data in transit:</strong> information moving between devices or services over a network. Secure protocols such as HTTPS/TLS help protect it while travelling between endpoints.</li></ul>
+<h3>4. Symmetric and Public-Key Encryption</h3>
+<ul><li><strong>Symmetric encryption:</strong> the same secret key is used to encrypt and decrypt. It is efficient for large amounts of data, but the key must be shared and stored securely.</li><li><strong>Public-key (asymmetric) encryption:</strong> uses a related public and private key pair. In a common confidentiality use, data is encrypted with the recipient's public key and decrypted with the recipient's private key. Real-world secure connections often combine public-key methods for authentication or key establishment with symmetric encryption for data transfer.</li></ul>
+<h3>5. Keys, Passwords and Recovery</h3>
+<p>An encryption key is not simply the same thing as an account password. Keys must be generated, stored, backed up and retired securely. If the only decryption key is lost, encrypted data may become permanently inaccessible. Keep recovery keys in an approved secure location and never send them through ordinary public messages.</p>
+<h3>6. Safe Encryption Practices</h3>
+<ul><li>Use trusted, modern tools and protocols; do not invent your own encryption method.</li><li>Use strong unique passwords and MFA to protect accounts that control encryption keys.</li><li>Keep devices and encryption software updated.</li><li>Verify recipients before sharing encrypted files or recovery keys.</li><li>Understand that encryption does not protect data after an authorized user opens it on a compromised device.</li></ul>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Encryption?</h3>
+<p>Encryption hanya ce ta sauya bayanan da ake iya karantawa (plaintext) zuwa sigar da ba za a iya fahimta cikin sauƙi ba (ciphertext), ta amfani da algorithm da key. Babban manufarta ita ce kare sirrin bayanai daga mutanen da ba su da izini.</p>
+<h3>2. Menene Decryption?</h3>
+<p>Decryption shi ne mayar da ciphertext zuwa bayanan da za a iya karantawa (plaintext) ta amfani da key da ya dace da tsarin da aka amince da shi. Mutum ko tsarin da ke da izini da key ne ya kamata ya iya buɗe bayanan.</p>
+<h3>3. Data at Rest da Data in Transit</h3>
+<ul><li><strong>Data at rest:</strong> bayanan da aka ajiye a laptop, waya, server, USB ko cloud storage. Encryption na disk ko file yana taimakawa wajen kare su idan na'ura ta ɓace ko aka sace ta.</li><li><strong>Data in transit:</strong> bayanan da ke tafiya tsakanin na'urori ko services ta network. HTTPS/TLS na taimakawa wajen kare bayanan yayin tafiya tsakanin wurare.</li></ul>
+<h3>4. Symmetric da Public-Key Encryption</h3>
+<ul><li><strong>Symmetric encryption:</strong> ana amfani da secret key guda wajen ɓoyewa da buɗewa. Yana da sauri wajen manyan bayanai, amma dole ne a kiyaye key sosai.</li><li><strong>Public-key encryption:</strong> tana amfani da public key da private key masu alaƙa. A tsarin kare sirri, ana iya ɓoye bayanai da public key na wanda zai karɓa, sannan shi ya buɗe su da private key nasa. Tsarukan sadarwa na zamani sukan haɗa hanyoyin public-key da symmetric encryption.</li></ul>
+<h3>5. Keys, Passwords da Recovery</h3>
+<p>Encryption key ba lallai ya zama password na account ba. Dole ne a samar da keys, a adana su, a yi musu backup, sannan a daina amfani da su cikin tsari mai aminci idan ya dace. Idan key ɗin buɗe bayanai ya ɓace, bayanan na iya zama ba za a iya dawo da su ba. Ajiye recovery keys a wuri mai tsaro da aka amince da shi.</p>
+<h3>6. Hanyoyin Amfani da Encryption Cikin Aminci</h3>
+<ul><li>Yi amfani da ingantattun tools da protocols na zamani; kada ka ƙirƙiri naka hanyar encryption.</li><li>Yi amfani da password mai ƙarfi da MFA wajen kare accounts da ke sarrafa keys.</li><li>Sabunta na'urori da software na tsaro.</li><li>Tabbatar da wanda za ka aika wa encrypted file ko recovery key.</li><li>Ka sani cewa encryption ba ya kare bayanai idan mai izini ya buɗe su a na'urar da aka kutsa cikinta.</li></ul>
+<h3>PART C — PRACTICAL EXERCISE / AIKIN GWaji</h3>
+<p><strong>Exercise:</strong> A company laptop contains confidential customer files. Explain how full-disk encryption protects data at rest, how HTTPS/TLS protects data in transit, and why the recovery key must be stored securely.</p>
+<p class="hausa"><strong>Aiki:</strong> Laptop na kamfani yana ɗauke da bayanan sirrin kwastomomi. Ka bayyana yadda full-disk encryption ke kare bayanan da aka ajiye, yadda HTTPS/TLS ke kare bayanan da ke tafiya a network, da dalilin da ya sa dole a adana recovery key cikin aminci.</p>
+<h3>PART D — QUIZ / JARABAWA</h3>
+<form id="level2Lesson12Quiz">
+<div class="question"><p><strong>1. What is the main purpose of encryption? / Menene babban manufar encryption?</strong></p>
+<label class="option"><input type="radio" name="l2_12q1" value="a"/> To protect data confidentiality / Kare sirrin bayanai</label>
+<label class="option"><input type="radio" name="l2_12q1" value="b"/> To increase screen size / Ƙara girman allo</label>
+<label class="option"><input type="radio" name="l2_12q1" value="c"/> To delete all backups / Goge duk backups</label>
+<label class="option"><input type="radio" name="l2_12q1" value="d"/> To make internet free / Sa internet ya zama kyauta</label></div>
+<div class="question"><p><strong>2. What does decryption do? / Me decryption yake yi?</strong></p>
+<label class="option"><input type="radio" name="l2_12q2" value="a"/> Converts plaintext into a hash only / Yana mayar da plaintext zuwa hash kawai</label>
+<label class="option"><input type="radio" name="l2_12q2" value="b"/> Restores ciphertext to readable data using the correct key / Yana mayar da ciphertext zuwa bayanan da ake karantawa da key da ya dace</label>
+<label class="option"><input type="radio" name="l2_12q2" value="c"/> Deletes the encryption key / Yana goge encryption key</label>
+<label class="option"><input type="radio" name="l2_12q2" value="d"/> Blocks every network connection / Yana toshe duk haɗin network</label></div>
+<div class="question"><p><strong>3. Which is an example of data at rest? / Wanne misali ne na data at rest?</strong></p>
+<label class="option"><input type="radio" name="l2_12q3" value="a"/> A message travelling across Wi-Fi / Saƙon da ke tafiya ta Wi-Fi</label>
+<label class="option"><input type="radio" name="l2_12q3" value="b"/> A live video call / Kiran bidiyo kai tsaye</label>
+<label class="option"><input type="radio" name="l2_12q3" value="c"/> A document saved on an encrypted hard drive / Takardar da aka ajiye a hard drive mai encryption</label>
+<label class="option"><input type="radio" name="l2_12q3" value="d"/> A website request being transmitted / Buƙatar website da ake aikawa</label></div>
+<div class="question"><p><strong>4. In common public-key encryption for confidentiality, which key does the recipient use to decrypt? / A public-key encryption don sirri, wane key mai karɓa ke amfani da shi wajen buɗewa?</strong></p>
+<label class="option"><input type="radio" name="l2_12q4" value="a"/> The sender's public key / Public key na mai aikawa</label>
+<label class="option"><input type="radio" name="l2_12q4" value="b"/> Any available password / Duk password da aka samu</label>
+<label class="option"><input type="radio" name="l2_12q4" value="c"/> The recipient's public key / Public key na mai karɓa</label>
+<label class="option"><input type="radio" name="l2_12q4" value="d"/> The recipient's private key / Private key na mai karɓa</label></div>
+<div class="question"><p><strong>5. Why must an encryption recovery key be protected? / Me ya sa dole a kiyaye recovery key?</strong></p>
+<label class="option"><input type="radio" name="l2_12q5" value="a"/> Anyone should be able to publish it / Kowa ya kamata ya wallafa shi</label>
+<label class="option"><input type="radio" name="l2_12q5" value="b"/> It can help restore access; exposure may let others decrypt data / Yana taimakawa dawo da damar shiga; idan ya tonu wasu na iya buɗe bayanai</label>
+<label class="option"><input type="radio" name="l2_12q5" value="c"/> It makes the device charge faster / Yana sa na'ura ta yi caji da sauri</label>
+<label class="option"><input type="radio" name="l2_12q5" value="d"/> It replaces every software update / Yana maye gurbin duk updates</label></div>
+<button type="button" onclick="checkLevel2Lesson12()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_12"></p>
+<p class="notice" id="level2Lesson12Complete" hidden><strong>Level 2 — Lesson 12 Passed!</strong><br/>Encryption and Decryption is complete. Lesson 13 — VPN and Proxy — is next. / An kammala Encryption and Decryption. Darasi na 13 — VPN and Proxy — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson13Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 13 / Na gaba: Jerin Level 2 — Darasi na 13</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2141,6 +2212,7 @@ const level2Lesson8Key = "abap_level2_topic8_malware_analysis_passed_v1";
 const level2Lesson9Key = "abap_level2_topic9_phishing_social_engineering_passed_v1";
 const level2Lesson10Key = "abap_level2_topic10_password_security_passed_v1";
 const level2Lesson11Key = "abap_level2_topic11_cryptography_fundamentals_passed_v1";
+const level2Lesson12Key = "abap_level2_topic12_encryption_decryption_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2152,6 +2224,7 @@ let level2Lesson8Passed = localStorage.getItem(level2Lesson8Key) === "yes";
 let level2Lesson9Passed = localStorage.getItem(level2Lesson9Key) === "yes";
 let level2Lesson10Passed = localStorage.getItem(level2Lesson10Key) === "yes";
 let level2Lesson11Passed = localStorage.getItem(level2Lesson11Key) === "yes";
+let level2Lesson12Passed = localStorage.getItem(level2Lesson12Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2318,7 +2391,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2373,6 +2446,11 @@ function updateLevel2Status(){
     lesson11Button.disabled = !level2Lesson10Passed;
     lesson11Button.textContent = !level2Lesson10Passed ? "Lesson 11 — Cryptography Fundamentals (Locked) / A kulle" : (level2Lesson11Passed ? "Review Lesson 11 — Cryptography Fundamentals / Sake duba Lesson 11" : "Start Lesson 11 — Cryptography Fundamentals / Fara Lesson 11");
   }
+  const lesson12Button = document.getElementById("startLevel2Lesson12Button");
+  if(lesson12Button){
+    lesson12Button.disabled = !level2Lesson11Passed;
+    lesson12Button.textContent = !level2Lesson11Passed ? "Lesson 12 — Encryption and Decryption (Locked) / A kulle" : (level2Lesson12Passed ? "Review Lesson 12 — Encryption and Decryption / Sake duba Lesson 12" : "Start Lesson 12 — Encryption and Decryption / Fara Lesson 12");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2405,6 +2483,10 @@ function updateLevel2Status(){
   if(next10 && level2Lesson10Passed) next10.hidden = false;
   const done11 = document.getElementById("level2Lesson11Complete");
   if(done11 && level2Lesson11Passed) done11.hidden = false;
+  const done12 = document.getElementById("level2Lesson12Complete");
+  if(done12 && level2Lesson12Passed) done12.hidden = false;
+  const next12 = document.getElementById("nextLevel2Lesson13Button");
+  if(next12 && level2Lesson12Passed) next12.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -2562,6 +2644,23 @@ function checkLevel2Lesson11(){
       const done = document.getElementById("level2Lesson11Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson12Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson12(){
+  if(!level2Lesson11Passed){ alert("Pass Level 2 Lesson 11 — Cryptography Fundamentals — first. / Ka fara ka ci Lesson 11 — Cryptography Fundamentals — tukuna."); return; }
+  showLesson("level2lesson12");
+}
+function checkLevel2Lesson12(){
+  gradeQuiz(["l2_12q1","l2_12q2","l2_12q3","l2_12q4","l2_12q5"],
+    {l2_12q1:"a",l2_12q2:"b",l2_12q3:"c",l2_12q4:"d",l2_12q5:"b"},
+    4, "resultL2_12", level2Lesson12Key, () => {
+      level2Lesson12Passed = true;
+      const done = document.getElementById("level2Lesson12Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson13Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
