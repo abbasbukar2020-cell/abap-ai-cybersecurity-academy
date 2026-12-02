@@ -111,6 +111,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson12Button" onclick="openLevel2Lesson12()" disabled>Lesson 12 — Encryption and Decryption / Ɓoyewa da buɗe bayanai bisa izini (Locked)</button>
 <button type="button" id="startLevel2Lesson13Button" onclick="openLevel2Lesson13()" disabled>Lesson 13 — VPN and Proxy / Hanyoyin haɗi da wakilcin sadarwa (Locked)</button>
 <button type="button" id="startLevel2Lesson14Button" onclick="openLevel2Lesson14()" disabled>Lesson 14 — Wi-Fi Security / Kare wireless networks (Locked)</button>
+<button type="button" id="startLevel2Lesson15Button" onclick="openLevel2Lesson15()" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
 <button type="button" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
@@ -1188,7 +1189,82 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_14"></p>
 <p class="notice" id="level2Lesson14Complete" hidden><strong>Level 2 — Lesson 14 Passed!</strong><br/>Wi-Fi Security is complete. Lesson 15 — System Hardening — is next. / An kammala darasi na 14. Darasi na 15 — System Hardening — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson15Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 15 / Na gaba: Jerin Level 2 — Darasi na 15</button>
+<button class="next-button" id="nextLevel2Lesson15Button" type="button" onclick="openLevel2Lesson15()" hidden>Next: Level 2 Roadmap — Lesson 15 / Na gaba: Jerin Level 2 — Darasi na 15</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson15" style="display:none">
+<h2>LEVEL 2 — LESSON 15 / MATSAYI NA 2 — DARASI NA 15</h2>
+<h3>System Hardening / Ƙarfafa saitunan tsaro</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define system hardening, identify common hardening measures, understand least privilege, explain why updates and secure configurations matter, and perform a basic defensive hardening review.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana ma'anar System Hardening, gano matakan ƙarfafa tsaro, fahimtar Least Privilege, bayyana muhimmancin updates da saituna masu tsaro, da yin binciken kariya na asali.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is System Hardening?</h3>
+<p>System hardening is the process of reducing security weaknesses in a computer, server, phone, application or network device by applying secure settings and removing unnecessary features. The goal is to reduce the attack surface — the number of ways an attacker could try to enter or misuse a system.</p>
+<h3>2. Why Is Hardening Important?</h3>
+<ul><li>Reduces unnecessary services, open ports and applications that could be abused.</li><li>Helps prevent unauthorized access by enforcing strong authentication and access controls.</li><li>Reduces exposure to known vulnerabilities through timely security updates.</li><li>Improves reliability and helps organizations meet security requirements.</li></ul>
+<h3>3. Common System Hardening Measures</h3>
+<ul><li><strong>Patch management:</strong> install supported operating-system, application and firmware security updates promptly after appropriate testing.</li><li><strong>Remove unnecessary software:</strong> uninstall unused applications and disable services that are not required.</li><li><strong>Least privilege:</strong> give each user and application only the permissions needed for its job; avoid using an administrator account for everyday work.</li><li><strong>Strong authentication:</strong> use unique passwords and multi-factor authentication (MFA), especially for administrator and remote-access accounts.</li><li><strong>Firewall configuration:</strong> allow only required network connections and review rules regularly.</li><li><strong>Secure configuration:</strong> change default credentials, use secure settings, and disable insecure protocols where safe and supported.</li><li><strong>Endpoint protection:</strong> enable reputable security tools and keep their definitions and engines updated.</li><li><strong>Logging and monitoring:</strong> record important events and review alerts for unusual activity.</li><li><strong>Backups:</strong> keep protected, tested backups so systems and data can be restored after an incident.</li></ul>
+<h3>4. The Principle of Least Privilege</h3>
+<p>Least privilege means users, services and applications receive only the access they need, for only as long as they need it. For example, a staff member who only prepares documents should not automatically have permission to install software or change security settings.</p>
+<h3>5. Safe Hardening Workflow</h3>
+<ol><li>Obtain authorization and identify the device or system owner.</li><li>Record the current configuration and make a recovery plan.</li><li>Identify business requirements before disabling services or changing settings.</li><li>Apply approved updates and secure configuration changes.</li><li>Test that essential applications and services still work.</li><li>Document changes, monitor the system and review the configuration regularly.</li></ol>
+<h3>6. Practical Example</h3>
+<p>A small office discovers that its computers still use default administrator passwords, several unused applications and outdated software. A safe hardening plan is to change default credentials, enable MFA where supported, update the software, remove unused applications, restrict administrator privileges, enable the firewall and verify that backups can be restored. Changes should be authorized and tested to avoid disrupting business operations.</p>
+<h3>7. Important Warning</h3>
+<p>Hardening is not a one-time action and does not make a system invulnerable. Settings must be reviewed as software, threats and business needs change. Never disable a service or apply a configuration copied from the internet without understanding its purpose and impact.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene System Hardening?</h3>
+<p>System Hardening hanya ce ta rage raunin tsaro a kwamfuta, server, waya, application ko na'urar network ta amfani da saituna masu tsaro da cire abubuwan da ba a buƙata. Manufarta ita ce rage <strong>attack surface</strong>, wato hanyoyin da maharin yanar gizo zai iya amfani da su wajen shiga ko cutar da tsarin.</p>
+<h3>2. Me Ya Sa Yake Da Muhimmanci?</h3>
+<ul><li>Yana rage ayyuka, ports da applications marasa buƙata waɗanda za a iya amfani da su wajen kai hari.</li><li>Yana taimakawa hana shiga ba tare da izini ba ta hanyar ingantaccen authentication da access control.</li><li>Yana rage haɗarin sanannun vulnerabilities ta hanyar yin security updates a kan lokaci.</li><li>Yana inganta amincin aiki kuma yana taimaka wa ƙungiyoyi su cika ƙa'idojin tsaro.</li></ul>
+<h3>3. Muhimman Matakan Ƙarfafa Tsaro</h3>
+<ul><li><strong>Patch management:</strong> sanya sabbin security updates na operating system, applications da firmware daga tushe na hukuma bayan gwajin da ya dace.</li><li><strong>Cire software marar amfani:</strong> cire applications da ba a amfani da su, sannan a kashe services waɗanda ba su da muhimmanci.</li><li><strong>Least privilege:</strong> ba kowane mai amfani ko application izinin da yake buƙata kawai; kada a yi amfani da administrator account wajen ayyukan yau da kullum.</li><li><strong>Strong authentication:</strong> amfani da password na musamman da MFA, musamman ga administrator da remote-access accounts.</li><li><strong>Firewall configuration:</strong> barin network connections da ake buƙata kawai, tare da duba dokokin firewall akai-akai.</li><li><strong>Secure configuration:</strong> canza default passwords, amfani da saituna masu tsaro, da kashe tsofaffin protocols marasa tsaro idan yin hakan ba zai lalata aikin da ake buƙata ba.</li><li><strong>Endpoint protection:</strong> kunna ingantattun kayan kariya kuma a riƙa sabunta su.</li><li><strong>Logging and monitoring:</strong> adana muhimman bayanan abubuwan da ke faruwa da duba gargadin ayyukan da ba a saba gani ba.</li><li><strong>Backups:</strong> yin ajiyar bayanai cikin kariya da gwada yadda za a iya dawo da su.</li></ul>
+<h3>4. Ka'idar Least Privilege</h3>
+<p>Least privilege na nufin bai wa mutum, service ko application izinin da yake buƙata kawai, kuma na lokacin da yake buƙata. Misali, ma'aikacin da aikinsa rubuta takardu ne bai kamata a ba shi ikon girka software ko canza saitunan tsaro kai tsaye ba.</p>
+<h3>5. Tsarin Yin Hardening Cikin Aminci</h3>
+<ol><li>Samu izini daga mai tsarin kuma gano wanda ke da alhakin na'urar.</li><li>Rubuta yadda aka saita tsarin a yanzu, sannan shirya hanyar dawo da shi idan matsala ta faru.</li><li>Fahimci ayyukan da ake buƙata kafin kashe service ko canza saiti.</li><li>Yi updates da canje-canjen tsaro da aka amince da su.</li><li>Gwada cewa muhimman applications da services suna ci gaba da aiki.</li><li>Rubuta canje-canjen da aka yi, sa ido kan tsarin, kuma riƙa sake duba saituna.</li></ol>
+<h3>6. Misali na Aiki</h3>
+<p>Wani ƙaramin ofis ya gano cewa kwamfutocinsa suna amfani da default administrator passwords, suna da wasu applications marasa amfani, kuma software ɗinsu ta tsufa. Matakan gyara sun haɗa da canza passwords na farko, kunna MFA idan akwai, sabunta software, cire applications marasa amfani, takaita ikon administrator, kunna firewall da gwada dawo da backups. Dole ne a sami izini kuma a gwada canje-canjen domin kada a katse ayyukan ofis.</p>
+<h3>7. Muhimmin Gargadi</h3>
+<p>System Hardening ba aikin sau ɗaya kawai ba ne, kuma ba ya sa tsarin ya zama wanda ba za a iya kai wa hari ba. Dole ne a riƙa duba saituna yayin da software, barazanar tsaro da buƙatun aiki suke canzawa. Kada a kashe service ko kwafe saitin da aka gani a internet ba tare da fahimtar aikinsa da tasirinsa ba.</p>
+<h3>Practical Exercise / Aikin Gwaji</h3>
+<p>On a device you own or are authorized to manage, review whether it receives security updates, whether unused applications can be removed, whether screen lock and MFA are enabled where available, and whether a firewall and backups are active. Do not change work or shared systems without permission.</p>
+<p class="hausa">A na'urar da ka mallaka ko aka ba ka izinin kulawa da ita, duba ko tana karɓar security updates, ko za a iya cire applications marasa amfani, ko screen lock da MFA suna kunne idan akwai, da ko firewall da backups suna aiki. Kada ka canza tsarin aiki ko na wani ba tare da izini ba.</p>
+<h3>QUIZ — TEST YOUR KNOWLEDGE / JARRABAWAR FAHIMTA</h3>
+<form id="quizLevel2Lesson15">
+<div class="question"><p><strong>1. What is the main goal of system hardening? / Menene babban manufar System Hardening?</strong></p>
+<label class="option"><input type="radio" name="l2_15q1" value="a"/> Reduce security weaknesses and the attack surface / Rage raunin tsaro da hanyoyin kai hari</label>
+<label class="option"><input type="radio" name="l2_15q1" value="b"/> Make every file public / Buɗe dukkan fayiloli ga kowa</label>
+<label class="option"><input type="radio" name="l2_15q1" value="c"/> Disable all security tools / Kashe duk kayan tsaro</label>
+<label class="option"><input type="radio" name="l2_15q1" value="d"/> Remove all user accounts / Goge duk user accounts</label></div>
+<div class="question"><p><strong>2. What does least privilege mean? / Menene ma'anar Least Privilege?</strong></p>
+<label class="option"><input type="radio" name="l2_15q2" value="a"/> Give everyone administrator access / Bai wa kowa ikon administrator</label>
+<label class="option"><input type="radio" name="l2_15q2" value="b"/> Give only the access needed to perform a task / Ba da izinin da ake buƙata don aikin kawai</label>
+<label class="option"><input type="radio" name="l2_15q2" value="c"/> Share one account with all staff / Raba account guda ga duk ma'aikata</label>
+<label class="option"><input type="radio" name="l2_15q2" value="d"/> Disable passwords / Kashe passwords</label></div>
+<div class="question"><p><strong>3. Why should systems receive security updates? / Me ya sa ya kamata a riƙa sabunta tsarin da security updates?</strong></p>
+<label class="option"><input type="radio" name="l2_15q3" value="a"/> To make passwords public / Domin passwords su zama na jama'a</label>
+<label class="option"><input type="radio" name="l2_15q3" value="b"/> To remove the need for backups / Domin a daina buƙatar backups</label>
+<label class="option"><input type="radio" name="l2_15q3" value="c"/> To fix known security issues and improve protection / Domin gyara sanannun matsalolin tsaro da inganta kariya</label>
+<label class="option"><input type="radio" name="l2_15q3" value="d"/> To disable the firewall / Domin kashe firewall</label></div>
+<div class="question"><p><strong>4. What should you do before disabling a system service? / Me ya kamata ka yi kafin kashe wani service na system?</strong></p>
+<label class="option"><input type="radio" name="l2_15q4" value="a"/> Disable it immediately without checking / Kashe shi nan take ba tare da dubawa ba</label>
+<label class="option"><input type="radio" name="l2_15q4" value="b"/> Copy a random command from the internet / Kwafe umarni daga internet ba tare da tantancewa ba</label>
+<label class="option"><input type="radio" name="l2_15q4" value="c"/> Delete system files / Goge system files</label>
+<label class="option"><input type="radio" name="l2_15q4" value="d"/> Confirm it is unnecessary, authorized to change, and safe to disable / Tabbatar ba a buƙatarsa, kana da izinin canza shi, kuma kashe shi ba zai kawo matsala ba</label></div>
+<div class="question"><p><strong>5. Does system hardening guarantee that a device can never be attacked? / Shin System Hardening yana tabbatar da cewa ba za a taɓa iya kai wa na'ura hari ba?</strong></p>
+<label class="option"><input type="radio" name="l2_15q5" value="a"/> Yes, it makes attacks impossible / Eh, yana sa kai hari ya zama ba zai yiwu ba</label>
+<label class="option"><input type="radio" name="l2_15q5" value="b"/> Yes, updates are no longer needed / Eh, ba a sake buƙatar updates</label>
+<label class="option"><input type="radio" name="l2_15q5" value="c"/> No, security must be maintained and reviewed continuously / A'a, dole ne a ci gaba da kula da tsaro da sake duba shi</label>
+<label class="option"><input type="radio" name="l2_15q5" value="d"/> No, so security controls are useless / A'a, saboda haka kayan tsaro ba su da amfani</label></div>
+<button type="button" onclick="checkLevel2Lesson15()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_15"></p>
+<p class="notice" id="level2Lesson15Complete" hidden><strong>Level 2 — Lesson 15 Passed!</strong><br/>System Hardening is complete. Lesson 16 — Vulnerability Management — is next. / An kammala System Hardening. Darasi na 16 — Vulnerability Management — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel2Lesson16Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 16 / Na gaba: Jerin Level 2 — Darasi na 16</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2345,6 +2421,7 @@ const level2Lesson11Key = "abap_level2_topic11_cryptography_fundamentals_passed_
 const level2Lesson12Key = "abap_level2_topic12_encryption_decryption_passed_v1";
 const level2Lesson13Key = "abap_level2_topic13_vpn_proxy_passed_v1";
 const level2Lesson14Key = "abap_level2_topic14_wifi_security_passed_v1";
+const level2Lesson15Key = "abap_level2_topic15_system_hardening_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2359,6 +2436,7 @@ let level2Lesson11Passed = localStorage.getItem(level2Lesson11Key) === "yes";
 let level2Lesson12Passed = localStorage.getItem(level2Lesson12Key) === "yes";
 let level2Lesson13Passed = localStorage.getItem(level2Lesson13Key) === "yes";
 let level2Lesson14Passed = localStorage.getItem(level2Lesson14Key) === "yes";
+let level2Lesson15Passed = localStorage.getItem(level2Lesson15Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2525,7 +2603,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2595,6 +2673,11 @@ function updateLevel2Status(){
     lesson14Button.disabled = !level2Lesson13Passed;
     lesson14Button.textContent = !level2Lesson13Passed ? "Lesson 14 — Wi-Fi Security (Locked) / A kulle" : (level2Lesson14Passed ? "Review Lesson 14 — Wi-Fi Security / Sake duba Lesson 14" : "Start Lesson 14 — Wi-Fi Security / Fara Lesson 14");
   }
+  const lesson15Button = document.getElementById("startLevel2Lesson15Button");
+  if(lesson15Button){
+    lesson15Button.disabled = !level2Lesson14Passed;
+    lesson15Button.textContent = !level2Lesson14Passed ? "Lesson 15 — System Hardening (Locked) / A kulle" : (level2Lesson15Passed ? "Review Lesson 15 — System Hardening / Sake duba Lesson 15" : "Start Lesson 15 — System Hardening / Fara Lesson 15");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2639,6 +2722,10 @@ function updateLevel2Status(){
   if(done14 && level2Lesson14Passed) done14.hidden = false;
   const next14 = document.getElementById("nextLevel2Lesson15Button");
   if(next14 && level2Lesson14Passed) next14.hidden = false;
+  const done15 = document.getElementById("level2Lesson15Complete");
+  if(done15 && level2Lesson15Passed) done15.hidden = false;
+  const next15 = document.getElementById("nextLevel2Lesson16Button");
+  if(next15 && level2Lesson15Passed) next15.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -2847,6 +2934,23 @@ function checkLevel2Lesson14(){
       const done = document.getElementById("level2Lesson14Complete");
       if(done) done.hidden = false;
       const next = document.getElementById("nextLevel2Lesson15Button");
+      if(next) next.hidden = false;
+      updateLevel2Status();
+    });
+}
+
+function openLevel2Lesson15(){
+  if(!level2Lesson14Passed){ alert("Pass Level 2 Lesson 14 — Wi-Fi Security — first. / Ka fara ka ci Lesson 14 — Wi-Fi Security — tukuna."); return; }
+  showLesson("level2lesson15");
+}
+function checkLevel2Lesson15(){
+  gradeQuiz(["l2_15q1","l2_15q2","l2_15q3","l2_15q4","l2_15q5"],
+    {l2_15q1:"a",l2_15q2:"b",l2_15q3:"c",l2_15q4:"d",l2_15q5:"c"},
+    4, "resultL2_15", level2Lesson15Key, () => {
+      level2Lesson15Passed = true;
+      const done = document.getElementById("level2Lesson15Complete");
+      if(done) done.hidden = false;
+      const next = document.getElementById("nextLevel2Lesson16Button");
       if(next) next.hidden = false;
       updateLevel2Status();
     });
