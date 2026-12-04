@@ -114,7 +114,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel2Lesson15Button" onclick="openLevel2Lesson15()" disabled>Lesson 15 — System Hardening / Ƙarfafa saitunan tsaro (Locked)</button>
 <button type="button" id="startLevel2Lesson16Button" onclick="openLevel2Lesson16()" disabled>Lesson 16 — Vulnerability Management / Gano, tantancewa da gyara raunin tsaro (Locked)</button>
 <button type="button" id="startLevel2Lesson17Button" onclick="openLevel2Lesson17()" disabled>Lesson 17 — Security Policies and Procedures / Dokoki da matakan tsaro (Locked)</button>
-<button type="button" disabled>Lesson 18 — Backup and Disaster Recovery / Ajiyar bayanai da dawo da aiki bayan matsala (Locked)</button>
+<button type="button" id="startLevel2Lesson18Button" onclick="openLevel2Lesson18()" disabled>Lesson 18 — Backup and Disaster Recovery / Ajiyar bayanai da dawo da aiki bayan matsala (Locked)</button>
 </div>
 <p class="small">Level 2 follows the official 18-topic roadmap. Each lesson unlocks only after the previous lesson is passed. / Level 2 yana bin ainihin roadmap mai darussa 18. Kowane darasi zai buɗe ne bayan an ci wanda ke gabansa.</p>
 </section>
@@ -1459,7 +1459,89 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL2_17"></p>
 <p class="notice" id="level2Lesson17Complete" hidden><strong>Level 2 — Lesson 17 Passed!</strong><br/>Security Policies and Procedures is complete. Lesson 18 — Backup and Disaster Recovery — is next. / An kammala Security Policies and Procedures. Darasi na 18 — Backup and Disaster Recovery — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel2Lesson18Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 2 Roadmap — Lesson 18 / Na gaba: Jerin Level 2 — Darasi na 18</button>
+<button class="next-button" id="nextLevel2Lesson18Button" type="button" onclick="openLevel2Lesson18()" hidden>Next: Level 2 Roadmap — Lesson 18 / Na gaba: Jerin Level 2 — Darasi na 18</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level2lesson18" style="display:none">
+<h2>LEVEL 2 — LESSON 18 / MATAKI NA 2 — DARASI NA 18</h2>
+<h3>Backup and Disaster Recovery / Ajiyar Bayanai da Dawo da Aiki Bayan Matsala</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain why backups matter, compare full, incremental and differential backups, apply the 3-2-1 backup rule, understand recovery objectives, plan a basic disaster recovery process, and test a safe restoration.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana muhimmancin backup, bambanta full, incremental da differential backup, amfani da dokar 3-2-1, fahimtar manufofin dawo da bayanai, tsara matakan disaster recovery, da gwada maido da bayanai cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is a Backup?</h3>
+<p>A backup is a separate copy of important data that can be used if the original is deleted, corrupted, encrypted by ransomware, lost or made unavailable. A backup is useful only when it is protected and can actually be restored.</p>
+<p><strong>Example:</strong> A school keeps its student records on its main computer and maintains protected backup copies on a separate device and in a secure cloud service.</p>
+<h3>2. Why Are Backups Important?</h3>
+<ul><li>Recover files after accidental deletion or hardware failure.</li><li>Reduce downtime after cyberattacks, ransomware or system corruption.</li><li>Restore business or public services after fire, flood, theft or power incidents.</li><li>Support legal, operational and record-keeping requirements.</li></ul>
+<h3>3. Main Types of Backup</h3>
+<ul><li><strong>Full Backup:</strong> Copies all selected data. It is straightforward to restore, but usually needs more storage and time.</li><li><strong>Incremental Backup:</strong> Copies changes made since the most recent backup of any type. It is usually faster and smaller, but restoration may require the full backup and a chain of increments.</li><li><strong>Differential Backup:</strong> Copies changes made since the last full backup. It grows over time until the next full backup, but restoration generally needs the full backup and the latest differential backup.</li></ul>
+<h3>4. The 3-2-1 Backup Rule</h3>
+<p>Keep at least <strong>3 copies</strong> of important data, on <strong>2 different types of storage</strong>, with <strong>1 copy off-site</strong>. An additional offline or immutable copy can help resist ransomware. The rule is a practical guideline, not a guarantee; access controls, encryption and restore testing are also essential.</p>
+<h3>5. Backup Protection</h3>
+<ul><li>Encrypt backup data, especially when it is stored or transferred off-site.</li><li>Restrict who can access, delete or change backup copies.</li><li>Keep at least one copy offline or immutable where practical.</li><li>Use separate administrator credentials and multi-factor authentication.</li><li>Monitor backup jobs and investigate failures; a successful message should not be assumed without verification.</li></ul>
+<h3>6. Disaster Recovery and Business Continuity</h3>
+<p><strong>Disaster Recovery (DR)</strong> is the plan and process for restoring IT systems, applications and data after a disruptive event. <strong>Business Continuity</strong> focuses on keeping essential operations running during and after the disruption. They work together but are not the same thing.</p>
+<h3>7. RTO and RPO</h3>
+<ul><li><strong>Recovery Time Objective (RTO):</strong> The target maximum time an important service can remain unavailable.</li><li><strong>Recovery Point Objective (RPO):</strong> The maximum acceptable amount of data loss measured in time. For example, an RPO of four hours means the organization aims to lose no more than about four hours of data.</li></ul>
+<p>These targets should be agreed based on business needs, risk and cost. Do not promise recovery times that have not been tested.</p>
+<h3>8. Basic Disaster Recovery Process</h3>
+<ol><li>Identify the incident and protect people, systems and evidence.</li><li>Activate the approved incident response and disaster recovery plans.</li><li>Confirm which systems and data are affected and prioritize essential services.</li><li>Use clean, trusted systems and verified backup copies.</li><li>Restore data and services in the planned order.</li><li>Test integrity, security and functionality before returning systems to normal use.</li><li>Record actions, inform relevant stakeholders and review lessons learned.</li></ol>
+<h3>9. Restoration Testing</h3>
+<p>A backup job completing is not proof that recovery will work. Perform scheduled test restores in an isolated or approved environment. Check that files open correctly, databases are consistent, applications work, and the restored system is free from known compromise before reconnecting it to production.</p>
+<div class="notice"><strong>Important Safety Rule</strong><p>Never test restoration by overwriting live business data. Use a test location or approved recovery environment, and obtain authorization before making changes.</p></div>
+<h3>PART B — HAUSA EXPLANATION</h3>
+<h3>1. Menene Backup?</h3>
+<p class="hausa">Backup shi ne yin wani ƙarin kwafin muhimman bayanai a wani wuri dabam. Idan asalin bayanan sun ɓace, sun lalace, ko malware ya kulle su, za a iya amfani da wannan kwafin wajen dawo da su. Backup ba ya da amfani sosai idan ba a iya buɗewa ko maido da shi ba.</p>
+<h3>2. Nau'ikan Backup</h3>
+<ul><li><strong>Full Backup:</strong> Yin kwafin duk bayanan da aka zaɓa.</li><li><strong>Incremental Backup:</strong> Yin kwafin sauye-sauyen da aka samu tun bayan backup na ƙarshe.</li><li><strong>Differential Backup:</strong> Yin kwafin duk sauye-sauyen da aka samu tun bayan full backup na ƙarshe.</li></ul>
+<h3>3. Dokar 3-2-1</h3>
+<p class="hausa">A riƙe aƙalla kwafi uku na bayanai, a kan nau'ikan na'urorin ajiya guda biyu, sannan a sami kwafi guda ɗaya a wani wuri daban. Wannan yana rage yiwuwar rasa duk bayanai idan matsala ta faru a wuri ɗaya.</p>
+<h3>4. Kare Backup</h3>
+<p class="hausa">A ɓoye bayanan backup da encryption, a takaita waɗanda za su iya shiga ko gogewa, a yi amfani da MFA, sannan a ware wani kwafi offline ko immutable idan zai yiwu. A riƙa duba ko aikin backup yana kammalawa daidai.</p>
+<h3>5. Disaster Recovery</h3>
+<p class="hausa">Disaster Recovery shi ne shirin dawo da kwamfutoci, applications da bayanai bayan babbar matsala kamar hari, gobara, ambaliya ko lalacewar na'ura. A fara da gano abin da ya faru, a tantance muhimman ayyuka, a yi amfani da backup mai inganci, sannan a gwada komai kafin a mayar da system aiki.</p>
+<h3>6. RTO da RPO</h3>
+<p class="hausa"><strong>RTO</strong> yana nufin tsawon lokacin da za a iya jurewa kafin a dawo da sabis. <strong>RPO</strong> kuma yana nuna yawan bayanan da ƙungiya za ta iya amincewa su ɓace bisa lokaci. Misali, RPO na awa huɗu yana nufin a tsara tsarin domin kada asarar bayanai ta wuce kusan awa huɗu.</p>
+<h3>PART C — PRACTICAL EXERCISE / AIKI A AIKACE</h3>
+<p><strong>Scenario:</strong> A small school stores student records on one office computer. Design a simple backup plan for it.</p>
+<p class="hausa"><strong>Yanayi:</strong> Wata makaranta tana ajiye bayanan ɗalibai a kwamfuta guda ɗaya a ofis. Ka tsara mata tsarin backup mai sauƙi.</p>
+<ol><li>List the important folders and databases that must be protected. / Rubuta folders da databases masu muhimmanci da za a kare.</li><li>Choose a schedule, such as daily incremental backups and a weekly full backup. / Zaɓi jadawali, misali incremental kullum da full backup kowane mako.</li><li>Keep copies on two storage types and one secure off-site location. / Ajiye kwafi a nau'ikan storage biyu da wuri guda mai tsaro a wajen makarantar.</li><li>Restrict access and encrypt the backup. / Takaita shiga kuma a yi encryption.</li><li>Restore sample files to a test folder and verify that they open. / Maido da wasu fayiloli zuwa test folder sannan a tabbatar suna buɗewa.</li></ol>
+<p class="notice"><strong>Practical reminder:</strong> Use only files and devices you own or are authorized to manage. Never overwrite the school's live records during a test. / Yi amfani da fayiloli da na'urorin da ka mallaka ko aka ba ka izinin sarrafawa. Kada ka goge ko maye gurbin ainihin bayanan makaranta yayin gwaji.</p>
+<h3>PART D — ASSESSMENT / JARRABAWA</h3>
+<p>Choose one answer for each question. You must answer all five. A score of 4/5 or 5/5 is a pass. / Zaɓi amsa guda ɗaya ga kowace tambaya. Dole ne ka amsa duka biyar. 4/5 ko 5/5 ne zai sa ka ci.</p>
+<form id="quizLevel2Lesson18">
+<div class="question"><p><strong>1. What is the main purpose of a backup? / Menene babban manufar backup?</strong></p>
+<label class="option"><input type="radio" name="l2_18q1" value="a"/> To recover data if the original is lost or damaged / Domin dawo da bayanai idan na asali sun ɓace ko sun lalace</label>
+<label class="option"><input type="radio" name="l2_18q1" value="b"/> To make the computer screen brighter / Domin ƙara hasken allon kwamfuta</label>
+<label class="option"><input type="radio" name="l2_18q1" value="c"/> To replace antivirus software / Domin maye gurbin antivirus</label>
+<label class="option"><input type="radio" name="l2_18q1" value="d"/> To increase internet speed / Domin ƙara saurin internet</label></div>
+<div class="question"><p><strong>2. What does the 3-2-1 backup rule recommend? / Me dokar backup ta 3-2-1 take ba da shawara?</strong></p>
+<label class="option"><input type="radio" name="l2_18q2" value="a"/> Three passwords on one device / Passwords uku a na'ura guda</label>
+<label class="option"><input type="radio" name="l2_18q2" value="b"/> Three copies, two storage types, one off-site copy / Kwafi uku, nau'ikan storage biyu, da kwafi guda a wani wuri daban</label>
+<label class="option"><input type="radio" name="l2_18q2" value="c"/> One copy stored in three folders / Kwafi guda a folders uku</label>
+<label class="option"><input type="radio" name="l2_18q2" value="d"/> Three computers connected to one network / Kwamfutoci uku a network guda</label></div>
+<div class="question"><p><strong>3. What is the difference between RTO and RPO? / Menene bambanci tsakanin RTO da RPO?</strong></p>
+<label class="option"><input type="radio" name="l2_18q3" value="a"/> They both measure internet speed / Dukansu suna auna saurin internet</label>
+<label class="option"><input type="radio" name="l2_18q3" value="b"/> RTO measures storage size; RPO measures password length / RTO yana auna storage, RPO kuma tsawon password</label>
+<label class="option"><input type="radio" name="l2_18q3" value="c"/> RTO is recovery time; RPO is acceptable data-loss measured in time / RTO lokacin dawo da aiki ne; RPO kuma iyakar bayanan da za a iya rasa bisa lokaci</label>
+<label class="option"><input type="radio" name="l2_18q3" value="d"/> They are types of malware / Nau'ikan malware ne</label></div>
+<div class="question"><p><strong>4. Why must backup restoration be tested? / Me ya sa dole a gwada dawo da backup?</strong></p>
+<label class="option"><input type="radio" name="l2_18q4" value="a"/> To delete old records / Domin goge tsoffin bayanai</label>
+<label class="option"><input type="radio" name="l2_18q4" value="b"/> Because a completed backup message always guarantees recovery / Domin saƙon backup ya tabbatar da dawowa a kowane hali</label>
+<label class="option"><input type="radio" name="l2_18q4" value="c"/> To make backups publicly accessible / Domin kowa ya iya ganin backup</label>
+<label class="option"><input type="radio" name="l2_18q4" value="d"/> To confirm the data can actually be restored and works correctly / Domin tabbatar da cewa za a iya dawo da bayanan kuma suna aiki daidai</label></div>
+<div class="question"><p><strong>5. Which action best protects backups from ransomware? / Wane mataki ya fi taimakawa wajen kare backup daga ransomware?</strong></p>
+<label class="option"><input type="radio" name="l2_18q5" value="a"/> Keep every backup permanently connected with the same admin account / A bar duk backup a haɗe kullum da admin account guda</label>
+<label class="option"><input type="radio" name="l2_18q5" value="b"/> Maintain a protected offline or immutable copy with restricted access / A sami kwafi offline ko immutable mai kariya da takaita damar shiga</label>
+<label class="option"><input type="radio" name="l2_18q5" value="c"/> Share backup passwords with all staff / A raba password na backup ga duk ma'aikata</label>
+<label class="option"><input type="radio" name="l2_18q5" value="d"/> Disable all restore testing / A daina gwada dawo da backup</label></div>
+<button type="button" onclick="checkLevel2Lesson18()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL2_18"></p>
+<p class="notice" id="level2Lesson18Complete" hidden><strong>LEVEL 2 COMPLETED — 18 OF 18 LESSONS PASSED!</strong><br/>You have completed the Level 2 Intermediate curriculum. / KA KAMMALA LEVEL 2 — AN CI DARUSSA 18 CIKIN 18!</p>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2619,6 +2701,7 @@ const level2Lesson14Key = "abap_level2_topic14_wifi_security_passed_v1";
 const level2Lesson15Key = "abap_level2_topic15_system_hardening_passed_v1";
 const level2Lesson16Key = "abap_level2_topic16_vulnerability_management_passed_v1";
 const level2Lesson17Key = "abap_level2_topic17_security_policies_procedures_passed_v1";
+const level2Lesson18Key = "abap_level2_topic18_backup_disaster_recovery_passed_v1";
 let level2Lesson1Passed = localStorage.getItem(level2Lesson1Key) === "yes";
 let level2Lesson2Passed = localStorage.getItem(level2Lesson2Key) === "yes";
 let level2Lesson3Passed = localStorage.getItem(level2Lesson3Key) === "yes";
@@ -2636,6 +2719,7 @@ let level2Lesson14Passed = localStorage.getItem(level2Lesson14Key) === "yes";
 let level2Lesson15Passed = localStorage.getItem(level2Lesson15Key) === "yes";
 let level2Lesson16Passed = localStorage.getItem(level2Lesson16Key) === "yes";
 let level2Lesson17Passed = localStorage.getItem(level2Lesson17Key) === "yes";
+let level2Lesson18Passed = localStorage.getItem(level2Lesson18Key) === "yes";
 // Preserve previously earned passes when older versions used legacy keys.
 if(localStorage.getItem(lessonKeys[2]) !== "yes" && localStorage.getItem("abap_lesson3_passed") === "yes"){
   localStorage.setItem(lessonKeys[2], "yes");
@@ -2802,7 +2886,7 @@ function updateLevel2Status(){
   const lesson6Button = document.getElementById("startLevel2Lesson6Button");
   const nextLesson2Button = document.getElementById("nextLevel2Lesson2Button");
   const status = document.getElementById("level2ProgressText");
-  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed, level2Lesson16Passed, level2Lesson17Passed].filter(Boolean).length;
+  const completed = [level2Lesson1Passed, level2Lesson2Passed, level2Lesson3Passed, level2Lesson4Passed, level2Lesson5Passed, level2Lesson6Passed, level2Lesson7Passed, level2Lesson8Passed, level2Lesson9Passed, level2Lesson10Passed, level2Lesson11Passed, level2Lesson12Passed, level2Lesson13Passed, level2Lesson14Passed, level2Lesson15Passed, level2Lesson16Passed, level2Lesson17Passed, level2Lesson18Passed].filter(Boolean).length;
   if(status) status.textContent = "Level 2 progress: " + completed + " of 18 lessons passed / Ci gaban Level 2: an ci darussa " + completed + " cikin 18.";
   if(button){
     button.disabled = !passed15;
@@ -2887,6 +2971,11 @@ function updateLevel2Status(){
     lesson17Button.disabled = !level2Lesson16Passed;
     lesson17Button.textContent = !level2Lesson16Passed ? "Lesson 17 — Security Policies and Procedures (Locked) / A kulle" : (level2Lesson17Passed ? "Review Lesson 17 — Security Policies and Procedures / Sake duba Lesson 17" : "Start Lesson 17 — Security Policies and Procedures / Fara Lesson 17");
   }
+  const lesson18Button = document.getElementById("startLevel2Lesson18Button");
+  if(lesson18Button){
+    lesson18Button.disabled = !level2Lesson17Passed;
+    lesson18Button.textContent = !level2Lesson17Passed ? "Lesson 18 — Backup and Disaster Recovery (Locked) / A kulle" : (level2Lesson18Passed ? "Review Lesson 18 — Backup and Disaster Recovery / Sake duba Lesson 18" : "Start Lesson 18 — Backup and Disaster Recovery / Fara Lesson 18");
+  }
   const done = document.getElementById("level2Lesson1Complete");
   if(done && level2Lesson1Passed) done.hidden = false;
   const done2 = document.getElementById("level2Lesson2Complete");
@@ -2939,6 +3028,12 @@ function updateLevel2Status(){
   if(done16 && level2Lesson16Passed) done16.hidden = false;
   const next16 = document.getElementById("nextLevel2Lesson17Button");
   if(next16 && level2Lesson16Passed) next16.hidden = false;
+  const done17 = document.getElementById("level2Lesson17Complete");
+  if(done17 && level2Lesson17Passed) done17.hidden = false;
+  const next17 = document.getElementById("nextLevel2Lesson18Button");
+  if(next17 && level2Lesson17Passed) next17.hidden = false;
+  const done18 = document.getElementById("level2Lesson18Complete");
+  if(done18 && level2Lesson18Passed) done18.hidden = false;
   const next11 = document.getElementById("nextLevel2Lesson12Button");
   if(next11 && level2Lesson11Passed) next11.hidden = false;
   const next5 = document.getElementById("nextLevel2Lesson6Button");
@@ -3190,6 +3285,20 @@ function checkLevel2Lesson16(){
 function openLevel2Lesson17(){
   if(!level2Lesson16Passed){ alert("Pass Level 2 Lesson 16 — Vulnerability Management — first. / Ka fara ka ci Lesson 16 — Vulnerability Management — tukuna."); return; }
   showLesson("level2lesson17");
+}
+function openLevel2Lesson18(){
+  if(!level2Lesson17Passed){ alert("Pass Level 2 Lesson 17 — Security Policies and Procedures — first. / Ka fara ka ci Lesson 17 — Security Policies and Procedures — tukuna."); return; }
+  showLesson("level2lesson18");
+}
+function checkLevel2Lesson18(){
+  gradeQuiz(["l2_18q1","l2_18q2","l2_18q3","l2_18q4","l2_18q5"],
+    {l2_18q1:"a",l2_18q2:"b",l2_18q3:"c",l2_18q4:"d",l2_18q5:"b"},
+    4, "resultL2_18", level2Lesson18Key, () => {
+      level2Lesson18Passed = true;
+      const done = document.getElementById("level2Lesson18Complete");
+      if(done) done.hidden = false;
+      updateLevel2Status();
+    });
 }
 function checkLevel2Lesson17(){
   gradeQuiz(["l2_17q1","l2_17q2","l2_17q3","l2_17q4","l2_17q5"],
