@@ -118,6 +118,35 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </div>
 <p class="small">Level 2 follows the official 18-topic roadmap. Each lesson unlocks only after the previous lesson is passed. / Level 2 yana bin ainihin roadmap mai darussa 18. Kowane darasi zai buɗe ne bayan an ci wanda ke gabansa.</p>
 </section>
+<section class="panel" id="level3Dashboard">
+<h2>LEVEL 3 — ADVANCED / MATAKIN ƘWARARRU</h2>
+<p>Level 3 focuses on authorized security testing and threat investigation in training labs. / Level 3 zai mayar da hankali kan gwajin tsaro bisa izini da binciken barazana a wuraren horo.</p>
+<p class="small" id="level3ProgressText">Level 3 progress: 0 of 21 lessons passed / Ci gaban Level 3: an ci darussa 0 cikin 21.</p>
+<div class="level1-list" id="level3LessonLibrary">
+<button type="button" id="startLevel3Lesson1Button" onclick="openLevel3Lesson1()" disabled>Lesson 1 — Ethical Hacking / Gwajin tsaro bisa izini (Locked)</button>
+<button type="button" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
+<button type="button" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
+<button type="button" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
+<button type="button" disabled>Lesson 5 — Vulnerability Assessment (Locked)</button>
+<button type="button" disabled>Lesson 6 — Web Application Security (Locked)</button>
+<button type="button" disabled>Lesson 7 — SQL Injection (Locked)</button>
+<button type="button" disabled>Lesson 8 — Cross-Site Scripting (XSS) (Locked)</button>
+<button type="button" disabled>Lesson 9 — Authentication Attacks (Locked)</button>
+<button type="button" disabled>Lesson 10 — Network Penetration Testing (Locked)</button>
+<button type="button" disabled>Lesson 11 — Wireless Penetration Testing (Locked)</button>
+<button type="button" disabled>Lesson 12 — Password Auditing in Authorized Labs (Locked)</button>
+<button type="button" disabled>Lesson 13 — Metasploit Framework (Locked)</button>
+<button type="button" disabled>Lesson 14 — Burp Suite (Locked)</button>
+<button type="button" disabled>Lesson 15 — Nmap (Locked)</button>
+<button type="button" disabled>Lesson 16 — Wireshark (Locked)</button>
+<button type="button" disabled>Lesson 17 — Kali Linux (Locked)</button>
+<button type="button" disabled>Lesson 18 — Digital Forensics (Locked)</button>
+<button type="button" disabled>Lesson 19 — Incident Response (Locked)</button>
+<button type="button" disabled>Lesson 20 — Malware Analysis (Locked)</button>
+<button type="button" disabled>Lesson 21 — Reverse Engineering Fundamentals (Locked)</button>
+</div>
+<p class="small">The official Level 3 order is preserved. Each lesson will unlock after the previous lesson is passed. / An kiyaye jerin darussan Level 3 kamar yadda suke a roadmap. Kowane darasi zai buɗe bayan an ci wanda ya gabace shi.</p>
+</section>
 <section class="panel"><h2>Six-Level Professional Roadmap</h2><p>The order and topic counts below follow the supplied Cybersecurity &amp; Ethical Hacking Complete Professional Training Roadmap.</p><ol><li><strong>Level 1 — Beginner (15 topics)</strong> — Computer, internet, networking and cybersecurity foundations.</li><li><strong>Level 2 — Intermediate (18 topics)</strong> — Protecting devices, operating systems and networks.</li><li><strong>Level 3 — Advanced (21 topics)</strong> — Authorized security testing and threat investigation in labs.</li><li><strong>Level 4 — Specialist (19 topics)</strong> — Choosing and developing a specialist cybersecurity discipline.</li><li><strong>Level 5 — Expert / Master (20 topics)</strong> — Advanced security projects, architecture and research.</li><li><strong>Level 6 — Executive / Strategic Leadership (18 topics)</strong> — Leadership, governance, risk, policy and strategic security.</li></ol><p class="notice" id="roadmapAlignmentNotice">Curriculum alignment: Lessons 1–10 now follow the first ten topics in the official Level 1 roadmap. Older legacy material is not counted toward Level 1 completion and will not be presented as a substitute for the official topic order.</p></section>
 
 
@@ -2680,6 +2709,84 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
+
+<section class="panel lesson" id="level3lesson1" style="display:none">
+<h2>LEVEL 3 — LESSON 1 / MATAKI NA 3 — DARASI NA 1</h2>
+<h3>Ethical Hacking / Gwajin Tsaro Bisa Izini</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define ethical hacking, explain its purpose, distinguish authorized testing from illegal access, describe the basic engagement stages, understand scope and rules of engagement, and communicate findings responsibly.</p>
+<p class="hausa">A ƙarshen wannan darasi, za ka iya bayyana Ethical Hacking, manufarsa, bambancin gwajin da aka ba da izini da shiga ba bisa doka ba, matakan aikin gwaji, iyakar abin da aka yarda a gwada, da yadda ake bayar da rahoton matsalolin tsaro cikin gaskiya.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Ethical Hacking?</h3>
+<p>Ethical hacking is the authorized assessment of computers, networks, applications or other digital systems to identify security weaknesses before criminals can exploit them. The work is performed by a person who has clear permission from the system owner and follows agreed limits.</p>
+<p><strong>Example:</strong> A company gives a security professional written permission to assess a training website, using a defined test account and a specific testing window. The professional documents weaknesses and recommends fixes instead of misusing access.</p>
+<h3>2. Why Is Ethical Hacking Important?</h3>
+<ul><li>Find security weaknesses before they are abused.</li><li>Help organizations prioritize repairs based on risk.</li><li>Check whether security controls work as intended.</li><li>Improve awareness, policies and secure system design.</li><li>Provide evidence that helps owners make informed security decisions.</li></ul>
+<h3>3. Ethical Hacking vs. Illegal Hacking</h3>
+<p>The technical tools may sometimes look similar, but authorization and conduct make the difference. Ethical hacking has explicit permission, a defined scope, agreed timing, safeguards and reporting. Illegal hacking involves access or actions without permission, or actions that exceed the permission granted.</p>
+<div class="notice"><strong>Non-negotiable rule / Muhimmin ƙa'ida</strong><p>Never test a public website, school network, hospital system, personal account or another person's device unless the owner has explicitly authorized that exact activity. Curiosity is not permission. A lesson or tool does not grant permission.</p></div>
+<h3>4. The Basic Ethical Hacking Process</h3>
+<ol><li><strong>Authorization and scope:</strong> confirm the owner, written permission, systems included, excluded systems, dates and allowed methods.</li><li><strong>Planning:</strong> agree on contacts, safety limits, test accounts, data handling and stop conditions.</li><li><strong>Information gathering:</strong> collect only information allowed by the scope.</li><li><strong>Assessment:</strong> perform approved checks carefully and avoid unnecessary disruption.</li><li><strong>Validation:</strong> confirm a suspected weakness with the least intrusive safe evidence.</li><li><strong>Reporting:</strong> explain the issue, its impact, evidence, severity and recommended remediation.</li><li><strong>Retesting:</strong> after the owner fixes the issue, verify the correction if this is included in the agreement.</li></ol>
+<h3>5. Scope and Rules of Engagement</h3>
+<p>Scope defines exactly what may be tested. It can identify approved IP addresses, domains, applications, accounts, test dates and techniques. Rules of engagement describe how testing must be conducted, who must be contacted, what data must not be accessed, and when testing must stop. If a target is not clearly included, treat it as out of scope until the owner clarifies it.</p>
+<h3>6. Professional Conduct and Evidence</h3>
+<ul><li>Protect confidential information and collect the minimum evidence needed.</li><li>Do not copy, publish, alter or delete real user data.</li><li>Do not install persistence, disrupt services or access unrelated systems.</li><li>Keep accurate notes with dates, affected assets and safe reproduction details.</li><li>Report findings privately to the authorized contact.</li><li>Stop and notify the owner if testing causes unexpected impact or reaches an excluded system.</li></ul>
+<h3>7. Practical Exercise — Permission and Scope Review</h3>
+<p><strong>Scenario:</strong> A training organization gives you written permission to review a deliberately vulnerable practice website hosted inside its isolated training lab. The permission names one lab URL, one test account, a two-hour window and prohibits denial-of-service testing or access to real user records.</p>
+<ol><li>Write down the exact target and testing window.</li><li>List two actions that are allowed only if they are explicitly included in the permission.</li><li>List three actions that are prohibited by the scenario.</li><li>Write who you would contact if the lab becomes unstable.</li><li>Prepare a short report template: finding, evidence, impact, severity and recommended fix.</li></ol>
+<p class="hausa"><strong>Fassarar aikin:</strong> Ka rubuta adireshin lab ɗin da aka amince da shi da lokacin gwajin. Ka bambanta abin da aka yarda da shi da abin da aka hana. Ka bayyana wanda za ka sanar idan lab ya samu matsala. Ka tsara rahoto mai nuna matsalar, hujja, tasiri, muhimmanci da hanyar gyarawa. Kada ka gwada wani tsarin waje da wannan lab.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Ethical Hacking?</h3>
+<p>Ethical Hacking shi ne gwajin kwamfuta, network, application ko wani tsarin dijital domin gano raunin tsaro kafin masu laifi su yi amfani da shi. Ana yin wannan aiki ne da izinin mai tsarin, kuma ana bin iyakokin da aka amince da su.</p>
+<p><strong>Misali:</strong> Kamfani ya ba ƙwararren tsaro izini a rubuce ya duba wani website na horo. An nuna masa URL ɗin da zai gwada, account ɗin gwaji da lokacin aikin. Zai rubuta raunin da ya gano tare da shawarar gyara, ba zai yi amfani da damar wajen cutar da tsarin ba.</p>
+<h3>2. Muhimmancin Ethical Hacking</h3>
+<ul><li>Gano raunin tsaro kafin a yi amfani da shi wajen kai hari.</li><li>Taimaka wa ƙungiya ta san waɗanne matsaloli ya kamata ta fara gyarawa.</li><li>Tabbatar da ko matakan kariya suna aiki yadda aka tsara.</li><li>Inganta wayar da kai, dokokin tsaro da tsarin gina software.</li><li>Bayar da hujjoji da za su taimaka wajen yanke shawara.</li></ul>
+<h3>3. Bambanci Tsakanin Ethical Hacking da Shiga Ba Bisa Izini ba</h3>
+<p>Wani lokaci kayan aikin da ake amfani da su na iya zama iri ɗaya, amma abin da ya bambanta su shi ne izini da yadda aka gudanar da aikin. Ethical Hacking yana da izini bayyananne, iyakar aiki, lokacin gwaji, matakan kariya da rahoto. Shiga ba bisa izini ba kuwa shi ne shiga ko yin wani abu ba tare da izini ba, ko wuce iyakar izinin da aka bayar.</p>
+<h3>4. Matakan Aikin Ethical Hacking</h3>
+<ol><li><strong>Izini da iyaka:</strong> tabbatar da mai tsarin, izini a rubuce, abubuwan da za a gwada da waɗanda aka hana.</li><li><strong>Shiri:</strong> amincewa da lokacin aiki, hanyoyin tuntuɓa, test accounts da matakan dakatarwa.</li><li><strong>Tara bayanai:</strong> tattara bayanan da izinin ya ƙunsa kawai.</li><li><strong>Tantancewa:</strong> yin gwajin da aka amince da shi cikin taka-tsantsan.</li><li><strong>Tabbatarwa:</strong> tabbatar da raunin da aka zarga ta hanya mafi aminci kuma ba tare da kutsawa fiye da buƙata ba.</li><li><strong>Rahoto:</strong> bayyana matsala, tasiri, hujja, matakin haɗari da shawarar gyara.</li><li><strong>Sake gwaji:</strong> idan an gyara matsalar, a sake dubawa idan yarjejeniyar ta ƙunshi hakan.</li></ol>
+<h3>5. Scope da Rules of Engagement</h3>
+<p>Scope yana bayyana ainihin abin da aka ba ka izinin gwadawa. Zai iya ƙunsar IP addresses, domains, applications, accounts, ranakun gwaji da hanyoyin da aka yarda. Rules of Engagement kuwa suna bayyana yadda za a gudanar da gwajin, wanda za a tuntuɓa, bayanan da bai kamata a buɗe ba, da lokacin da ya kamata a dakatar. Idan ba a bayyana wani target a cikin izini ba, kada ka gwada shi sai an tabbatar.</p>
+<h3>6. Ɗabi'ar Aiki da Kiyaye Hujja</h3>
+<ul><li>Kare bayanan sirri, kuma tattara hujjar da ake buƙata kawai.</li><li>Kada ka kwafi, wallafa, canza ko goge bayanan masu amfani na gaske.</li><li>Kada ka ɓoye hanyar dawowa cikin tsarin, katse service ko shiga tsarin da ba ya cikin izini.</li><li>Rubuta bayanan aiki daidai, tare da lokaci da abin da aka gani.</li><li>Miƙa rahoto ga mutumin da aka amince da shi cikin sirri.</li><li>Idan gwajin ya kawo matsala ko ya kai ga wani tsarin da ba a yarda ba, dakata ka sanar da mai shi.</li></ul>
+<h3>7. Aikin Gwaji — Binciken Izini da Iyaka</h3>
+<p>A cikin misalin lab ɗin horo da aka bayyana a sama, ka rubuta target ɗin da aka amince da shi, lokacin gwajin, abubuwan da aka yarda da su da waɗanda aka hana. Ka kuma rubuta wanda za ka tuntuɓa idan lab ya samu matsala. Wannan aikin rubutu ne kawai; kada ka je ka gwada wani website ko network na gaske.</p>
+<h3>Assessment — Quiz / Jarabawa</h3>
+<p>Answer all five questions. You need at least 4/5 to pass. / Amsa duk tambayoyi biyar. Kana buƙatar aƙalla 4/5 domin cin darasin.</p>
+<form id="quizL3_1">
+<div class="question"><p><strong>1. What makes hacking ethical? / Me ya sa ake kiran hacking da cewa ethical?</strong></p>
+<label class="option"><input type="radio" name="l3_1q1" value="a"/> Explicit authorization and agreed scope / Izini bayyananne da iyakar aiki da aka amince da ita</label>
+<label class="option"><input type="radio" name="l3_1q1" value="b"/> Using any tool available / Amfani da duk kayan aikin da aka samu</label>
+<label class="option"><input type="radio" name="l3_1q1" value="c"/> Testing strangers' accounts / Gwada asusun mutanen da ba ka sani ba</label>
+<label class="option"><input type="radio" name="l3_1q1" value="d"/> Hiding activity from the owner / Ɓoye aiki daga mai tsarin</label></div>
+<div class="question"><p><strong>2. What should you do if a system is not listed in the approved scope? / Me ya kamata ka yi idan ba a saka wani system a cikin scope ba?</strong></p>
+<label class="option"><input type="radio" name="l3_1q2" value="a"/> Test it anyway / Ka gwada shi duk da haka</label>
+<label class="option"><input type="radio" name="l3_1q2" value="b"/> Treat it as out of scope until permission is clarified / Ka ɗauke shi a matsayin wanda ba a yarda a gwada ba har sai an fayyace izini</label>
+<label class="option"><input type="radio" name="l3_1q2" value="c"/> Copy its data / Ka kwafi bayanansa</label>
+<label class="option"><input type="radio" name="l3_1q2" value="d"/> Share its address publicly / Ka wallafa adireshinsa</label></div>
+<div class="question"><p><strong>3. What is the purpose of a findings report? / Menene manufar rahoton matsalolin da aka gano?</strong></p>
+<label class="option"><input type="radio" name="l3_1q3" value="a"/> To embarrass the organization / To kunyata ƙungiyar</label>
+<label class="option"><input type="radio" name="l3_1q3" value="b"/> To publish private data / Wallafa bayanan sirri</label>
+<label class="option"><input type="radio" name="l3_1q3" value="c"/> To explain evidence, impact and recommended fixes / Bayyana hujja, tasiri da shawarar gyara</label>
+<label class="option"><input type="radio" name="l3_1q3" value="d"/> To prove that permission is unnecessary / Tabbatar cewa ba a buƙatar izini</label></div>
+<div class="question"><p><strong>4. What should you do if testing unexpectedly disrupts the lab? / Me ya kamata ka yi idan gwaji ya kawo cikas ga lab ba zato?</strong></p>
+<label class="option"><input type="radio" name="l3_1q4" value="a"/> Continue testing harder / Ci gaba da gwaji da ƙarfi</label>
+<label class="option"><input type="radio" name="l3_1q4" value="b"/> Delete the logs / Goge logs</label>
+<label class="option"><input type="radio" name="l3_1q4" value="c"/> Hide the incident / Ɓoye lamarin</label>
+<label class="option"><input type="radio" name="l3_1q4" value="d"/> Stop and notify the authorized contact / Dakata ka sanar da mutumin da aka amince da shi</label></div>
+<div class="question"><p><strong>5. Which statement about permission is correct? / Wace magana ce daidai game da izini?</strong></p>
+<label class="option"><input type="radio" name="l3_1q5" value="a"/> Curiosity is enough permission / Sha'awa ita ce izini</label>
+<label class="option"><input type="radio" name="l3_1q5" value="b"/> A tool or lesson automatically grants permission / Kayan aiki ko darasi yana ba da izini kai tsaye</label>
+<label class="option"><input type="radio" name="l3_1q5" value="c"/> Permission must come from the system owner and cover the activity / Izini dole ya fito daga mai tsarin kuma ya ƙunshi aikin da za a yi</label>
+<label class="option"><input type="radio" name="l3_1q5" value="d"/> Public access means every test is allowed / Samun website a fili yana nufin an yarda da kowane gwaji</label></div>
+<button type="button" onclick="checkLevel3Lesson1()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL3_1"></p>
+<p class="notice" id="level3Lesson1Complete" hidden><strong>Level 3 — Lesson 1 Passed!</strong><br/>Ethical Hacking is complete. Lesson 2 — Penetration Testing — is next. / An kammala Ethical Hacking. Darasi na 2 — Penetration Testing — shi ne na gaba.</p>
+<button class="next-button" id="nextLevel3Lesson2Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 Roadmap — Lesson 2 / Na gaba: Jerin Level 3 — Darasi na 2</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
 </main>
 <footer>ABAP AI CYBERSECURITY ACADEMY<br/>Prepared by Abbas Bukar</footer>
 <script>
@@ -2877,6 +2984,35 @@ function startLesson(){
   if(!passed15) return openLesson15();
   return openLevel2Lesson1();
 }
+const level3Lesson1Key = "abap_level3_topic01_ethical_hacking_passed_v1";
+let level3Lesson1Passed = localStorage.getItem(level3Lesson1Key) === "yes";
+function updateLevel3Status(){
+  const status = document.getElementById("level3ProgressText");
+  const button = document.getElementById("startLevel3Lesson1Button");
+  if(status) status.textContent = "Level 3 progress: " + (level3Lesson1Passed ? "1" : "0") + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + (level3Lesson1Passed ? "1" : "0") + " cikin 21.";
+  const unlocked = level2Lesson18Passed;
+  if(button){
+    button.disabled = !unlocked;
+    button.textContent = !unlocked ? "Locked — Complete Level 2 first / A kulle — Ka kammala Level 2 tukuna" : (level3Lesson1Passed ? "Review Lesson 1 — Ethical Hacking / Sake duba Darasi na 1" : "Start Lesson 1 — Ethical Hacking / Fara Darasi na 1");
+  }
+  const done = document.getElementById("level3Lesson1Complete");
+  const next = document.getElementById("nextLevel3Lesson2Button");
+  if(done) done.hidden = !level3Lesson1Passed;
+  if(next) next.hidden = !level3Lesson1Passed;
+}
+function openLevel3Lesson1(){
+  if(!level2Lesson18Passed){ alert("Complete Level 2 — all 18 lessons — first. / Ka fara kammala duk darussa 18 na Level 2 tukuna."); return; }
+  showLesson("level3lesson1");
+}
+function checkLevel3Lesson1(){
+  gradeQuiz(["l3_1q1","l3_1q2","l3_1q3","l3_1q4","l3_1q5"],
+    {l3_1q1:"a",l3_1q2:"b",l3_1q3:"c",l3_1q4:"d",l3_1q5:"c"},
+    4, "resultL3_1", level3Lesson1Key, () => {
+      level3Lesson1Passed = true;
+      updateLevel3Status();
+    });
+}
+
 function updateLevel2Status(){
   const button = document.getElementById("startLevel2Button");
   const lesson2Button = document.getElementById("startLevel2Lesson2Button");
@@ -3295,6 +3431,7 @@ function checkLevel2Lesson18(){
     {l2_18q1:"a",l2_18q2:"b",l2_18q3:"c",l2_18q4:"d",l2_18q5:"b"},
     4, "resultL2_18", level2Lesson18Key, () => {
       level2Lesson18Passed = true;
+      updateLevel3Status();
       const done = document.getElementById("level2Lesson18Complete");
       if(done) done.hidden = false;
       updateLevel2Status();
@@ -3701,6 +3838,7 @@ if(level2Lesson6Passed){
 }
 
 updateLevel2Status();
+updateLevel3Status();
 </script>
 </body>
 </html>
