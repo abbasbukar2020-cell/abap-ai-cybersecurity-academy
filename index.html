@@ -124,6 +124,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <p class="small" id="level3ProgressText">Level 3 progress: 0 of 21 lessons passed / Ci gaban Level 3: an ci darussa 0 cikin 21.</p>
 <div class="level1-list" id="level3LessonLibrary">
 <button type="button" id="startLevel3Lesson1Button" onclick="openLevel3Lesson1()" disabled>Lesson 1 — Ethical Hacking / Gwajin tsaro bisa izini (Locked)</button>
+<button type="button" id="startLevel3Lesson2Button" onclick="openLevel3Lesson2()" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
 <button type="button" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
 <button type="button" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
 <button type="button" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
@@ -2783,7 +2784,69 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 </form>
 <p aria-live="polite" class="result" id="resultL3_1"></p>
 <p class="notice" id="level3Lesson1Complete" hidden><strong>Level 3 — Lesson 1 Passed!</strong><br/>Ethical Hacking is complete. Lesson 2 — Penetration Testing — is next. / An kammala Ethical Hacking. Darasi na 2 — Penetration Testing — shi ne na gaba.</p>
-<button class="next-button" id="nextLevel3Lesson2Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 Roadmap — Lesson 2 / Na gaba: Jerin Level 3 — Darasi na 2</button>
+<button class="next-button" id="nextLevel3Lesson2Button" type="button" onclick="openLevel3Lesson2()" hidden>Next: Lesson 2 — Penetration Testing / Na gaba: Darasi na 2 — Penetration Testing</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
+
+<section class="panel lesson" id="level3lesson2" style="display:none">
+<h2>LEVEL 3 — LESSON 2 / MATAKI NA 3 — DARASI NA 2</h2>
+<h3>Penetration Testing / Gwajin Shigarwa Domin Tantance Tsaro</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain penetration testing, distinguish it from vulnerability assessment, identify the main phases of a controlled test, understand the importance of scope and authorization, and describe how findings are validated and reported safely.</p>
+<p class="hausa">A ƙarshen darasin za ka iya bayyana Penetration Testing, bambanta shi da Vulnerability Assessment, sanin manyan matakan gwaji, fahimtar muhimmancin izini da iyakar aiki, da yadda ake tabbatar da matsala tare da bayar da rahoto cikin aminci.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Penetration Testing?</h3>
+<p>Penetration testing (often called a pen test) is a planned, authorized security exercise in which a tester uses agreed methods to assess whether weaknesses in a system could be exploited. Its purpose is to understand realistic security risk and help the owner improve defenses. It is not permission to attack any system you can reach.</p>
+<p><strong>Example:</strong> An organization authorizes a tester to assess one staging web application, using a test account, during an agreed time window. The tester follows written rules, avoids real customer data and reports verified weaknesses to the organization.</p>
+<h3>2. Penetration Testing vs. Vulnerability Assessment</h3>
+<ul><li><strong>Vulnerability assessment:</strong> identifies and prioritizes possible weaknesses, often across many assets. It commonly produces a list of findings for review and remediation.</li><li><strong>Penetration testing:</strong> safely validates selected weaknesses through controlled testing to understand whether and how they could affect the authorized target.</li></ul>
+<p>They are related activities, not interchangeable labels. A vulnerability scan alone is not a complete penetration test, and a penetration test is not a guarantee that every weakness has been found.</p>
+<h3>3. Main Phases of a Penetration Test</h3>
+<ol><li><strong>Pre-engagement:</strong> obtain written authorization, identify stakeholders, agree objectives, scope, dates, contacts and emergency stop conditions.</li><li><strong>Planning and reconnaissance:</strong> understand the approved environment and gather only information permitted by the rules of engagement.</li><li><strong>Assessment and controlled validation:</strong> examine the approved target and validate selected findings using the least disruptive safe method.</li><li><strong>Analysis:</strong> assess likelihood, impact, affected assets and business consequences.</li><li><strong>Reporting:</strong> provide clear evidence, risk ratings, limitations and practical remediation advice.</li><li><strong>Remediation and retesting:</strong> the owner fixes issues; the tester verifies agreed fixes if retesting is part of the engagement.</li></ol>
+<h3>4. Scope, Authorization and Rules of Engagement</h3>
+<p>The scope must clearly state which domains, IP addresses, applications, accounts, environments and test methods are included. It should also list exclusions, timing, rate limits, data-handling rules, points of contact and stop conditions. Written permission must cover the exact activity. If anything is unclear or outside scope, stop and ask the authorized contact.</p>
+<div class="notice"><strong>Safety rule / Ƙa'idar tsaro</strong><p>Never perform penetration testing against a public website, school, hospital, company, Wi-Fi network or personal device without explicit authorization from its owner. Do not use real people's accounts or data for practice. Use an isolated training lab or a system you own.</p></div>
+<h3>5. Types of Testing Knowledge</h3>
+<ul><li><strong>Black-box:</strong> the tester begins with little or no internal information, as defined by the engagement.</li><li><strong>Gray-box:</strong> the tester receives limited information, such as a test account or basic architecture details.</li><li><strong>White-box:</strong> the tester receives extensive internal information, such as design documents or source-code access, when authorized.</li></ul>
+<p>These labels describe how much information is provided to the tester; they do not change the need for permission or agreed limits.</p>
+<h3>6. Evidence, Risk and Reporting</h3>
+<p>A professional report should identify the affected asset, describe the weakness in plain language, state the safe evidence collected, explain likely impact, assign a reasoned severity, note testing limitations and recommend a fix. Avoid collecting unnecessary data. Protect evidence because it may contain confidential information.</p>
+<h3>7. Practical Exercise — Design a Safe Test Plan</h3>
+<p><strong>Scenario:</strong> Your training lab owner gives written permission to assess one intentionally vulnerable practice application. The document names the lab URL, a dedicated test account, a one-hour testing window and prohibits denial-of-service testing, access to real user data and testing of any other host.</p>
+<ol><li>Identify the single approved target and the testing window.</li><li>Write three items that are explicitly out of scope.</li><li>Explain the difference between identifying a possible weakness and safely validating it.</li><li>List the information a final report should contain.</li><li>State what you must do if you discover that the application is affecting another system.</li></ol>
+<p class="hausa"><strong>Fassarar aikin:</strong> Ka tsara shirin gwaji bisa izinin lab ɗin horo. Ka rubuta target ɗaya da aka amince da shi, lokacin gwaji, abubuwan da aka hana, bambancin gano rauni da tabbatar da shi, da bayanan da rahoto zai ƙunsa. Idan ka lura gwajin yana shafar wani tsarin da ba a amince da shi ba, ka dakata ka sanar da mai kula da lab.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Penetration Testing?</h3>
+<p>Penetration Testing, wanda ake kira pen test, gwaji ne da aka tsara kuma aka ba da izini domin tantance ko za a iya amfani da raunin tsaro da ke cikin wani tsarin. Manufarsa ita ce a fahimci haɗarin da tsarin ke fuskanta sannan a taimaka wa mai shi ya inganta kariya. Ba yana nufin za ka iya kai hari ga duk tsarin da ka samu a internet ba.</p>
+<p><strong>Misali:</strong> Wata ƙungiya ta ba ka izini a rubuce ka gwada staging web application guda ɗaya. An ba ka test account da lokacin aiki. Za ka bi ƙa'idodin da aka amince da su, ka guji bayanan customers na gaske, sannan ka kai rahoton matsalolin da ka tabbatar ga ƙungiyar.</p>
+<h3>2. Bambanci Tsakanin Penetration Testing da Vulnerability Assessment</h3>
+<ul><li><strong>Vulnerability Assessment:</strong> gano yiwuwar raunin tsaro da tantance muhimmancinsa. Yana iya samar da jerin matsalolin da ya kamata a duba a gyara.</li><li><strong>Penetration Testing:</strong> yin gwaji bisa izini domin tabbatar da wasu raunin da aka zaɓa cikin aminci, domin fahimtar tasirinsu a kan tsarin da aka amince a gwada.</li></ul>
+<p>Waɗannan ayyuka suna da alaƙa amma ba abu ɗaya ba ne. Yin vulnerability scan shi kaɗai ba cikakken penetration test ba ne. Haka kuma penetration test ba ya tabbatar da cewa an gano duk wata matsalar tsaro.</p>
+<h3>3. Manyan Matakan Penetration Testing</h3>
+<ol><li><strong>Shirin farko:</strong> samun izini a rubuce, gano masu ruwa da tsaki, da amincewa da manufa, scope, lokaci da hanyar tuntuɓa.</li><li><strong>Tsarawa da reconnaissance:</strong> fahimtar tsarin da aka amince da shi da tattara bayanan da izini ya ƙunsa kawai.</li><li><strong>Tantancewa da tabbatarwa:</strong> duba target ɗin da aka amince da shi, sannan a tabbatar da matsala ta hanya mafi aminci kuma marar kawo cikas.</li><li><strong>Binciken tasiri:</strong> tantance yiwuwar faruwar matsala, tasirinta da sassan tsarin da ta shafa.</li><li><strong>Rahoto:</strong> gabatar da hujja, matakin haɗari, iyakokin gwajin da shawarar gyara.</li><li><strong>Gyara da sake gwadawa:</strong> mai tsarin ya gyara matsalar; a sake gwadawa idan yarjejeniyar aikin ta ƙunsa.</li></ol>
+<h3>4. Scope, Izini da Rules of Engagement</h3>
+<p>Scope yana bayyana domains, IP addresses, applications, accounts da environments da aka yarda a gwada. Ya kamata ya kuma bayyana abubuwan da aka hana, lokacin aiki, dokokin kula da bayanai, masu tuntuɓa da lokacin dakatar da gwaji. Izini a rubuce dole ya ƙunshi ainihin aikin da za a yi. Idan wani abu bai bayyana ba ko yana wajen scope, ka dakata ka nemi bayani daga wanda aka ba da izinin tuntuɓa.</p>
+<h3>5. Nau'ikan Gwaji Bisa Yawan Bayanan da Aka Ba</h3>
+<ul><li><strong>Black-box:</strong> mai gwaji ya fara da ƙarancin bayanai ko babu bayanan cikin gida, bisa tsarin aikin da aka amince da shi.</li><li><strong>Gray-box:</strong> an ba mai gwaji wasu bayanai kaɗan, kamar test account ko bayanin tsarin network.</li><li><strong>White-box:</strong> an ba mai gwaji cikakkun bayanai, kamar design documents ko izinin duba source code.</li></ul>
+<p>Waɗannan sunaye suna nuna yawan bayanan da aka ba mai gwaji ne. Ba sa cire wajibcin samun izini ko bin iyakar aikin.</p>
+<h3>6. Hujja, Haɗari da Rahoto</h3>
+<p>Rahoton ƙwararre ya kamata ya nuna asset ɗin da matsalar ta shafa, bayanin raunin cikin sauƙin fahimta, hujjar da aka tattara cikin aminci, tasirin matsalar, severity da dalilinta, iyakokin gwajin da shawarar gyara. Kada a tattara bayanan da ba a buƙata. A kiyaye hujjoji domin suna iya ƙunsar bayanan sirri.</p>
+<h3>7. Aikin Gwaji — Tsara Shirin Gwaji Mai Aminci</h3>
+<p>A cikin misalin lab ɗin horo, ka rubuta target guda ɗaya da aka amince da shi, lokacin gwaji, abubuwa uku da aka hana, bambancin gano rauni da tabbatar da shi, da bayanan da rahoto zai ƙunsa. Idan gwajin ya fara shafar wani tsarin daban, ka dakata ka sanar da mai kula da lab. Wannan aikin shiri ne kawai; kada ka gwada wani website ko network na gaske.</p>
+<h3>Assessment — Quiz / Jarrabawa (5 Questions)</h3>
+<p>Answer all five questions. You need at least <strong>4/5</strong> to pass. / Amsa duk tambayoyi biyar. Kana buƙatar aƙalla <strong>4/5</strong> domin cin darasin.</p>
+<form id="quizL3_2">
+<div class="question"><p><strong>1. What is the main purpose of penetration testing? / Menene babban manufar Penetration Testing?</strong></p><label class="option"><input type="radio" name="l3_2q1" value="a"/> To assess security weaknesses with authorization / Tantance raunin tsaro bisa izini</label><label class="option"><input type="radio" name="l3_2q1" value="b"/> To damage systems / Lalata systems</label><label class="option"><input type="radio" name="l3_2q1" value="c"/> To steal user data / Satar bayanan users</label><label class="option"><input type="radio" name="l3_2q1" value="d"/> To bypass permission / Kauce wa izini</label></div>
+<div class="question"><p><strong>2. What does a vulnerability assessment mainly do? / Menene babban aikin Vulnerability Assessment?</strong></p><label class="option"><input type="radio" name="l3_2q2" value="a"/> Guarantees that no weakness exists / Tabbatar da babu rauni ko kaɗan</label><label class="option"><input type="radio" name="l3_2q2" value="b"/> Identifies and prioritizes possible weaknesses / Gano yiwuwar rauni da tantance muhimmancinsa</label><label class="option"><input type="radio" name="l3_2q2" value="c"/> Deletes all system files / Goge duk fayilolin system</label><label class="option"><input type="radio" name="l3_2q2" value="d"/> Replaces written authorization / Maye gurbin izini a rubuce</label></div>
+<div class="question"><p><strong>3. What should you do when a target is outside the approved scope? / Me ya kamata ka yi idan target yana wajen scope?</strong></p><label class="option"><input type="radio" name="l3_2q3" value="a"/> Test it secretly / Gwada shi a ɓoye</label><label class="option"><input type="radio" name="l3_2q3" value="b"/> Continue if it looks vulnerable / Ci gaba idan yana da rauni</label><label class="option"><input type="radio" name="l3_2q3" value="c"/> Stop and seek clarification / Dakata ka nemi bayani da izini</label><label class="option"><input type="radio" name="l3_2q3" value="d"/> Copy its data / Kwafi bayanansa</label></div>
+<div class="question"><p><strong>4. What is black-box testing describing? / Menene Black-box testing ke bayyanawa?</strong></p><label class="option"><input type="radio" name="l3_2q4" value="a"/> Testing with extensive internal information / Gwaji da cikakkun bayanan cikin gida</label><label class="option"><input type="radio" name="l3_2q4" value="b"/> Testing with little or no internal information / Gwaji da ƙarancin bayanan cikin gida ko babu</label><label class="option"><input type="radio" name="l3_2q4" value="c"/> Testing without permission / Gwaji ba tare da izini ba</label><label class="option"><input type="radio" name="l3_2q4" value="d"/> Testing only hardware cables / Gwajin wayoyin hardware kawai</label></div>
+<div class="question"><p><strong>5. Which item belongs in a professional test report? / Wanne abu ya kamata ya kasance a rahoton gwaji na ƙwararre?</strong></p><label class="option"><input type="radio" name="l3_2q5" value="a"/> Unnecessary private customer data / Bayanai na sirri da ba a buƙata</label><label class="option"><input type="radio" name="l3_2q5" value="b"/> Personal insults / Zagin mutane</label><label class="option"><input type="radio" name="l3_2q5" value="c"/> Evidence, impact and recommended remediation / Hujja, tasiri da shawarar gyara</label><label class="option"><input type="radio" name="l3_2q5" value="d"/> Passwords copied from real users / Passwords da aka kwafa daga users na gaske</label></div>
+<button type="button" onclick="checkLevel3Lesson2()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL3_2"></p>
+<p class="notice" id="level3Lesson2Complete" hidden><strong>Level 3 — Lesson 2 Passed!</strong><br/>Penetration Testing is complete. Lesson 3 — Information Gathering (Reconnaissance) — is next. / An kammala darasi na 2. Darasi na 3 shi ne na gaba.</p>
+<button class="next-button" id="nextLevel3Lesson3Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 Roadmap — Lesson 3 / Na gaba: Jerin Level 3 — Darasi na 3</button>
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
@@ -2985,30 +3048,54 @@ function startLesson(){
   return openLevel2Lesson1();
 }
 const level3Lesson1Key = "abap_level3_topic01_ethical_hacking_passed_v1";
+const level3Lesson2Key = "abap_level3_topic02_penetration_testing_passed_v1";
 let level3Lesson1Passed = localStorage.getItem(level3Lesson1Key) === "yes";
+let level3Lesson2Passed = localStorage.getItem(level3Lesson2Key) === "yes";
 function updateLevel3Status(){
   const status = document.getElementById("level3ProgressText");
-  const button = document.getElementById("startLevel3Lesson1Button");
-  if(status) status.textContent = "Level 3 progress: " + (level3Lesson1Passed ? "1" : "0") + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + (level3Lesson1Passed ? "1" : "0") + " cikin 21.";
+  const button1 = document.getElementById("startLevel3Lesson1Button");
+  const button2 = document.getElementById("startLevel3Lesson2Button");
+  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0);
+  if(status) status.textContent = "Level 3 progress: " + completed + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + completed + " cikin 21.";
   const unlocked = level2Lesson18Passed;
-  if(button){
-    button.disabled = !unlocked;
-    button.textContent = !unlocked ? "Locked — Complete Level 2 first / A kulle — Ka kammala Level 2 tukuna" : (level3Lesson1Passed ? "Review Lesson 1 — Ethical Hacking / Sake duba Darasi na 1" : "Start Lesson 1 — Ethical Hacking / Fara Darasi na 1");
+  if(button1){
+    button1.disabled = !unlocked;
+    button1.textContent = !unlocked ? "Locked — Complete Level 2 first / A kulle — Ka kammala Level 2 tukuna" : (level3Lesson1Passed ? "Review Lesson 1 — Ethical Hacking / Sake duba Darasi na 1" : "Start Lesson 1 — Ethical Hacking / Fara Darasi na 1");
   }
-  const done = document.getElementById("level3Lesson1Complete");
-  const next = document.getElementById("nextLevel3Lesson2Button");
-  if(done) done.hidden = !level3Lesson1Passed;
-  if(next) next.hidden = !level3Lesson1Passed;
+  if(button2){
+    button2.disabled = !level3Lesson1Passed;
+    button2.textContent = !level3Lesson1Passed ? "Lesson 2 — Penetration Testing (Locked) / A kulle" : (level3Lesson2Passed ? "Review Lesson 2 — Penetration Testing / Sake duba Darasi na 2" : "Start Lesson 2 — Penetration Testing / Fara Darasi na 2");
+  }
+  const done1 = document.getElementById("level3Lesson1Complete");
+  const next1 = document.getElementById("nextLevel3Lesson2Button");
+  const done2 = document.getElementById("level3Lesson2Complete");
+  const next2 = document.getElementById("nextLevel3Lesson3Button");
+  if(done1) done1.hidden = !level3Lesson1Passed;
+  if(next1) next1.hidden = !level3Lesson1Passed;
+  if(done2) done2.hidden = !level3Lesson2Passed;
+  if(next2) next2.hidden = !level3Lesson2Passed;
 }
 function openLevel3Lesson1(){
   if(!level2Lesson18Passed){ alert("Complete Level 2 — all 18 lessons — first. / Ka fara kammala duk darussa 18 na Level 2 tukuna."); return; }
   showLesson("level3lesson1");
+}
+function openLevel3Lesson2(){
+  if(!level3Lesson1Passed){ alert("Pass Level 3 — Lesson 1 first. / Ka ci darasi na 1 na Level 3 tukuna."); return; }
+  showLesson("level3lesson2");
 }
 function checkLevel3Lesson1(){
   gradeQuiz(["l3_1q1","l3_1q2","l3_1q3","l3_1q4","l3_1q5"],
     {l3_1q1:"a",l3_1q2:"b",l3_1q3:"c",l3_1q4:"d",l3_1q5:"c"},
     4, "resultL3_1", level3Lesson1Key, () => {
       level3Lesson1Passed = true;
+      updateLevel3Status();
+    });
+}
+function checkLevel3Lesson2(){
+  gradeQuiz(["l3_2q1","l3_2q2","l3_2q3","l3_2q4","l3_2q5"],
+    {l3_2q1:"a",l3_2q2:"b",l3_2q3:"c",l3_2q4:"b",l3_2q5:"c"},
+    4, "resultL3_2", level3Lesson2Key, () => {
+      level3Lesson2Passed = true;
       updateLevel3Status();
     });
 }
