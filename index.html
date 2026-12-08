@@ -127,7 +127,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel3Lesson2Button" onclick="openLevel3Lesson2()" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
 <button type="button" id="startLevel3Lesson3Button" onclick="openLevel3Lesson3()" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
 <button type="button" id="startLevel3Lesson4Button" onclick="openLevel3Lesson4()" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
-<button type="button" disabled>Lesson 5 — Vulnerability Assessment (Locked)</button>
+<button type="button" id="startLevel3Lesson5Button" onclick="openLevel3Lesson5()" disabled>Lesson 5 — Vulnerability Assessment (Locked)</button>
 <button type="button" disabled>Lesson 6 — Web Application Security (Locked)</button>
 <button type="button" disabled>Lesson 7 — SQL Injection (Locked)</button>
 <button type="button" disabled>Lesson 8 — Cross-Site Scripting (XSS) (Locked)</button>
@@ -2965,6 +2965,67 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
+
+<section class="panel lesson" id="level3lesson5" style="display:none">
+<h2>LEVEL 3 — LESSON 5 / MATAKI NA 3 — DARASI NA 5</h2>
+<h3>Vulnerability Assessment / Tantance Raunin Tsaro</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to define vulnerability assessment, identify common weaknesses, explain the assessment lifecycle, understand risk and severity, and recommend appropriate remediation.</p>
+<p class="hausa">A ƙarshen darasin za ka iya bayyana Vulnerability Assessment, gano raunin tsaro, bayyana matakan tantancewa, fahimtar haɗari da matsayinsa, sannan ka bada shawarar gyara.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Vulnerability Assessment?</h3>
+<p>Vulnerability Assessment is a structured process for identifying, analyzing and evaluating security weaknesses in computers, networks, applications and other information systems. Its purpose is to help an organization understand its exposure and decide which weaknesses should be fixed first. It is not the same as proving that an attacker has compromised a system.</p>
+<h3>2. What Is a Vulnerability?</h3>
+<p>A vulnerability is a weakness in software, hardware, configuration or a process that could be misused and affect the confidentiality, integrity or availability of information or services.</p>
+<ul><li><strong>Outdated software:</strong> software that no longer has current security fixes.</li><li><strong>Weak passwords:</strong> passwords that are easy to guess or reuse.</li><li><strong>Misconfiguration:</strong> an insecure or incorrect system setting.</li><li><strong>Missing security patches:</strong> updates that fix known weaknesses have not been installed.</li><li><strong>Unnecessary services:</strong> services enabled when they are not required.</li></ul>
+<h3>3. Vulnerability Assessment Lifecycle</h3>
+<ol><li><strong>Define scope and obtain authorization:</strong> identify the systems, dates, methods and exclusions approved by the owner.</li><li><strong>Identify assets:</strong> record the computers, servers, applications and network devices that are in scope.</li><li><strong>Identify possible vulnerabilities:</strong> review configurations, update status and approved scanner results.</li><li><strong>Analyze and validate:</strong> check evidence, remove duplicates and investigate possible false positives.</li><li><strong>Prioritize risk:</strong> consider severity, likelihood, exposure and business impact.</li><li><strong>Recommend remediation:</strong> propose patches, secure configuration changes, access restrictions or removal of unnecessary services.</li><li><strong>Report and reassess:</strong> document findings and verify that fixes have worked during an authorized follow-up assessment.</li></ol>
+<h3>4. Risk and Severity</h3>
+<p>Severity describes how serious a weakness could be. Risk considers the chance that the weakness could be exploited and the impact if it is. A vulnerability's priority should not be decided by its label alone: asset importance, exposure, available protections and business context also matter.</p>
+<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Severity</th><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Meaning</th></tr><tr><td style="padding:8px">Critical</td><td style="padding:8px">Potentially extreme impact; urgent attention is usually required.</td></tr><tr><td style="padding:8px">High</td><td style="padding:8px">Serious weakness that should be prioritized.</td></tr><tr><td style="padding:8px">Medium</td><td style="padding:8px">Meaningful weakness requiring planned remediation.</td></tr><tr><td style="padding:8px">Low</td><td style="padding:8px">Limited impact or exploitability; still document and review.</td></tr><tr><td style="padding:8px">Informational</td><td style="padding:8px">Observation or advice; not necessarily a vulnerability.</td></tr></table>
+<h3>5. Vulnerability Assessment Tools</h3>
+<ul><li><strong>Nessus:</strong> a vulnerability scanner used to identify potential weaknesses in authorized systems.</li><li><strong>OpenVAS / Greenbone:</strong> vulnerability scanning and management tools.</li><li><strong>Nmap:</strong> helps discover hosts, ports and services; scan observations can support an assessment but do not by themselves prove a vulnerability.</li></ul>
+<p><strong>Important limitation:</strong> an automated scanner can produce a <em>false positive</em>—a finding that appears to be a weakness but is not actually present. Analysts must validate findings using safe, authorized evidence. A scanner may also miss issues, so a clean scan does not guarantee perfect security.</p>
+<h3>6. Vulnerability Assessment vs Penetration Testing</h3>
+<p>Vulnerability assessment focuses on identifying, analyzing and prioritizing weaknesses across the approved scope. Penetration testing is a separately authorized, controlled exercise that attempts to validate whether selected weaknesses can be exploited and what impact may result. They complement each other but are not interchangeable.</p>
+<h3>7. Safe Practical Exercise — Fictional Case</h3>
+<p>A training organization gives you permission to review a fictional workstation inventory. You are not asked to run a live scan.</p>
+<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Finding</th><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Evidence</th><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Possible remediation</th></tr><tr><td style="padding:8px">Outdated application</td><td style="padding:8px">Installed version is behind the vendor-supported version</td><td style="padding:8px">Apply a verified security update</td></tr><tr><td style="padding:8px">Weak account password</td><td style="padding:8px">Password policy does not meet organization requirements</td><td style="padding:8px">Enforce a strong unique password and MFA where appropriate</td></tr><tr><td style="padding:8px">Unneeded service enabled</td><td style="padding:8px">Asset owner confirms the service is not required</td><td style="padding:8px">Disable it through approved change control</td></tr></table>
+<p><strong>Your task:</strong> write a short report for each finding: asset, evidence, severity with a reason, business impact, and recommended fix. Do not assign severity without considering context, and do not test systems outside the approved scope.</p>
+<div class="notice"><strong>Safety boundary</strong><p>Only assess devices, networks and applications that you own or have explicit permission to assess. Do not scan public systems or attempt exploitation as part of this lesson. Use the fictional case above for practice.</p></div>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Vulnerability Assessment?</h3>
+<p>Vulnerability Assessment tsari ne na gano, nazari da tantance raunin tsaro a cikin computers, networks, applications da sauran systems. Manufarsa ita ce taimaka wa ƙungiya ta fahimci inda tsaronta yake da gibi da kuma waɗanne matsaloli ya kamata a fara gyarawa. Ba yana nufin an tabbatar da cewa an kutsa system ba.</p>
+<h3>2. Menene Vulnerability?</h3>
+<p>Vulnerability shi ne rauni a software, hardware, saitin system ko tsarin aiki wanda za a iya amfani da shi ta hanyar da za ta shafi sirrin bayanai, ingancinsu ko samuwar service.</p>
+<ul><li><strong>Outdated software:</strong> software da ba a sabunta shi da sabbin gyaran tsaro ba.</li><li><strong>Weak passwords:</strong> kalmomin sirri masu sauƙin zato ko waɗanda ake maimaitawa.</li><li><strong>Misconfiguration:</strong> saitin system da ba shi da tsaro ko aka yi ba daidai ba.</li><li><strong>Missing security patches:</strong> rashin saka updates da ke gyara sanannun raunuka.</li><li><strong>Unnecessary services:</strong> services da aka kunna alhali ba a buƙatarsu.</li></ul>
+<h3>3. Matakan Vulnerability Assessment</h3>
+<ol><li><strong>Ƙayyade scope da izini:</strong> san systems, lokaci da hanyoyin da mai su ya amince a bincika.</li><li><strong>Gano assets:</strong> rubuta computers, servers, applications da na’urorin network da ke cikin izini.</li><li><strong>Gano yiwuwar rauni:</strong> duba saituna, matsayin updates da sakamakon scanner da aka amince da shi.</li><li><strong>Tantance hujjoji:</strong> tabbatar da sakamako, cire maimaitattun rahotanni, sannan a binciki false positives.</li><li><strong>Tsara fifikon haɗari:</strong> duba severity, yiwuwar amfani da raunin, fallasar system da illar kasuwanci.</li><li><strong>Bada shawarar gyara:</strong> patches, gyaran saituna, takaita access ko kashe service da ba a buƙata.</li><li><strong>Rubuta rahoto da sake dubawa:</strong> rubuta abin da aka gano sannan a tabbatar da cewa gyaran ya yi aiki cikin izini.</li></ol>
+<h3>4. Risk da Severity</h3>
+<p>Severity yana bayyana girman illar da rauni zai iya haifarwa. Risk kuma yana la'akari da yiwuwar amfani da raunin da kuma illar da za ta biyo baya. Kada a yanke hukunci da sunan Critical ko High kawai; a duba muhimmancin asset, ko yana fuskantar internet, kariyar da ake da ita da yanayin aikin ƙungiya.</p>
+<h3>5. Kayan Aikin Tantance Rauni</h3>
+<ul><li><strong>Nessus:</strong> kayan aikin scanning domin gano yiwuwar raunin tsaro a systems da aka ba da izini.</li><li><strong>OpenVAS / Greenbone:</strong> kayan aikin scanning da kula da vulnerabilities.</li><li><strong>Nmap:</strong> yana taimakawa gano hosts, ports da services. Sakamakonsa na iya taimakawa assessment amma ba ya tabbatar da vulnerability shi kaɗai.</li></ul>
+<p>Scanner na iya bayar da <strong>False Positive</strong>, wato ya nuna matsala alhali babu ita. Haka kuma yana iya rasa wasu matsaloli. Saboda haka ƙwararre ya tabbatar da hujjoji; sakamakon scan mai kyau ba ya nufin tsaro ya cika dari bisa dari.</p>
+<h3>6. Bambancin Vulnerability Assessment da Penetration Testing</h3>
+<p>Vulnerability Assessment yana gano raunuka, tantance su da tsara waɗanda ya kamata a fara gyarawa. Penetration Testing kuma gwaji ne na musamman da aka ba da izini domin tantance ko za a iya amfani da wasu raunuka da irin tasirin da hakan zai iya haifarwa. Suna taimakon juna amma ba abu ɗaya ba ne.</p>
+<h3>7. Aikin Gwaji — Misalin Lab</h3>
+<p>Ka yi amfani da teburin fictional case na sama. Ga kowane finding, ka rubuta sunan asset, hujjar da aka samu, severity da dalilinsa, illar da zai iya haifarwa da shawarar gyara. Kada ka yi gwaji a kan system da ba ka da izini a kansa.</p>
+<h3>ASSESSMENT — QUIZ (5 QUESTIONS) / JARRABAWA</h3>
+<p>Answer all five questions. You need at least <strong>4/5</strong> to pass. / Ka amsa tambayoyi biyar. Kana buƙatar aƙalla <strong>4/5</strong> domin cin darasin.</p>
+<form id="quizL3_5">
+<div class="question"><p><strong>1. What is the main purpose of Vulnerability Assessment? / Menene babban manufarsa?</strong></p><label class="option"><input type="radio" name="l3_5q1" value="a"/> To identify, analyze and evaluate security weaknesses / Gano da tantance raunin tsaro</label><label class="option"><input type="radio" name="l3_5q1" value="b"/> To delete all user accounts / Goge duk accounts</label><label class="option"><input type="radio" name="l3_5q1" value="c"/> To install games / Saka games</label><label class="option"><input type="radio" name="l3_5q1" value="d"/> To guarantee that no attack can ever happen / Tabbatar da cewa babu hari ko da yaushe</label></div>
+<div class="question"><p><strong>2. Which is an example of a vulnerability? / Wanne misali ne na raunin tsaro?</strong></p><label class="option"><input type="radio" name="l3_5q2" value="a"/> A verified security patch / Sabuntawar tsaro</label><label class="option"><input type="radio" name="l3_5q2" value="b"/> Outdated software / Software da bai sabunta ba</label><label class="option"><input type="radio" name="l3_5q2" value="c"/> A strong unique password / Password mai ƙarfi</label><label class="option"><input type="radio" name="l3_5q2" value="d"/> A tested backup / Ajiyar bayanai da aka gwada</label></div>
+<div class="question"><p><strong>3. What does a false positive mean? / Menene False Positive?</strong></p><label class="option"><input type="radio" name="l3_5q3" value="a"/> A confirmed successful attack / Hari da aka tabbatar</label><label class="option"><input type="radio" name="l3_5q3" value="b"/> A security update / Sabuntawar tsaro</label><label class="option"><input type="radio" name="l3_5q3" value="c"/> A scanner reports a weakness that is not actually present / Scanner ya nuna rauni alhali babu shi</label><label class="option"><input type="radio" name="l3_5q3" value="d"/> A system is switched off / An kashe system</label></div>
+<div class="question"><p><strong>4. What should risk prioritization consider? / Me ya kamata a duba wajen tsara fifikon haɗari?</strong></p><label class="option"><input type="radio" name="l3_5q4" value="a"/> Only the tool name / Sunan tool kawai</label><label class="option"><input type="radio" name="l3_5q4" value="b"/> Only the number of computers / Yawan computers kawai</label><label class="option"><input type="radio" name="l3_5q4" value="c"/> Only the date / Kwanan wata kawai</label><label class="option"><input type="radio" name="l3_5q4" value="d"/> Severity, likelihood, exposure and business impact / Girman matsala, yiwuwar faruwa, fallasa da illar aiki</label></div>
+<div class="question"><p><strong>5. What is remediation? / Menene Remediation?</strong></p><label class="option"><input type="radio" name="l3_5q5" value="a"/> Fixing or reducing an identified weakness / Gyara ko rage raunin da aka gano</label><label class="option"><input type="radio" name="l3_5q5" value="b"/> Hiding all reports / Ɓoye duk rahotanni</label><label class="option"><input type="radio" name="l3_5q5" value="c"/> Scanning systems without permission / Binciken systems ba tare da izini ba</label><label class="option"><input type="radio" name="l3_5q5" value="d"/> Removing backups / Cire backups</label></div>
+<button type="button" onclick="checkLevel3Lesson5()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL3_5"></p>
+<p class="notice" id="level3Lesson5Complete" hidden><strong>Level 3 — Lesson 5 Passed!</strong><br/>Vulnerability Assessment is complete. Lesson 6 — Web Application Security — is next. / An kammala darasi na 5. Darasi na 6 shi ne Web Application Security.</p>
+<button class="next-button" id="nextLevel3Lesson6Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 — Lesson 6 / Na gaba: Level 3 — Darasi na 6</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
 </main>
 <footer>ABAP AI CYBERSECURITY ACADEMY<br/>Prepared by Abbas Bukar</footer>
 <script>
@@ -3170,13 +3231,16 @@ const level3Lesson3Key = "abap_level3_topic03_information_gathering_passed_v1";
 let level3Lesson3Passed = localStorage.getItem(level3Lesson3Key) === "yes";
 const level3Lesson4Key = "abap_level3_topic04_scanning_enumeration_passed_v1";
 let level3Lesson4Passed = localStorage.getItem(level3Lesson4Key) === "yes";
+const level3Lesson5Key = "abap_level3_topic05_vulnerability_assessment_passed_v1";
+let level3Lesson5Passed = localStorage.getItem(level3Lesson5Key) === "yes";
 function updateLevel3Status(){
   const status = document.getElementById("level3ProgressText");
   const button1 = document.getElementById("startLevel3Lesson1Button");
   const button2 = document.getElementById("startLevel3Lesson2Button");
   const button3 = document.getElementById("startLevel3Lesson3Button");
   const button4 = document.getElementById("startLevel3Lesson4Button");
-  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0) + (level3Lesson3Passed ? 1 : 0) + (level3Lesson4Passed ? 1 : 0);
+  const button5 = document.getElementById("startLevel3Lesson5Button");
+  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0) + (level3Lesson3Passed ? 1 : 0) + (level3Lesson4Passed ? 1 : 0) + (level3Lesson5Passed ? 1 : 0);
   if(status) status.textContent = "Level 3 progress: " + completed + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + completed + " cikin 21.";
   const unlocked = level2Lesson18Passed;
   if(button1){
@@ -3199,6 +3263,8 @@ function updateLevel3Status(){
   const next3 = document.getElementById("nextLevel3Lesson4Button");
   const done4 = document.getElementById("level3Lesson4Complete");
   const next4 = document.getElementById("nextLevel3Lesson5Button");
+  const done5 = document.getElementById("level3Lesson5Complete");
+  const next5 = document.getElementById("nextLevel3Lesson6Button");
   if(done1) done1.hidden = !level3Lesson1Passed;
   if(next1) next1.hidden = !level3Lesson1Passed;
   if(done2) done2.hidden = !level3Lesson2Passed;
@@ -3211,6 +3277,12 @@ function updateLevel3Status(){
   }
   if(done4) done4.hidden = !level3Lesson4Passed;
   if(next4) next4.hidden = !level3Lesson4Passed;
+  if(button5){
+    button5.disabled = !level3Lesson4Passed;
+    button5.textContent = !level3Lesson4Passed ? "Lesson 5 — Vulnerability Assessment (Locked) / A kulle" : (level3Lesson5Passed ? "Review Lesson 5 — Vulnerability Assessment / Sake duba Darasi na 5" : "Start Lesson 5 — Vulnerability Assessment / Fara Darasi na 5");
+  }
+  if(done5) done5.hidden = !level3Lesson5Passed;
+  if(next5) next5.hidden = !level3Lesson5Passed;
 }
 function openLevel3Lesson1(){
   if(!level2Lesson18Passed){ alert("Complete Level 2 — all 18 lessons — first. / Ka fara kammala duk darussa 18 na Level 2 tukuna."); return; }
@@ -3257,6 +3329,18 @@ function checkLevel3Lesson4(){
     {l3_4q1:"b",l3_4q2:"a",l3_4q3:"b",l3_4q4:"b",l3_4q5:"c"},
     4, "resultL3_4", level3Lesson4Key, () => {
       level3Lesson4Passed = true;
+      updateLevel3Status();
+    });
+}
+function openLevel3Lesson5(){
+  if(!level3Lesson4Passed){ alert("Pass Level 3 — Lesson 4 first. / Ka fara ka ci darasi na 4 na Level 3 tukuna."); return; }
+  showLesson("level3lesson5");
+}
+function checkLevel3Lesson5(){
+  gradeQuiz(["l3_5q1","l3_5q2","l3_5q3","l3_5q4","l3_5q5"],
+    {l3_5q1:"a",l3_5q2:"b",l3_5q3:"c",l3_5q4:"d",l3_5q5:"a"},
+    4, "resultL3_5", level3Lesson5Key, () => {
+      level3Lesson5Passed = true;
       updateLevel3Status();
     });
 }
