@@ -125,8 +125,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <div class="level1-list" id="level3LessonLibrary">
 <button type="button" id="startLevel3Lesson1Button" onclick="openLevel3Lesson1()" disabled>Lesson 1 — Ethical Hacking / Gwajin tsaro bisa izini (Locked)</button>
 <button type="button" id="startLevel3Lesson2Button" onclick="openLevel3Lesson2()" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
-<button type="button" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
-<button type="button" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
+<button type="button" id="startLevel3Lesson3Button" onclick="openLevel3Lesson3()" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
 <button type="button" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
 <button type="button" disabled>Lesson 5 — Vulnerability Assessment (Locked)</button>
 <button type="button" disabled>Lesson 6 — Web Application Security (Locked)</button>
@@ -2850,6 +2849,65 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
+<section class="panel lesson" id="level3lesson3" style="display:none">
+<h2>LEVEL 3 — LESSON 3 / MATAKI NA 3 — DARASI NA 3</h2>
+<h3>Information Gathering (Reconnaissance) / Tara Bayanai Bisa Izini</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain reconnaissance, distinguish passive from active information gathering, identify common categories of information, define an authorized scope, protect collected information, and document findings without probing systems outside permission.</p>
+<p class="hausa">A ƙarshen darasin za ka iya bayyana Reconnaissance, bambanta passive da active information gathering, gane nau'ikan bayanan da ake tattarawa, fayyace iyakar izini, kare bayanan da aka tattara, da rubuta sakamako ba tare da bincikar tsarin da ba a ba da izini ba.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Information Gathering (Reconnaissance)?</h3>
+<p>Reconnaissance is the planned collection and review of information about an approved organization, system or lab target before a security assessment. The goal is to understand the authorized environment and prepare a focused, safe test. Reconnaissance does not create permission: the owner’s authorization and the agreed scope still control what may be collected and how.</p>
+<p><strong>Example:</strong> A training-lab owner authorizes a learner to review the lab's supplied documentation and its designated practice website. The learner records only the approved details and does not search for, contact or test unrelated systems.</p>
+<h3>2. Passive and Active Reconnaissance</h3>
+<ul><li><strong>Passive reconnaissance:</strong> reviewing information already made available through approved sources without directly interacting with the target systems. Examples may include the lab brief, public documentation specifically permitted by the engagement, and information supplied by the owner.</li><li><strong>Active reconnaissance:</strong> directly interacting with an approved target to obtain information. Even seemingly light interaction can create logs, trigger alerts or affect a service, so it requires explicit authorization, agreed limits and suitable timing.</li></ul>
+<p>Passive does not mean automatically legal or risk-free, and active does not mean automatically malicious. Permission, purpose, data handling and scope determine whether the activity is acceptable.</p>
+<h3>3. Common Information Categories</h3>
+<ul><li><strong>Organization and business context:</strong> the owner-approved purpose of the system, responsible contacts and relevant business functions.</li><li><strong>Domain and application information:</strong> approved domain names, application names, documented entry points and test environments.</li><li><strong>Technology context:</strong> platforms, software versions or architecture details that the owner has provided or explicitly allowed the tester to review.</li><li><strong>Network and asset context:</strong> only the hosts, address ranges and services explicitly listed in the authorized scope.</li><li><strong>Security and process information:</strong> documented authentication methods, security controls, support contacts and incident-reporting procedures.</li></ul>
+<div class="notice"><strong>Important boundary / Muhimmin iyaka</strong><p>Do not collect personal data, credentials, private records or details about unrelated people merely because they are visible. Do not enumerate or scan public IP addresses, domains, Wi-Fi networks or devices unless the authorization explicitly includes them. Never treat search-engine visibility as permission.</p></div>
+<h3>4. A Safe Reconnaissance Workflow</h3>
+<ol><li><strong>Confirm authorization:</strong> identify the system owner, written permission, purpose and approved contact.</li><li><strong>Read the scope:</strong> list the exact approved domains, assets, accounts, sources, dates and permitted methods. Record exclusions too.</li><li><strong>Start with owner-provided information:</strong> review the lab brief, diagrams, inventory and documentation supplied for the exercise.</li><li><strong>Collect the minimum necessary:</strong> gather only information relevant to the stated objective and allowed by the rules.</li><li><strong>Record source and time:</strong> note where each fact came from, when it was collected and whether it is confirmed or unverified.</li><li><strong>Protect and report:</strong> store notes securely, avoid unnecessary sensitive data, and share findings only with the authorized contact.</li></ol>
+<h3>5. Verifying Information and Avoiding Assumptions</h3>
+<p>Information can be outdated, incomplete or misleading. A domain name does not prove that a server belongs to the organization; a software banner may be inaccurate; and an old document may describe a retired system. Label each finding as confirmed, unconfirmed or needing owner clarification. Do not turn a guess into a fact.</p>
+<h3>6. Reconnaissance Notes and Reporting</h3>
+<p>A useful record includes the assessment name, authorization reference, scope item, information collected, source, collection date and time, confidence level, relevance to the objective, and any data-handling restrictions. Do not include passwords, session tokens or unnecessary personal information. Keep evidence protected and follow the owner's retention and deletion instructions.</p>
+<h3>7. Practical Exercise — Build a Reconnaissance Record</h3>
+<p><strong>Scenario:</strong> Your instructor gives you a written lab brief. It identifies one fictional training domain, provides a network diagram and asset list, permits review of those documents, and prohibits contacting or scanning any host.</p>
+<ol><li>Write the exact target and the sources you are allowed to review.</li><li>Classify reviewing the supplied diagram as passive or active reconnaissance.</li><li>List three facts you would record, including each fact's source.</li><li>Explain how you would label a detail that is not confirmed.</li><li>State what you must do if you discover a link to a system not listed in the scope.</li></ol>
+<p class="hausa"><strong>Fassarar aikin:</strong> Malami ya ba ka takardar lab mai bayyana domain na horo guda ɗaya, network diagram da asset list. An yarda ka karanta waɗannan takardu kawai; an hana tuntuɓar ko scanning na kowace na'ura. Ka rubuta target da sources da aka yarda, ka bayyana cewa karanta diagram passive reconnaissance ne, ka rubuta bayanai uku tare da inda ka samo su, ka nuna yadda za ka ware bayanin da ba a tabbatar ba, sannan ka bayyana cewa idan ka ga link zuwa tsarin da ba ya cikin scope, za ka dakata ka sanar da malami.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Information Gathering (Reconnaissance)?</h3>
+<p>Reconnaissance shi ne tattara da nazarin bayanai cikin tsari game da ƙungiya, system ko target na lab da aka ba da izinin tantancewa. Ana yin hakan ne domin fahimtar yanayin tsarin da aka amince a duba, da kuma shirya gwaji mai ma'ana da aminci. Tattara bayanai ba ya ba ka izini da kansa; izinin mai tsarin da scope su ne ke ƙayyade abin da za ka iya yi.</p>
+<p><strong>Misali:</strong> Mai kula da lab ya ba ɗalibi izini ya karanta takardun bayanin lab da website na gwaji da aka ware masa. Ɗalibin zai rubuta bayanan da aka yarda da su kawai, ba zai binciki wasu systems da ba su cikin aikin ba.</p>
+<h3>2. Passive da Active Reconnaissance</h3>
+<ul><li><strong>Passive reconnaissance:</strong> nazarin bayanan da aka riga aka samar ta hanyoyin da aka amince da su, ba tare da yin hulɗa kai tsaye da target ba. Misali, karanta lab brief, documentation da mai tsarin ya bayar.</li><li><strong>Active reconnaissance:</strong> yin hulɗa kai tsaye da target da aka amince domin samun ƙarin bayani. Ko ƙaramin hulɗa na iya barin logs, tayar da alert ko shafar service. Saboda haka yana buƙatar izini bayyananne, iyaka da lokacin da aka amince.</li></ul>
+<p>Passive ba yana nufin komai halal ne ko babu haɗari ba. Active kuma ba yana nufin hari ne kai tsaye ba. Izini, manufa, kula da bayanai da scope ne ke nuna ko aikin ya dace.</p>
+<h3>3. Nau'ikan Bayanai da Ake Tattarawa</h3>
+<ul><li><strong>Bayanin ƙungiya:</strong> manufar system, masu kula da shi da aikin da yake yi, bisa bayanan da aka amince a duba.</li><li><strong>Domain da application:</strong> sunayen domains da applications da aka saka a scope, da bayanan test environment.</li><li><strong>Bayanin fasaha:</strong> platform, software version ko tsarin gine-gine da mai system ya bayar ko ya ba da izinin dubawa.</li><li><strong>Network da assets:</strong> hosts, IP ranges da services da aka bayyana a cikin izini kawai.</li><li><strong>Tsarin tsaro:</strong> bayanan authentication, security controls da hanyoyin kai rahoton matsala da aka amince a duba.</li></ul>
+<h3>4. Hanyar Tattara Bayanai cikin Aminci</h3>
+<ol><li><strong>Tabbatar da izini:</strong> gano mai tsarin, izini a rubuce, manufa da wanda za a tuntuɓa.</li><li><strong>Karanta scope:</strong> rubuta domains, assets, accounts, sources, ranaku da hanyoyin da aka amince. Ka rubuta abubuwan da aka hana ma.</li><li><strong>Fara da bayanan mai tsarin:</strong> duba lab brief, diagrams, inventory da takardun da aka bayar.</li><li><strong>Tattara abin da ake buƙata kawai:</strong> kada ka tara bayanan da ba su da alaƙa da manufar aikin.</li><li><strong>Rubuta tushe da lokaci:</strong> nuna inda aka samo kowane bayani da lokacin tattarawa, sannan ka nuna ko an tabbatar da shi.</li><li><strong>Kare bayanai da bayar da rahoto:</strong> adana bayanai cikin tsaro, guji bayanan sirri marasa buƙata, sannan ka kai rahoto ga wanda aka ba da izinin tuntuɓa.</li></ol>
+<h3>5. Tabbatar da Bayanai da Guje wa Zato</h3>
+<p>Bayanai na iya zama tsofaffi, ba cikakku ba ko kuma su ruɗar da mutum. Samun domain name ba ya tabbatar da cewa server mallakin wannan ƙungiya ne. Bayanin software na iya zama ba daidai ba. Saboda haka ka nuna ko finding ya tabbata, bai tabbata ba, ko yana buƙatar tambayar mai tsarin. Kada ka mayar da zato kamar tabbataccen abu.</p>
+<h3>6. Rubuta Bayanan Reconnaissance</h3>
+<p>Rubutu mai kyau ya ƙunshi sunan assessment, reference na izini, abin da ke cikin scope, bayanin da aka tattara, source, ranar da lokaci, matakin tabbaci, muhimmancinsa da dokokin kula da bayanai. Kada ka saka passwords, session tokens ko bayanan mutum marasa buƙata. Ka bi umarnin mai tsarin kan adanawa da gogewa.</p>
+<h3>7. Aikin Gwaji — Rubuta Reconnaissance Record</h3>
+<p>Ka yi amfani da scenario ɗin da aka bayyana a PART A. Ka rubuta target da aka amince, sources da aka yarda, nau'in reconnaissance, bayanai uku tare da source, yadda za ka nuna bayanin da ba a tabbatar ba, da matakin da za ka ɗauka idan ka ga system da ba ya cikin scope. Kada ka yi scanning ko tuntuɓar wani host.</p>
+<h3>ASSESSMENT — JARRABAWA</h3>
+<p>Choose one answer for each question. You need at least 4 out of 5 to pass. / Zaɓi amsa ɗaya ga kowace tambaya. Kana buƙatar aƙalla 4 cikin 5 domin cin darasin.</p>
+<form id="quizLevel3Lesson3">
+<div class="question"><p><strong>1. What is the main purpose of reconnaissance? / Menene babban manufar reconnaissance?</strong></p><label class="option"><input type="radio" name="l3_3q1" value="a"/> To collect authorized information to prepare an assessment / Tattara bayanan da aka yarda domin shirya assessment</label><label class="option"><input type="radio" name="l3_3q1" value="b"/> To attack unrelated systems / Kai hari ga systems marasa alaƙa</label><label class="option"><input type="radio" name="l3_3q1" value="c"/> To steal credentials / Satar credentials</label><label class="option"><input type="radio" name="l3_3q1" value="d"/> To bypass the scope / Kauce wa scope</label></div>
+<div class="question"><p><strong>2. Which is an example of passive reconnaissance in the given lab? / Wanne misali ne na passive reconnaissance a lab ɗin?</strong></p><label class="option"><input type="radio" name="l3_3q2" value="a"/> Scanning a host / Yin scanning na host</label><label class="option"><input type="radio" name="l3_3q2" value="b"/> Reviewing the instructor-provided network diagram / Karanta network diagram da malami ya bayar</label><label class="option"><input type="radio" name="l3_3q2" value="c"/> Attempting logins / Gwada shiga accounts</label><label class="option"><input type="radio" name="l3_3q2" value="d"/> Sending test traffic to an unknown server / Aika traffic zuwa server da ba a sani ba</label></div>
+<div class="question"><p><strong>3. What must control the information-gathering activity? / Me ya kamata ya tsara aikin tattara bayanai?</strong></p><label class="option"><input type="radio" name="l3_3q3" value="a"/> Curiosity alone / Son sani kawai</label><label class="option"><input type="radio" name="l3_3q3" value="b"/> Any information found online / Duk bayanan da aka samu online</label><label class="option"><input type="radio" name="l3_3q3" value="c"/> Owner authorization and agreed scope / Izinin mai system da scope da aka amince</label><label class="option"><input type="radio" name="l3_3q3" value="d"/> The tools installed on the computer / Kayan aikin da ke kwamfuta</label></div>
+<div class="question"><p><strong>4. How should an unverified finding be recorded? / Yaya ya kamata a rubuta finding da ba a tabbatar ba?</strong></p><label class="option"><input type="radio" name="l3_3q4" value="a"/> Present it as confirmed / Nuna shi kamar tabbatacce</label><label class="option"><input type="radio" name="l3_3q4" value="b"/> Delete all notes / Goge duk bayanan</label><label class="option"><input type="radio" name="l3_3q4" value="c"/> Publish it publicly / Wallafa shi ga kowa</label><label class="option"><input type="radio" name="l3_3q4" value="d"/> Clearly label it unconfirmed and seek clarification if needed / Nuna cewa ba a tabbatar ba, a nemi ƙarin bayani idan ya dace</label></div>
+<div class="question"><p><strong>5. You find a system that is not listed in the scope. What should you do? / Ka ga system da ba ya cikin scope. Me za ka yi?</strong></p><label class="option"><input type="radio" name="l3_3q5" value="a"/> Scan it quickly / Yi masa scanning da sauri</label><label class="option"><input type="radio" name="l3_3q5" value="b"/> Stop and ask the authorized contact before doing anything / Dakata ka tambayi wanda aka ba da izinin tuntuɓa kafin komai</label><label class="option"><input type="radio" name="l3_3q5" value="c"/> Try default passwords / Gwada default passwords</label><label class="option"><input type="radio" name="l3_3q5" value="d"/> Copy its files / Kwafi files ɗinsa</label></div>
+<button type="button" onclick="checkLevel3Lesson3()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL3_3"></p>
+<p class="notice" id="level3Lesson3Complete" hidden><strong>Level 3 — Lesson 3 Passed!</strong><br/>Information Gathering (Reconnaissance) is complete. Lesson 4 — Scanning and Enumeration — is next. / An kammala darasi na 3. Darasi na 4 shi ne Scanning and Enumeration.</p>
+<button class="next-button" id="nextLevel3Lesson4Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 — Lesson 4 / Na gaba: Level 3 — Darasi na 4</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
 </main>
 <footer>ABAP AI CYBERSECURITY ACADEMY<br/>Prepared by Abbas Bukar</footer>
 <script>
@@ -3051,11 +3109,14 @@ const level3Lesson1Key = "abap_level3_topic01_ethical_hacking_passed_v1";
 const level3Lesson2Key = "abap_level3_topic02_penetration_testing_passed_v1";
 let level3Lesson1Passed = localStorage.getItem(level3Lesson1Key) === "yes";
 let level3Lesson2Passed = localStorage.getItem(level3Lesson2Key) === "yes";
+const level3Lesson3Key = "abap_level3_topic03_information_gathering_passed_v1";
+let level3Lesson3Passed = localStorage.getItem(level3Lesson3Key) === "yes";
 function updateLevel3Status(){
   const status = document.getElementById("level3ProgressText");
   const button1 = document.getElementById("startLevel3Lesson1Button");
   const button2 = document.getElementById("startLevel3Lesson2Button");
-  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0);
+  const button3 = document.getElementById("startLevel3Lesson3Button");
+  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0) + (level3Lesson3Passed ? 1 : 0);
   if(status) status.textContent = "Level 3 progress: " + completed + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + completed + " cikin 21.";
   const unlocked = level2Lesson18Passed;
   if(button1){
@@ -3066,14 +3127,22 @@ function updateLevel3Status(){
     button2.disabled = !level3Lesson1Passed;
     button2.textContent = !level3Lesson1Passed ? "Lesson 2 — Penetration Testing (Locked) / A kulle" : (level3Lesson2Passed ? "Review Lesson 2 — Penetration Testing / Sake duba Darasi na 2" : "Start Lesson 2 — Penetration Testing / Fara Darasi na 2");
   }
+  if(button3){
+    button3.disabled = !level3Lesson2Passed;
+    button3.textContent = !level3Lesson2Passed ? "Lesson 3 — Information Gathering (Reconnaissance) (Locked) / A kulle" : (level3Lesson3Passed ? "Review Lesson 3 — Information Gathering / Sake duba Darasi na 3" : "Start Lesson 3 — Information Gathering / Fara Darasi na 3");
+  }
   const done1 = document.getElementById("level3Lesson1Complete");
   const next1 = document.getElementById("nextLevel3Lesson2Button");
   const done2 = document.getElementById("level3Lesson2Complete");
   const next2 = document.getElementById("nextLevel3Lesson3Button");
+  const done3 = document.getElementById("level3Lesson3Complete");
+  const next3 = document.getElementById("nextLevel3Lesson4Button");
   if(done1) done1.hidden = !level3Lesson1Passed;
   if(next1) next1.hidden = !level3Lesson1Passed;
   if(done2) done2.hidden = !level3Lesson2Passed;
   if(next2) next2.hidden = !level3Lesson2Passed;
+  if(done3) done3.hidden = !level3Lesson3Passed;
+  if(next3) next3.hidden = !level3Lesson3Passed;
 }
 function openLevel3Lesson1(){
   if(!level2Lesson18Passed){ alert("Complete Level 2 — all 18 lessons — first. / Ka fara kammala duk darussa 18 na Level 2 tukuna."); return; }
@@ -3096,6 +3165,18 @@ function checkLevel3Lesson2(){
     {l3_2q1:"a",l3_2q2:"b",l3_2q3:"c",l3_2q4:"b",l3_2q5:"c"},
     4, "resultL3_2", level3Lesson2Key, () => {
       level3Lesson2Passed = true;
+      updateLevel3Status();
+    });
+}
+function openLevel3Lesson3(){
+  if(!level3Lesson2Passed){ alert("Pass Level 3 — Lesson 2 first. / Ka fara ka ci darasi na 2 na Level 3 tukuna."); return; }
+  showLesson("level3lesson3");
+}
+function checkLevel3Lesson3(){
+  gradeQuiz(["l3_3q1","l3_3q2","l3_3q3","l3_3q4","l3_3q5"],
+    {l3_3q1:"a",l3_3q2:"b",l3_3q3:"c",l3_3q4:"d",l3_3q5:"b"},
+    4, "resultL3_3", level3Lesson3Key, () => {
+      level3Lesson3Passed = true;
       updateLevel3Status();
     });
 }
