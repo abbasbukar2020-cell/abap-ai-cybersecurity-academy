@@ -126,7 +126,7 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button type="button" id="startLevel3Lesson1Button" onclick="openLevel3Lesson1()" disabled>Lesson 1 — Ethical Hacking / Gwajin tsaro bisa izini (Locked)</button>
 <button type="button" id="startLevel3Lesson2Button" onclick="openLevel3Lesson2()" disabled>Lesson 2 — Penetration Testing / Gwajin shigarwa (Locked)</button>
 <button type="button" id="startLevel3Lesson3Button" onclick="openLevel3Lesson3()" disabled>Lesson 3 — Information Gathering (Reconnaissance) (Locked)</button>
-<button type="button" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
+<button type="button" id="startLevel3Lesson4Button" onclick="openLevel3Lesson4()" disabled>Lesson 4 — Scanning and Enumeration (Locked)</button>
 <button type="button" disabled>Lesson 5 — Vulnerability Assessment (Locked)</button>
 <button type="button" disabled>Lesson 6 — Web Application Security (Locked)</button>
 <button type="button" disabled>Lesson 7 — SQL Injection (Locked)</button>
@@ -2908,6 +2908,63 @@ hr{border:0;border-top:1px solid #294563;margin:22px 0}
 <button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
 </section>
 
+
+<section class="panel lesson" id="level3lesson4" style="display:none">
+<h2>LEVEL 3 — LESSON 4 / MATAKI NA 3 — DARASI NA 4</h2>
+<h3>Scanning and Enumeration / Binciken Network da Gano Bayanai</h3>
+<div class="notice"><strong>Learning Objectives / Manufofin Koyo</strong>
+<p>By the end of this lesson, you should be able to explain network scanning and enumeration, distinguish between them, define hosts, ports and services, understand basic scan results, and document findings safely within an authorized lab.</p>
+<p class="hausa">A ƙarshen wannan darasi za ka iya bayyana Network Scanning da Enumeration, bambance su, fahimtar hosts, ports da services, karanta sakamakon bincike na asali, da rubuta sakamako cikin aminci a lab da aka ba da izini.</p></div>
+<h3>PART A — ENGLISH</h3>
+<h3>1. What Is Network Scanning?</h3>
+<p>Network scanning is the process of checking an authorized network or lab to identify active devices, reachable hosts, open or filtered ports, and network services. It helps a security professional understand which systems are present and which services may be exposed. A scan result is evidence to investigate, not automatic proof that a system is vulnerable or compromised.</p>
+<h3>2. What Is Enumeration?</h3>
+<p>Enumeration is the careful collection of additional information about systems and services that have already been identified, within the approved scope. Depending on permissions and the lab, this may include device names, service information, operating-system clues, shared resources or configuration details. Enumeration should collect only what is necessary for the assessment.</p>
+<h3>3. Important Terms</h3>
+<ul><li><strong>Host:</strong> a device or system connected to a network, such as a computer, server, printer or router.</li><li><strong>IP address:</strong> a numerical address used to identify an interface on an IP network.</li><li><strong>Port:</strong> a logical communication endpoint used by a network service.</li><li><strong>Service:</strong> a function provided by a device, such as web hosting, file sharing or name resolution.</li><li><strong>Open port:</strong> a port that appears to accept connections at the time and from the location of the test.</li><li><strong>Filtered port:</strong> a port for which a firewall or other network control prevents the scan from determining whether it is open or closed.</li></ul>
+<h3>4. Scanning and Enumeration: The Difference</h3>
+<p>Scanning is generally used to discover hosts, ports and services. Enumeration goes further by gathering permitted details about discovered hosts and services. The two activities are related, but they are not identical.</p>
+<div class="diagram"><strong>Authorized scope</strong><br/>↓<br/><strong>Host discovery</strong><br/>↓<br/><strong>Port and service scanning</strong><br/>↓<br/><strong>Enumeration of approved details</strong><br/>↓<br/><strong>Analysis and report</strong></div>
+<h3>5. Understanding Results</h3>
+<p>A result can change depending on network location, firewall rules, timing and the tool used. An open port may be required for a legitimate service. A filtered result does not prove that a service is absent. A device that does not respond may be offline, block probes or be outside the route being tested. Verify findings through approved evidence and do not make assumptions.</p>
+<h3>6. A Safe Authorized Workflow</h3>
+<ol><li><strong>Confirm permission:</strong> identify the owner, purpose, approved dates and contact person.</li><li><strong>Define scope:</strong> record the exact lab hosts or address range and all exclusions.</li><li><strong>Choose permitted checks:</strong> use only methods and intensity approved by the lab owner.</li><li><strong>Discover and scan:</strong> record reachable hosts and observed ports or services.</li><li><strong>Enumerate carefully:</strong> collect only the details permitted by the scope.</li><li><strong>Validate and report:</strong> distinguish confirmed facts from assumptions and recommend appropriate defensive action.</li></ol>
+<div class="notice"><strong>Safety boundary / Muhimmin gargadi</strong><p>Never scan public IP addresses, websites, Wi-Fi networks, school or workplace systems unless you have explicit authorization covering them. Do not attempt to bypass access controls, disrupt services, or collect private data. For this lesson, use the fictional lab below only.</p></div>
+<h3>7. Practical Exercise — Fictional Lab</h3>
+<p>An academy lab owner gives written permission to review the following fictional inventory. No live scanning is required.</p>
+<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Device</th><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Lab IP</th><th style="text-align:left;border-bottom:1px solid #567;padding:8px">Expected role</th></tr><tr><td style="padding:8px">Computer A</td><td style="padding:8px">192.0.2.10</td><td style="padding:8px">Student workstation</td></tr><tr><td style="padding:8px">Printer</td><td style="padding:8px">192.0.2.20</td><td style="padding:8px">Printing service</td></tr><tr><td style="padding:8px">Lab Server</td><td style="padding:8px">192.0.2.30</td><td style="padding:8px">Training web service</td></tr></table>
+<p><strong>Your task:</strong> identify which assets are in scope, list the expected service for each, explain what evidence you would record, and state what you would do if an unfamiliar device appeared. Correct response: do not investigate the unfamiliar device; stop and ask the authorized contact to clarify scope.</p>
+<h3>PART B — HAUSA</h3>
+<h3>1. Menene Network Scanning?</h3>
+<p>Network Scanning hanya ce ta binciken network da aka ba da izini domin gano na’urorin da ke aiki, hosts da ake iya gani, ports da suke buɗe ko waɗanda aka tace, da services da ake bayarwa. Yana taimaka wa jami’in tsaro ya fahimci irin na’urorin da ke cikin network da ayyukan da suke nunawa. Sakamakon scan hujja ce da ake buƙatar tantancewa; ba yana tabbatar da cewa an kutsa system ba.</p>
+<h3>2. Menene Enumeration?</h3>
+<p>Enumeration shi ne tattara ƙarin bayanai game da na’urori da services da aka riga aka gano, amma cikin iyakar izinin da aka bayar. A lab, wannan na iya haɗawa da sunan na’ura, bayanan service, alamun operating system ko shared resources. A tattara bayanan da ake buƙata kawai.</p>
+<h3>3. Muhimman Kalmomi</h3>
+<ul><li><strong>Host:</strong> na’urar da ke haɗe da network, kamar computer, server, printer ko router.</li><li><strong>IP Address:</strong> lambar adireshin da ake amfani da ita wajen gano interface a IP network.</li><li><strong>Port:</strong> hanyar sadarwa ta software da service ke amfani da ita.</li><li><strong>Service:</strong> aikin da na’ura ke bayarwa, kamar web hosting ko file sharing.</li><li><strong>Open Port:</strong> port da ya nuna yana karɓar haɗi a lokacin gwajin.</li><li><strong>Filtered Port:</strong> port da firewall ko wani tsarin network ya hana a tantance ko yana buɗe ko a rufe.</li></ul>
+<h3>4. Bambancin Scanning da Enumeration</h3>
+<p>Scanning yana taimakawa wajen gano hosts, ports da services. Enumeration kuma yana tattara ƙarin bayanai game da abubuwan da aka gano. Suna da alaƙa, amma ba abu ɗaya ba ne.</p>
+<h3>5. Yadda Ake Fahimtar Sakamako</h3>
+<p>Open port ba yana nufin an yi hacking ba. Wataƙila service ne da ake buƙata domin aikin na’ura. Filtered port kuma ba ya tabbatar da cewa babu service. Idan na’ura ba ta amsa ba, tana iya kasancewa a kashe ko tana toshe binciken. Saboda haka, a tantance hujjoji kafin yanke hukunci.</p>
+<h3>6. Matakan Aiki Cikin Aminci</h3>
+<ol><li>Tabbatar da izini da wanda ya bayar.</li><li>Rubuta hosts ko IP range da aka yarda a bincika.</li><li>Zaɓi hanyoyin bincike da aka amince da su.</li><li>Gano na’urori da ports ko services da aka gani.</li><li>Tattara ƙarin bayanai da aka ba da izini kawai.</li><li>Rubuta sakamako da shawarwarin kariya.</li></ol>
+<h3>7. Aikin Gwaji</h3>
+<p>Ka yi amfani da teburin fictional lab na sama. Ka bayyana na’urorin da ke cikin scope, aikin kowacce, da bayanan da za ka rubuta. Idan ka ga wata na’ura da ba ta cikin jerin, kada ka bincika ta. Ka dakata ka nemi ƙarin izini.</p>
+<h3>ASSESSMENT — QUIZ (5 QUESTIONS) / JARRABAWA</h3>
+<p>Answer all five questions. You need at least <strong>4/5</strong> to pass. / Ka amsa tambayoyi biyar. Kana buƙatar aƙalla <strong>4/5</strong> domin cin darasin.</p>
+<form id="quizL3_4">
+<div class="question"><p><strong>1. What is the main purpose of network scanning? / Menene babban manufar Network Scanning?</strong></p><label class="option"><input type="radio" name="l3_4q1" value="a"/> To delete devices / Goge na’urori</label><label class="option"><input type="radio" name="l3_4q1" value="b"/> To discover active hosts, ports and services / Gano hosts, ports da services</label><label class="option"><input type="radio" name="l3_4q1" value="c"/> To steal passwords / Satar passwords</label><label class="option"><input type="radio" name="l3_4q1" value="d"/> To format a server / Format server</label></div>
+<div class="question"><p><strong>2. What does enumeration do? / Menene Enumeration yake yi?</strong></p><label class="option"><input type="radio" name="l3_4q2" value="a"/> Collects more permitted details about discovered systems and services / Tattara ƙarin bayanai da aka yarda game da systems da services</label><label class="option"><input type="radio" name="l3_4q2" value="b"/> Turns off every firewall / Kashe duk firewalls</label><label class="option"><input type="radio" name="l3_4q2" value="c"/> Deletes network records / Goge bayanan network</label><label class="option"><input type="radio" name="l3_4q2" value="d"/> Automatically repairs all devices / Gyara duk na’urori kai tsaye</label></div>
+<div class="question"><p><strong>3. What is a port? / Menene Port?</strong></p><label class="option"><input type="radio" name="l3_4q3" value="a"/> A computer monitor / Allon kwamfuta</label><label class="option"><input type="radio" name="l3_4q3" value="b"/> A logical communication endpoint / Wurin sadarwa na software</label><label class="option"><input type="radio" name="l3_4q3" value="c"/> A type of keyboard / Nau’in keyboard</label><label class="option"><input type="radio" name="l3_4q3" value="d"/> A user password / Password na user</label></div>
+<div class="question"><p><strong>4. Does an open port automatically mean a system is compromised? / Shin open port yana tabbatar da an kutsa system?</strong></p><label class="option"><input type="radio" name="l3_4q4" value="a"/> Yes, always / Eh, kullum</label><label class="option"><input type="radio" name="l3_4q4" value="b"/> No, it may provide a legitimate service / A’a, yana iya zama service na halal</label><label class="option"><input type="radio" name="l3_4q4" value="c"/> It means the device has no IP / Yana nufin babu IP</label><label class="option"><input type="radio" name="l3_4q4" value="d"/> It means the device is switched off / Yana nufin an kashe na’urar</label></div>
+<div class="question"><p><strong>5. What should you do if you discover a device outside the approved scope? / Me za ka yi idan ka gano na’ura a wajen scope?</strong></p><label class="option"><input type="radio" name="l3_4q5" value="a"/> Scan it immediately / Yi mata scan nan take</label><label class="option"><input type="radio" name="l3_4q5" value="b"/> Try to access its files / Gwada shiga files</label><label class="option"><input type="radio" name="l3_4q5" value="c"/> Stop and ask the authorized contact / Dakata ka tambayi wanda aka ba da izinin tuntuɓa</label><label class="option"><input type="radio" name="l3_4q5" value="d"/> Ignore the scope / Yi watsi da scope</label></div>
+<button type="button" onclick="checkLevel3Lesson4()">Submit Answers / Aika Amsoshi</button>
+</form>
+<p aria-live="polite" class="result" id="resultL3_4"></p>
+<p class="notice" id="level3Lesson4Complete" hidden><strong>Level 3 — Lesson 4 Passed!</strong><br/>Scanning and Enumeration is complete. Lesson 5 — Vulnerability Assessment — is next. / An kammala darasi na 4. Darasi na 5 shi ne Vulnerability Assessment.</p>
+<button class="next-button" id="nextLevel3Lesson5Button" type="button" onclick="returnToDashboard()" hidden>Next: Level 3 — Lesson 5 / Na gaba: Level 3 — Darasi na 5</button>
+<button class="secondary" type="button" onclick="returnToDashboard()">Return to Dashboard / Komawa Dashboard</button>
+</section>
+
 </main>
 <footer>ABAP AI CYBERSECURITY ACADEMY<br/>Prepared by Abbas Bukar</footer>
 <script>
@@ -3111,12 +3168,15 @@ let level3Lesson1Passed = localStorage.getItem(level3Lesson1Key) === "yes";
 let level3Lesson2Passed = localStorage.getItem(level3Lesson2Key) === "yes";
 const level3Lesson3Key = "abap_level3_topic03_information_gathering_passed_v1";
 let level3Lesson3Passed = localStorage.getItem(level3Lesson3Key) === "yes";
+const level3Lesson4Key = "abap_level3_topic04_scanning_enumeration_passed_v1";
+let level3Lesson4Passed = localStorage.getItem(level3Lesson4Key) === "yes";
 function updateLevel3Status(){
   const status = document.getElementById("level3ProgressText");
   const button1 = document.getElementById("startLevel3Lesson1Button");
   const button2 = document.getElementById("startLevel3Lesson2Button");
   const button3 = document.getElementById("startLevel3Lesson3Button");
-  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0) + (level3Lesson3Passed ? 1 : 0);
+  const button4 = document.getElementById("startLevel3Lesson4Button");
+  const completed = (level3Lesson1Passed ? 1 : 0) + (level3Lesson2Passed ? 1 : 0) + (level3Lesson3Passed ? 1 : 0) + (level3Lesson4Passed ? 1 : 0);
   if(status) status.textContent = "Level 3 progress: " + completed + " of 21 lessons passed / Ci gaban Level 3: an ci darussa " + completed + " cikin 21.";
   const unlocked = level2Lesson18Passed;
   if(button1){
@@ -3137,12 +3197,20 @@ function updateLevel3Status(){
   const next2 = document.getElementById("nextLevel3Lesson3Button");
   const done3 = document.getElementById("level3Lesson3Complete");
   const next3 = document.getElementById("nextLevel3Lesson4Button");
+  const done4 = document.getElementById("level3Lesson4Complete");
+  const next4 = document.getElementById("nextLevel3Lesson5Button");
   if(done1) done1.hidden = !level3Lesson1Passed;
   if(next1) next1.hidden = !level3Lesson1Passed;
   if(done2) done2.hidden = !level3Lesson2Passed;
   if(next2) next2.hidden = !level3Lesson2Passed;
   if(done3) done3.hidden = !level3Lesson3Passed;
   if(next3) next3.hidden = !level3Lesson3Passed;
+  if(button4){
+    button4.disabled = !level3Lesson3Passed;
+    button4.textContent = !level3Lesson3Passed ? "Lesson 4 — Scanning and Enumeration (Locked) / A kulle" : (level3Lesson4Passed ? "Review Lesson 4 — Scanning and Enumeration / Sake duba Darasi na 4" : "Start Lesson 4 — Scanning and Enumeration / Fara Darasi na 4");
+  }
+  if(done4) done4.hidden = !level3Lesson4Passed;
+  if(next4) next4.hidden = !level3Lesson4Passed;
 }
 function openLevel3Lesson1(){
   if(!level2Lesson18Passed){ alert("Complete Level 2 — all 18 lessons — first. / Ka fara kammala duk darussa 18 na Level 2 tukuna."); return; }
@@ -3177,6 +3245,18 @@ function checkLevel3Lesson3(){
     {l3_3q1:"a",l3_3q2:"b",l3_3q3:"c",l3_3q4:"d",l3_3q5:"b"},
     4, "resultL3_3", level3Lesson3Key, () => {
       level3Lesson3Passed = true;
+      updateLevel3Status();
+    });
+}
+function openLevel3Lesson4(){
+  if(!level3Lesson3Passed){ alert("Pass Level 3 — Lesson 3 first. / Ka fara ka ci darasi na 3 na Level 3 tukuna."); return; }
+  showLesson("level3lesson4");
+}
+function checkLevel3Lesson4(){
+  gradeQuiz(["l3_4q1","l3_4q2","l3_4q3","l3_4q4","l3_4q5"],
+    {l3_4q1:"b",l3_4q2:"a",l3_4q3:"b",l3_4q4:"b",l3_4q5:"c"},
+    4, "resultL3_4", level3Lesson4Key, () => {
+      level3Lesson4Passed = true;
       updateLevel3Status();
     });
 }
